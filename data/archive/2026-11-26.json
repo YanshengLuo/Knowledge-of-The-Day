@@ -8,7 +8,7 @@
     "publicationName": "Nature methods",
     "journalName": "Nature methods",
     "publishedAt": "2026-11-26T00:00:00.000Z",
-    "fetchedAt": "2026-11-27T21:41:22.750Z",
+    "fetchedAt": "2026-11-28T20:37:42.778Z",
     "snippet": "Multiplexed protein imaging or spatial proteomics enables the simultaneous measurement of over 50 proteins in intact tissues at single-cell resolution, providing insights into tissue organization and cellular interactions. However, variation in tissue preparation and staining protocols remains a major source of technical variability, limiting reproducibilit...",
     "tags": [
       "research",
@@ -24,9 +24,9 @@
       "single-cell"
     ],
     "isNewToday": false,
-    "importanceScore": 92,
+    "importanceScore": 82,
     "importanceSignals": [
-      "very recent",
+      "recent",
       "priority topic: computational biology, oncology",
       "high-signal source",
       "rich summary",
@@ -43,7 +43,7 @@
     "publicationName": "Science (New York, N.Y.)",
     "journalName": "Science (New York, N.Y.)",
     "publishedAt": "2026-11-26T00:00:00.000Z",
-    "fetchedAt": "2026-11-27T21:41:22.750Z",
+    "fetchedAt": "2026-11-28T20:37:42.778Z",
     "snippet": "Although oncogenic alterations influence tumor metabolism, how they impose distinct metabolic programs within a shared tissue remains poorly defined. We developed mitochondrial profiling platforms comparing metabolites and proteins in primary liver cancer (PLC) models. Analysis of six PLCs revealed that mitochondrial metabolism is dictated by oncogene ident...",
     "tags": [
       "research",
@@ -59,9 +59,9 @@
       "immunology"
     ],
     "isNewToday": false,
-    "importanceScore": 92,
+    "importanceScore": 82,
     "importanceSignals": [
-      "very recent",
+      "recent",
       "priority topic: computational biology, oncology",
       "high-signal source",
       "rich summary",
@@ -78,7 +78,7 @@
     "publicationName": "Molecular biology reports",
     "journalName": "Molecular biology reports",
     "publishedAt": "2026-11-26T00:00:00.000Z",
-    "fetchedAt": "2026-11-27T21:41:22.750Z",
+    "fetchedAt": "2026-11-28T20:37:42.778Z",
     "snippet": "Colorectal cancer (CRC) is a leading cause of cancer-related mortality, and resistance to 5-fluorouracil (5-FU) is a major obstacle to effective treatment. A better understanding of the microRNA (miRNA)-associated expression mechanisms underlying this chemoresistance is crucial for improving patient outcomes. This study combined bioinformatics with experime...",
     "tags": [
       "research",
@@ -92,9 +92,9 @@
       "oncology"
     ],
     "isNewToday": false,
-    "importanceScore": 82,
+    "importanceScore": 72,
     "importanceSignals": [
-      "very recent",
+      "recent",
       "priority topic: computational biology, oncology",
       "high-signal source",
       "rich summary",
@@ -103,57 +103,24 @@
     "isFeatured": true
   },
   {
-    "id": "e7bc0084ead2bda0",
-    "title": "Priming of AGO2 by type I interferons balances inflammation and antiviral immunity.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43097622",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43097622",
+    "id": "d831ed0f2a2520ec",
+    "title": "TEAD functions as a conserved master regulator of DNA repair systems: implications for cancer immunotherapy.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43098697",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43098697",
     "source": "pubmed",
-    "publicationName": "Science (New York, N.Y.)",
-    "journalName": "Science (New York, N.Y.)",
+    "publicationName": "Journal for immunotherapy of cancer",
+    "journalName": "Journal for immunotherapy of cancer",
     "publishedAt": "2026-11-26T00:00:00.000Z",
-    "fetchedAt": "2026-11-27T21:41:22.750Z",
-    "snippet": "Argonaute-2 (AGO2)-mediated RNA silencing contributes to antiviral defenses in plants and insects and may contribute to mammalian immunity, too. However, it is unknown whether AGO2 is modified upon infection or inflammation in mammals. We identified that the ubiquitin ligase RING-finger protein 126 (RNF126) interacts with and ubiquitinates AGO2 to enhance i...",
+    "fetchedAt": "2026-11-28T20:37:42.778Z",
+    "snippet": "While the mismatch repair-deficient (dMMR)/microsatellite instability-high (MSI-H) subset of colorectal cancer (CRC) is a promising candidate for immune checkpoint inhibitor therapy, the majority of CRC cases are microsatellite stable (MSS). Therefore, elucidating the molecular mechanisms regulating the MMR pathway is critical for converting MSS into more i...",
     "tags": [
       "research",
       "pubmed",
       "Gene therapy inflammation",
       "gene therapy",
       "mRNA delivery",
-      "inflammation"
-    ],
-    "topicBuckets": [
-      "gene therapy",
-      "immunology"
-    ],
-    "isNewToday": false,
-    "importanceScore": 72,
-    "importanceSignals": [
-      "very recent",
-      "priority topic: gene therapy",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
-  },
-  {
-    "id": "14d78aa60675efa1",
-    "title": "Molecular reprogramming of natural killer cells: crosstalk between PI3K-AKT-mTOR, MAPK, NF-&#x3ba;B, and epigenetic regulation.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43097200",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43097200",
-    "source": "pubmed",
-    "publicationName": "Molecular biology reports",
-    "journalName": "Molecular biology reports",
-    "publishedAt": "2026-11-26T00:00:00.000Z",
-    "fetchedAt": "2026-11-27T21:41:22.750Z",
-    "snippet": "Natural killer (NK) cells are key effectors of innate immunity. They rapidly eliminate virus-infected, transformed, and stressed cells while maintaining immune homeostasis. However, persistent inflammatory stimulation, tumor-associated immunosuppression, and metabolic stress progressively reprogram NK-cell phenotype and function, which leads to impaired cyt...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Gene therapy inflammation",
-      "gene therapy",
-      "mRNA delivery",
-      "inflammation"
+      "inflammation",
+      "immunotherapy"
     ],
     "topicBuckets": [
       "gene therapy",
@@ -162,81 +129,9 @@
       "oncology"
     ],
     "isNewToday": false,
-    "importanceScore": 92,
+    "importanceScore": 82,
     "importanceSignals": [
-      "very recent",
-      "priority topic: gene therapy, ai",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
-  },
-  {
-    "id": "b04c0dc677a56981",
-    "title": "Withaferin A as a Therapeutic Approach for Angiotensin II-Induced Pulmonary Fibrosis and Inflammation.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43097093",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43097093",
-    "source": "pubmed",
-    "publicationName": "Stem cell reviews and reports",
-    "journalName": "Stem cell reviews and reports",
-    "publishedAt": "2026-11-26T00:00:00.000Z",
-    "fetchedAt": "2026-11-27T21:41:22.750Z",
-    "snippet": "Our previous studies showed that angiotensin II (Ang II) induces left ventricular (LV) and right ventricular (RV) dysfunction and cardiac remodeling, which are significantly attenuated by withaferin A (WFA). However, it remains unknown whether Ang II-induced cardiopulmonary dysfunction contributes to pulmonary fibrosis and whether WFA can reverse these lung...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Gene therapy inflammation",
-      "gene therapy",
-      "mRNA delivery",
-      "inflammation"
-    ],
-    "topicBuckets": [
-      "gene therapy",
-      "immunology",
-      "ai",
-      "computational biology"
-    ],
-    "isNewToday": false,
-    "importanceScore": 92,
-    "importanceSignals": [
-      "very recent",
-      "priority topic: gene therapy, ai",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
-  },
-  {
-    "id": "b027171fc965b873",
-    "title": "Design, Synthesis, and Pharmacological Characterization of Novel Kappa Opioid Receptor Agonists via Isosteric Replacement Strategy for Inflammatory Pain.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43095955",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43095955",
-    "source": "pubmed",
-    "publicationName": "Journal of medicinal chemistry",
-    "journalName": "Journal of medicinal chemistry",
-    "publishedAt": "2026-11-26T00:00:00.000Z",
-    "fetchedAt": "2026-11-27T21:41:22.750Z",
-    "snippet": "Pain management remains a critical challenge, with mu opioid receptor (MOR) agonists carrying significant risks of respiratory depression and addiction. Kappa opioid receptor (KOR) agonists offer a promising alternative, but centrally mediated adverse effects such as sedation and dysphoria limit their clinical utility. We synthesized 24 nalfurafine analogue...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Gene therapy inflammation",
-      "gene therapy",
-      "mRNA delivery",
-      "inflammation"
-    ],
-    "topicBuckets": [
-      "gene therapy",
-      "immunology",
-      "ai",
-      "translational medicine"
-    ],
-    "isNewToday": false,
-    "importanceScore": 92,
-    "importanceSignals": [
-      "very recent",
+      "recent",
       "priority topic: gene therapy, ai",
       "high-signal source",
       "rich summary",

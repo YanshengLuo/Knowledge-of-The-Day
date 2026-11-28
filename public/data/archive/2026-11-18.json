@@ -8,7 +8,7 @@
     "publicationName": "Research square",
     "journalName": "Research square",
     "publishedAt": "2026-11-18T00:00:00.000Z",
-    "fetchedAt": "2026-11-27T21:41:22.750Z",
+    "fetchedAt": "2026-11-28T20:37:42.778Z",
     "snippet": "With the advent of effective antiretroviral therapy, increased rates of age-related diseases such as cardiovascular disease and diabetes have been observed in people living with HIV (PLH). Persistent immune activation in PLH and age-related chronic inflammation are hypothesized to be drivers for the development of such diseases. Dysregulated NLRP3 inflammas...",
     "tags": [
       "research",
@@ -32,110 +32,5 @@
       "rich metadata"
     ],
     "isFeatured": true
-  },
-  {
-    "id": "7d1ce095b71662f0",
-    "title": "Sc-HistoMorphomics: A General Framework for High-throughput, Multimodal Profiling of Nuclear Morphology in Tissues.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43100739",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43100739",
-    "source": "pubmed",
-    "publicationName": "bioRxiv : the preprint server for biology",
-    "journalName": "bioRxiv : the preprint server for biology",
-    "publishedAt": "2026-11-18T00:00:00.000Z",
-    "fetchedAt": "2026-11-27T21:41:22.750Z",
-    "snippet": "Quantitative cellular morphology provides a rich but underutilized window into cell identity and state. We introduce sc-HistoMorphomics, a scalable framework for profiling nuclear morphology in whole-slide H&E images and correlating these measurements with spatial transcriptomics data. Our pipeline combines deep-learning based segmentation with 194 interpre...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Spatial oncology",
-      "spatial transcriptomics",
-      "cancer"
-    ],
-    "topicBuckets": [
-      "spatial",
-      "oncology",
-      "computational biology",
-      "ai"
-    ],
-    "isNewToday": false,
-    "importanceScore": 75,
-    "importanceSignals": [
-      "published this month",
-      "priority topic: oncology, computational biology",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
-  },
-  {
-    "id": "bd4566c812d626ad",
-    "title": "CIRCA learns identifiable cell- and niche-level programs and their interactions with tissue pathology from spatial transcriptomics.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43100583",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43100583",
-    "source": "pubmed",
-    "publicationName": "bioRxiv : the preprint server for biology",
-    "journalName": "bioRxiv : the preprint server for biology",
-    "publishedAt": "2026-11-18T00:00:00.000Z",
-    "fetchedAt": "2026-11-27T21:41:22.750Z",
-    "snippet": "Interactions among cells and their local microenvironments shape tissue organization and function, while their dysregulation can contribute to disease. In Alzheimer's disease (AD), the complex responses of glial cells and neurons to amyloid-&#x3b2; pathology can both mitigate and exacerbate neuronal injury. Spatial transcriptomics enables investigation of t...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Spatial oncology",
-      "spatial transcriptomics",
-      "cancer",
-      "spatial"
-    ],
-    "topicBuckets": [
-      "spatial",
-      "oncology",
-      "computational biology"
-    ],
-    "isNewToday": false,
-    "importanceScore": 65,
-    "importanceSignals": [
-      "published this month",
-      "priority topic: oncology, computational biology",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": false
-  },
-  {
-    "id": "795075c7b50602f0",
-    "title": "Learning spatial cellular state through 3D reconstruction of the cell.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43100297",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43100297",
-    "source": "pubmed",
-    "publicationName": "bioRxiv : the preprint server for biology",
-    "journalName": "bioRxiv : the preprint server for biology",
-    "publishedAt": "2026-11-18T00:00:00.000Z",
-    "fetchedAt": "2026-11-27T21:41:22.750Z",
-    "snippet": "Subcellular-resolution spatial transcriptomics localizes individual RNA transcripts within cells with high-precision. Existing methods for identifying spatially organized cell populations rely on cellular niches defined by neighboring cells, leaving open whether such populations can be identified from individual-cell representations alone. Moreover, represe...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Spatial oncology",
-      "spatial transcriptomics",
-      "cancer",
-      "spatial"
-    ],
-    "topicBuckets": [
-      "spatial",
-      "oncology",
-      "computational biology"
-    ],
-    "isNewToday": false,
-    "importanceScore": 65,
-    "importanceSignals": [
-      "published this month",
-      "priority topic: oncology, computational biology",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": false
   }
 ]

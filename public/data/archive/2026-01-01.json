@@ -1,5 +1,39 @@
 [
   {
+    "id": "6987ddedff01ebf4",
+    "title": "Immunological validation of AI-assisted neoantigen prioritization: from peptide-HLA presentation to functional T-cell evidence.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43105470",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43105470",
+    "source": "pubmed",
+    "publicationName": "Frontiers in immunology",
+    "journalName": "Frontiers in immunology",
+    "publishedAt": "2026-01-01T00:00:00.000Z",
+    "fetchedAt": "2026-11-28T20:37:42.778Z",
+    "snippet": "Artificial intelligence and machine learning models increasingly determine which tumour mutations proceed to experimental testing and individualized vaccine manufacture. The labels used to train and evaluate these models, however, represent different immunological events: peptide-HLA binding, antigen processing and presentation, T-cell-receptor engagement,....",
+    "tags": [
+      "research",
+      "pubmed",
+      "Computational oncology",
+      "computational biology",
+      "oncology"
+    ],
+    "topicBuckets": [
+      "computational biology",
+      "oncology",
+      "ai",
+      "immunology"
+    ],
+    "isNewToday": false,
+    "importanceScore": 68,
+    "importanceSignals": [
+      "priority topic: computational biology, oncology",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
+    "isFeatured": false
+  },
+  {
     "id": "1ccc8ef283b6a931",
     "title": "Oncolytic viruses in combination cancer therapy: clinical lessons, biomarker-guided strategies, and future treatment directions.",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43095108",
@@ -8,7 +42,7 @@
     "publicationName": "Frontiers in immunology",
     "journalName": "Frontiers in immunology",
     "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-11-27T21:41:22.750Z",
+    "fetchedAt": "2026-11-28T20:37:42.778Z",
     "snippet": "Oncolytic viruses (OVs) preferentially infect and replicate within tumors, induce immunogenic cell death, and remodel immune-poor microenvironments to support T-cell infiltration. These features provide a rationale for combining OVs with immune checkpoint blockade, adoptive cellular therapies, bispecific T-cell engagers, cancer vaccines, and innate immune a...",
     "tags": [
       "research",
@@ -35,69 +69,32 @@
     "isFeatured": true
   },
   {
-    "id": "0cd3d9ebee1de425",
-    "title": "Integrative functional-genomics analysis identifiesas a prognostic biomarker in osteosarcoma, involving the beta-catenin/c-MYC axis in malignant progression.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43094978",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43094978",
+    "id": "aa3c01611fbc55de",
+    "title": "The onco-fetal immune-tolerance network: from progesterone-driven B7-H4 signaling to immunotherapeutic challenges in gynecologic cancers.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43105705",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43105705",
     "source": "pubmed",
-    "publicationName": "Frontiers in immunology",
-    "journalName": "Frontiers in immunology",
+    "publicationName": "Frontiers in oncology",
+    "journalName": "Frontiers in oncology",
     "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-11-27T21:41:22.750Z",
-    "snippet": "Osteosarcoma prognosis remains challenging, and reliable molecular determinants are lacking. We integrated multi-dimensional functional genomic and transcriptomic data to construct a prognostic model and investigated the key candidate gene CCT3 in osteosarcoma malignancy. We intersected CRISPR-Cas9 dependency genes with differentially expressed genes to der...",
+    "fetchedAt": "2026-11-28T20:37:42.778Z",
+    "snippet": "The maternal-fetal interface and the tumor microenvironment (TME) of gynecologic malignancies represent two immunological settings in which semi-allogeneic or neoantigen-bearing tissues must evade immune destruction. Although these contexts have traditionally been studied in isolation, accumulating evidence reveals that pregnancy and cancer deploy remarkabl...",
     "tags": [
       "research",
       "pubmed",
-      "Computational oncology",
-      "computational biology",
-      "oncology",
-      "biomarker"
-    ],
-    "topicBuckets": [
-      "computational biology",
-      "oncology",
-      "ai",
-      "gene therapy",
-      "translational medicine"
-    ],
-    "isNewToday": false,
-    "importanceScore": 68,
-    "importanceSignals": [
-      "priority topic: computational biology, oncology",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
-  },
-  {
-    "id": "3c7f0f8193be7e1a",
-    "title": "Integrated functional genomics and tissue-resolved transcriptomics identify PARD6B as a context-dependent proliferative dependency in high-grade serous ovarian cancer.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43094913",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43094913",
-    "source": "pubmed",
-    "publicationName": "Frontiers in immunology",
-    "journalName": "Frontiers in immunology",
-    "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-11-27T21:41:22.750Z",
-    "snippet": "High-grade serous ovarian cancer (HGSOC) is characterized by profound genomic instability and tissue-level heterogeneity, complicating the translation of cell-line dependencies into patient-relevant vulnerabilities. This study developed a function-first, tissue-resolved framework integrating DepMap CRISPR screening, four independent HGSOC single-cell RNA se...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Computational oncology",
-      "computational biology",
-      "oncology"
-    ],
-    "topicBuckets": [
-      "computational biology",
-      "oncology",
+      "Single-cell TME",
       "single-cell",
-      "gene therapy"
+      "tumor microenvironment"
+    ],
+    "topicBuckets": [
+      "single-cell",
+      "oncology",
+      "immunology"
     ],
     "isNewToday": false,
-    "importanceScore": 68,
+    "importanceScore": 48,
     "importanceSignals": [
-      "priority topic: computational biology, oncology",
+      "priority topic: oncology",
       "high-signal source",
       "rich summary",
       "rich metadata"
@@ -105,55 +102,83 @@
     "isFeatured": false
   },
   {
-    "id": "e6ec504083852f4b",
-    "title": "Construction of a type 2 diabetes-related gene prognostic index in breast cancer and single-cell analysis of tumor microenvironment features.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43101783",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43101783",
+    "id": "44eb6fcb45acd769",
+    "title": "Osteosarcoma metabolism-immune crosstalk: the metabolic-immune-vascular ecosystem and therapeutic vulnerabilities.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43105305",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43105305",
     "source": "pubmed",
-    "publicationName": "PeerJ",
-    "journalName": "PeerJ",
+    "publicationName": "Frontiers in immunology",
+    "journalName": "Frontiers in immunology",
     "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-11-27T21:41:22.750Z",
-    "snippet": "Type 2 diabetes (T2D) and breast cancer (BC) are epidemiologically and biologically linked; however, the extent to which T2D-related pathways influence BC prognosis and therapeutic responsiveness remains incompletely defined. In this study, we evaluated the activity of the KEGG_TYPE_II_DIABETES_MELLITUS gene set (T2DGS) in BC and found that T2DGS activity w...",
+    "fetchedAt": "2026-11-28T20:37:42.778Z",
+    "snippet": "Osteosarcoma is one of the most common primary malignant bone tumors, and its high metastatic propensity, pronounced heterogeneity, and therapeutic resistance remain key determinants limiting long-term patient survival. Increasing evidence indicates that the malignant progression of osteosarcoma arises not only from intrinsic metabolic abnormalities of tumo...",
     "tags": [
       "research",
       "pubmed",
       "Single-cell TME",
       "single-cell",
-      "tumor microenvironment",
-      "Biomarkers in oncology",
-      "biomarker",
-      "patient stratification",
-      "oncology"
+      "tumor microenvironment"
     ],
     "topicBuckets": [
       "single-cell",
       "oncology",
       "immunology",
-      "ai",
-      "translational medicine"
+      "ai"
     ],
     "isNewToday": false,
+    "importanceScore": 58,
     "importanceSignals": [
       "priority topic: oncology, ai",
       "high-signal source",
       "rich summary",
       "rich metadata"
     ],
-    "importanceScore": 68,
-    "isFeatured": true
+    "isFeatured": false
   },
   {
-    "id": "68e60b301fe03934",
-    "title": "Immune-stromal-lymphatic communication shapes the context-dependent relationship between Hashimoto thyroiditis and papillary thyroid carcinoma.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43101408",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43101408",
+    "id": "e0a76b42063ad1f1",
+    "title": "Single-cell and bulk transcriptomic integration identifies a four-gene prognostic score linked to immunometabolic features in osteosarcoma.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43105207",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43105207",
+    "source": "pubmed",
+    "publicationName": "Frontiers in cell and developmental biology",
+    "journalName": "Frontiers in cell and developmental biology",
+    "publishedAt": "2026-01-01T00:00:00.000Z",
+    "fetchedAt": "2026-11-28T20:37:42.778Z",
+    "snippet": "Recurrent and metastatic osteosarcoma calls for prognostic markers that connect tumor-cell states with the metabolic and microenvironmental context of disease progression. We investigated whether recurrence-derived single-cell signals could identify an outcome-associated transcriptional program and functionally informative candidate genes. Single-cell data....",
+    "tags": [
+      "research",
+      "pubmed",
+      "Single-cell TME",
+      "single-cell",
+      "tumor microenvironment"
+    ],
+    "topicBuckets": [
+      "single-cell",
+      "oncology",
+      "immunology"
+    ],
+    "isNewToday": false,
+    "importanceScore": 48,
+    "importanceSignals": [
+      "priority topic: oncology",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
+    "isFeatured": false
+  },
+  {
+    "id": "4318f14a3c4d87e2",
+    "title": "Integrative profiling of neutrophil extracellular trap-related genes identifies ACTB as a promoter of pancreatic cancer aggressiveness.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43105162",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43105162",
     "source": "pubmed",
     "publicationName": "Frontiers in immunology",
     "journalName": "Frontiers in immunology",
     "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-11-27T21:41:22.750Z",
-    "snippet": "Hashimoto thyroiditis (HT) and papillary thyroid carcinoma (PTC) frequently coexist, yet their clinical relationship remains paradoxical. Surgical and epidemiological series establish heterogeneous clinical associations: PTC is detected more often in some HT cohorts, whereas coexistent HT is associated with less aggressive disease in many outcome studies. T...",
+    "fetchedAt": "2026-11-28T20:37:42.778Z",
+    "snippet": "Pancreatic cancer (PC) is highly aggressive, and neutrophil extracellular traps (NETs) have been implicated in its progression. This study aimed to identify NET-related candidate genes associated with PC and investigate their functional significance. Transcriptomic datasets from GEO and TCGA were integrated to identify NET-related differentially expressed g...",
     "tags": [
       "research",
       "pubmed",
@@ -169,8 +194,6 @@
       "oncology",
       "immunology",
       "ai",
-      "funding",
-      "translational medicine",
       "spatial",
       "computational biology"
     ],
@@ -182,19 +205,53 @@
       "rich metadata"
     ],
     "importanceScore": 68,
-    "isFeatured": false
+    "isFeatured": true
   },
   {
-    "id": "c24d2bf26a1e8dc4",
-    "title": "Decoding the human bone metastatic niche at single-cell resolution: convergent ecosystems, therapeutic vulnerabilities, and the spatial frontier.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43101392",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43101392",
+    "id": "6ba5b74e71d60df2",
+    "title": "CMTM3 is associated with selected unfolded protein response markers and vascular/stromal features in glioblastoma.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43105154",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43105154",
+    "source": "pubmed",
+    "publicationName": "Frontiers in oncology",
+    "journalName": "Frontiers in oncology",
+    "publishedAt": "2026-01-01T00:00:00.000Z",
+    "fetchedAt": "2026-11-28T20:37:42.778Z",
+    "snippet": "Previous studies have implicated CKLF-like MARVEL transmembrane domain-containing 3 (CMTM3) in glioma progression and have demonstrated effects on glioma-cell proliferation and invasion. However, its relationship with cellular composition of the glioblastoma (GBM) microenvironment and adaptive endoplasmic reticulum (ER)-stress responses remains incompletely...",
+    "tags": [
+      "research",
+      "pubmed",
+      "Single-cell TME",
+      "single-cell",
+      "tumor microenvironment"
+    ],
+    "topicBuckets": [
+      "single-cell",
+      "oncology",
+      "immunology",
+      "ai"
+    ],
+    "isNewToday": false,
+    "importanceScore": 58,
+    "importanceSignals": [
+      "priority topic: oncology, ai",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
+    "isFeatured": true
+  },
+  {
+    "id": "622daffe45bff2b9",
+    "title": "Spatial omics in cancer: decoding tumor heterogeneity, metabolic reprogramming and therapy resistance.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43105129",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43105129",
     "source": "pubmed",
     "publicationName": "Frontiers in cell and developmental biology",
     "journalName": "Frontiers in cell and developmental biology",
     "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-11-27T21:41:22.750Z",
-    "snippet": "Bone metastases arise from biologically diverse solid malignancies but develop within a shared and highly specialized skeletal microenvironment. Recent advances in single-cell transcriptomics have enabled direct characterization of human bone metastatic lesions and have shifted the field from tumor-specific descriptions toward cross-cancer ecosystem models....",
+    "fetchedAt": "2026-11-28T20:37:42.778Z",
+    "snippet": "Tumors are spatially organized ecosystems in which malignant cells, immune cells, stromal cells, vasculature, extracellular matrix and metabolites interact within structured tissue niches. Bulk RNA sequencing has clarified cancer-associated molecular programmes, and single-cell RNA sequencing has resolved cellular heterogeneity, but both approaches incomple...",
     "tags": [
       "research",
       "pubmed",
@@ -224,43 +281,173 @@
     "isFeatured": true
   },
   {
-    "id": "185af6860d5c1113",
-    "title": "TBRG4 promotes malignant progression in lung adenocarcinoma: an integrated multi-omics and experimental study.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43101298",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43101298",
+    "id": "a4634e8a0f29979b",
+    "title": "KDM1A-associated tumor-myeloid communication and extracellular vesicle-mediated microglia-like responses in lung cancer brain metastasis.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43105098",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43105098",
     "source": "pubmed",
-    "publicationName": "Frontiers in oncology",
-    "journalName": "Frontiers in oncology",
+    "publicationName": "Frontiers in pharmacology",
+    "journalName": "Frontiers in pharmacology",
     "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-11-27T21:41:22.750Z",
-    "snippet": "Despite the identification of numerous biomarkers in lung adenocarcinoma (LUAD), few have been comprehensively investigated across&#xa0;multiple molecular and cellular dimensions. Consequently, their roles in&#xa0;tumor progression and tumor microenvironment remodeling remain incompletely understood. Integrated multi-omics analyses were performed using tran...",
+    "fetchedAt": "2026-11-28T20:37:42.778Z",
+    "snippet": "Lung cancer brain metastasis is shaped by reciprocal interactions between tumor cells and the brain microenvironment, yet whether KDM1A/LSD1 influences this communication through tumor-derived extracellular vesicles (EVs) remains unclear. Here, we combined within-patient single-cell transcriptomic analysis with genetic and pharmacological LSD1 perturbation,...",
     "tags": [
       "research",
       "pubmed",
       "Single-cell TME",
       "single-cell",
-      "tumor microenvironment",
-      "Spatial oncology",
-      "spatial transcriptomics",
-      "cancer"
+      "tumor microenvironment"
     ],
     "topicBuckets": [
       "single-cell",
       "oncology",
       "immunology",
-      "ai",
-      "computational biology",
-      "translational medicine",
-      "spatial"
+      "ai"
     ],
     "isNewToday": false,
+    "importanceScore": 58,
     "importanceSignals": [
       "priority topic: oncology, ai",
       "high-signal source",
       "rich summary",
       "rich metadata"
     ],
+    "isFeatured": true
+  },
+  {
+    "id": "d19a94c336e8dcf5",
+    "title": "Host immune responses to gene therapy: when the immune system meets genetic medicine.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43105559",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43105559",
+    "source": "pubmed",
+    "publicationName": "Frontiers in medicine",
+    "journalName": "Frontiers in medicine",
+    "publishedAt": "2026-01-01T00:00:00.000Z",
+    "fetchedAt": "2026-11-28T20:37:42.778Z",
+    "snippet": "In order to exert its therapeutic function, gene therapy needs the host's immune system to tolerate something that it has naturally evolved to notice. Namely, viral particles, synthetic nanoparticles, foreign nucleic acids, newly expressed proteins, or even worse, a creative combination of all the above. Immune recognition is therefore not an unexpected com...",
+    "tags": [
+      "research",
+      "pubmed",
+      "Gene therapy inflammation",
+      "gene therapy",
+      "mRNA delivery",
+      "inflammation"
+    ],
+    "topicBuckets": [
+      "gene therapy",
+      "immunology"
+    ],
+    "isNewToday": false,
+    "importanceScore": 48,
+    "importanceSignals": [
+      "priority topic: gene therapy",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
+    "isFeatured": true
+  },
+  {
+    "id": "0e0e837596e5076d",
+    "title": "Response-associated changes in DHA andinvolvement of PPAR&#x3b3;-RXR&#x3b1; signaling in macrophage immunometabolic modulation following HIFU ablation.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43105074",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43105074",
+    "source": "pubmed",
+    "publicationName": "Frontiers in immunology",
+    "journalName": "Frontiers in immunology",
+    "publishedAt": "2026-01-01T00:00:00.000Z",
+    "fetchedAt": "2026-11-28T20:37:42.778Z",
+    "snippet": "High-intensity focused ultrasound (HIFU) induces local tissue ablation and subsequent immune and metabolic changes, but the relationship between these changes and macrophage function remains unclear. We prospectively followed 57 patients with uterine fibroids undergoing HIFU and analyzed longitudinal plasma, urine, and hair metabolomes at four time points.....",
+    "tags": [
+      "research",
+      "pubmed",
+      "Gene therapy inflammation",
+      "gene therapy",
+      "mRNA delivery",
+      "inflammation"
+    ],
+    "topicBuckets": [
+      "gene therapy",
+      "immunology",
+      "ai"
+    ],
+    "isNewToday": false,
+    "importanceScore": 58,
+    "importanceSignals": [
+      "priority topic: gene therapy, ai",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
+    "isFeatured": false
+  },
+  {
+    "id": "61fd37161943f14e",
+    "title": "Case Report: Immune dysregulation in proteasome-associated autoinflammatory syndromes: insights from a clinical case study.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43105027",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43105027",
+    "source": "pubmed",
+    "publicationName": "Frontiers in immunology",
+    "journalName": "Frontiers in immunology",
+    "publishedAt": "2026-01-01T00:00:00.000Z",
+    "fetchedAt": "2026-11-28T20:37:42.778Z",
+    "snippet": "Proteasome-associated autoinflammatory syndrome (PRAAS) is a genetically defined rare immune-dysregulatory disorder associated with impaired proteasome degradation. It is characterized by the type I interferon (IFN) signaling activation and variable systemic inflammation. We report a patient with a clinical phenotype consistent with PRAAS who showed short-t...",
+    "tags": [
+      "research",
+      "pubmed",
+      "Gene therapy inflammation",
+      "gene therapy",
+      "mRNA delivery",
+      "inflammation"
+    ],
+    "topicBuckets": [
+      "gene therapy",
+      "immunology",
+      "ai",
+      "translational medicine"
+    ],
+    "isNewToday": false,
     "importanceScore": 68,
+    "importanceSignals": [
+      "priority topic: gene therapy, ai",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
+    "isFeatured": false
+  },
+  {
+    "id": "093fdc2858993d22",
+    "title": "Immunosuppression as a hypothesized central pathological hub in andrological diseases: a hypothesis-generating framework.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43104865",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43104865",
+    "source": "pubmed",
+    "publicationName": "Frontiers in endocrinology",
+    "journalName": "Frontiers in endocrinology",
+    "publishedAt": "2026-01-01T00:00:00.000Z",
+    "fetchedAt": "2026-11-28T20:37:42.778Z",
+    "snippet": "Male reproductive health disorders-including chronic prostatitis (CP), infertility, and genitourinary malignancies-are increasingly understood as resulting from sustained immune imbalance. While physiological immunosuppression is essential for maintaining immune privilege and reproductive function, its pathological dysregulation is an underestimated contrib...",
+    "tags": [
+      "research",
+      "pubmed",
+      "Gene therapy inflammation",
+      "gene therapy",
+      "mRNA delivery",
+      "inflammation"
+    ],
+    "topicBuckets": [
+      "gene therapy",
+      "immunology",
+      "ai"
+    ],
+    "isNewToday": false,
+    "importanceScore": 58,
+    "importanceSignals": [
+      "priority topic: gene therapy, ai",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
     "isFeatured": true
   },
   {
@@ -272,7 +459,7 @@
     "publicationName": "Infection and drug resistance",
     "journalName": "Infection and drug resistance",
     "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-11-27T21:41:22.750Z",
+    "fetchedAt": "2026-11-28T20:37:42.778Z",
     "snippet": "To evaluate associations of threepolymorphisms and baseline endoscopic gastric phenotype witheradication failure after standardized bismuth quadruple therapy. This prospective observational cohort included all 196 eligible-positive participants from the parent study. We examined three variants in thegene and baseline endoscopic phenotype. All participants r...",
     "tags": [
       "research",
@@ -298,50 +485,57 @@
     "isFeatured": true
   },
   {
-    "id": "b51304f58240ee44",
-    "title": "Probable Cerebral Amyloid Angiopathy-Related Inflammation: A Case Report.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43095140",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43095140",
-    "source": "pubmed",
-    "publicationName": "Journal of central nervous system disease",
-    "journalName": "Journal of central nervous system disease",
-    "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-11-27T21:41:22.750Z",
-    "snippet": "Cerebral amyloid angiopathy-related inflammation (CAA-RI) is a rare, treatable inflammatory variant of cerebral amyloid angiopathy characterized by heterogeneous clinical manifestations and ambiguous imaging features, frequently leading to delayed diagnosis. This report describes a 70-year-old hypertensive male who presented with subacute progressive cognit...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Gene therapy inflammation",
-      "gene therapy",
-      "mRNA delivery",
-      "inflammation"
-    ],
-    "topicBuckets": [
-      "gene therapy",
-      "immunology",
-      "translational medicine"
-    ],
-    "isNewToday": false,
-    "importanceScore": 58,
-    "importanceSignals": [
-      "priority topic: gene therapy, translational medicine",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
-  },
-  {
-    "id": "5c1fe63eeb86976e",
-    "title": "Neuroinflammation after intracerebral hemorrhage: immune cell dynamics, molecular networks, and therapeutic implications.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43101273",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43101273",
+    "id": "548f6f0bca89ece7",
+    "title": "Checkpoint refractoriness in testicular germ cell tumors: immune-privileged origins, spatial T-cell dysfunction, and histotype-specific evasion programs.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43105601",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43105601",
     "source": "pubmed",
     "publicationName": "Frontiers in immunology",
     "journalName": "Frontiers in immunology",
     "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-11-27T21:41:22.750Z",
-    "snippet": "Intracerebral hemorrhage (ICH) is a devastating stroke subtype whose functional outcome is largely determined by secondary brain injury rather than by the mass effect of the hematoma alone. A growing body of evidence places immune-cell-mediated neuroinflammation at the center of this secondary injury. Following vascular rupture, blood-derived damage-associa...",
+    "fetchedAt": "2026-11-28T20:37:42.778Z",
+    "snippet": "Testicular germ cell tumors (TGCTs), especially seminomas, often contain abundant immune infiltrates and express checkpoint-associated molecules. Yet immune checkpoint inhibitors have shown limited activity in unselected cohorts of heavily pretreated germ cell tumors. Immune infiltration alone therefore does not indicate that antitumor immunity can be resto...",
+    "tags": [
+      "research",
+      "pubmed",
+      "Spatial oncology",
+      "spatial transcriptomics",
+      "cancer",
+      "spatial",
+      "Biomarkers in oncology",
+      "biomarker",
+      "patient stratification",
+      "oncology"
+    ],
+    "topicBuckets": [
+      "spatial",
+      "oncology",
+      "computational biology",
+      "ai",
+      "immunology",
+      "translational medicine"
+    ],
+    "isNewToday": false,
+    "importanceSignals": [
+      "priority topic: oncology, computational biology",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
+    "importanceScore": 68,
+    "isFeatured": false
+  },
+  {
+    "id": "68e60b301fe03934",
+    "title": "Immune-stromal-lymphatic communication shapes the context-dependent relationship between Hashimoto thyroiditis and papillary thyroid carcinoma.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43101408",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43101408",
+    "source": "pubmed",
+    "publicationName": "Frontiers in immunology",
+    "journalName": "Frontiers in immunology",
+    "publishedAt": "2026-01-01T00:00:00.000Z",
+    "fetchedAt": "2026-11-28T20:37:42.778Z",
+    "snippet": "Hashimoto thyroiditis (HT) and papillary thyroid carcinoma (PTC) frequently coexist, yet their clinical relationship remains paradoxical. Surgical and epidemiological series establish heterogeneous clinical associations: PTC is detected more often in some HT cohorts, whereas coexistent HT is associated with less aggressive disease in many outcome studies. T...",
     "tags": [
       "research",
       "pubmed",
@@ -354,6 +548,8 @@
       "oncology",
       "computational biology",
       "ai",
+      "funding",
+      "translational medicine",
       "immunology"
     ],
     "isNewToday": false,
@@ -365,5 +561,109 @@
       "rich metadata"
     ],
     "isFeatured": false
+  },
+  {
+    "id": "c24d2bf26a1e8dc4",
+    "title": "Decoding the human bone metastatic niche at single-cell resolution: convergent ecosystems, therapeutic vulnerabilities, and the spatial frontier.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43101392",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43101392",
+    "source": "pubmed",
+    "publicationName": "Frontiers in cell and developmental biology",
+    "journalName": "Frontiers in cell and developmental biology",
+    "publishedAt": "2026-01-01T00:00:00.000Z",
+    "fetchedAt": "2026-11-28T20:37:42.778Z",
+    "snippet": "Bone metastases arise from biologically diverse solid malignancies but develop within a shared and highly specialized skeletal microenvironment. Recent advances in single-cell transcriptomics have enabled direct characterization of human bone metastatic lesions and have shifted the field from tumor-specific descriptions toward cross-cancer ecosystem models....",
+    "tags": [
+      "research",
+      "pubmed",
+      "Spatial oncology",
+      "spatial transcriptomics",
+      "cancer",
+      "single-cell",
+      "spatial"
+    ],
+    "topicBuckets": [
+      "spatial",
+      "oncology",
+      "computational biology",
+      "single-cell"
+    ],
+    "isNewToday": false,
+    "importanceScore": 58,
+    "importanceSignals": [
+      "priority topic: oncology, computational biology",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
+    "isFeatured": true
+  },
+  {
+    "id": "79a4b82e5747bdcf",
+    "title": "Circulating tumor DNA for disease monitoring in bone sarcomas: clinical applications, challenges, and future perspectives.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43105605",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43105605",
+    "source": "pubmed",
+    "publicationName": "Frontiers in oncology",
+    "journalName": "Frontiers in oncology",
+    "publishedAt": "2026-01-01T00:00:00.000Z",
+    "fetchedAt": "2026-11-28T20:37:42.778Z",
+    "snippet": "Bone sarcomas (BSs) are rare, biologically heterogeneous malignancies for which disease recurrence and metastatic progression remain major determinants of poor patient outcomes. Therefore, reliable tools to aid the assessment of response to treatment, the detection of molecular residual disease (MRD) and the timely identification of disease recurrence are e...",
+    "tags": [
+      "research",
+      "pubmed",
+      "Biomarkers in oncology",
+      "biomarker",
+      "patient stratification",
+      "oncology"
+    ],
+    "topicBuckets": [
+      "translational medicine",
+      "oncology",
+      "ai"
+    ],
+    "isNewToday": false,
+    "importanceScore": 68,
+    "importanceSignals": [
+      "priority topic: translational medicine, oncology",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
+    "isFeatured": true
+  },
+  {
+    "id": "5b1b62e4c553b39b",
+    "title": "Separating Signal from Noise: Applications, Tradeoffs, and Barriers in Nanotechnology-Based Liquid Biopsy for Cancer.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43105442",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43105442",
+    "source": "pubmed",
+    "publicationName": "International journal of nanomedicine",
+    "journalName": "International journal of nanomedicine",
+    "publishedAt": "2026-01-01T00:00:00.000Z",
+    "fetchedAt": "2026-11-28T20:37:42.778Z",
+    "snippet": "Noninvasive liquid biopsies have shown great promise in the field of cancer diagnostics. In this work we review liquid biopsy assays that have achieved regulatory approval, uncovering limitations that impact wide clinical adoption. We find assay sensitivity to be a central limitation particularly hindering screening assays aiming to detect early disease wit...",
+    "tags": [
+      "research",
+      "pubmed",
+      "Biomarkers in oncology",
+      "biomarker",
+      "patient stratification",
+      "oncology"
+    ],
+    "topicBuckets": [
+      "translational medicine",
+      "oncology",
+      "ai"
+    ],
+    "isNewToday": false,
+    "importanceScore": 68,
+    "importanceSignals": [
+      "priority topic: translational medicine, oncology",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
+    "isFeatured": true
   }
 ]
