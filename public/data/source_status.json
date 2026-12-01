@@ -2,21 +2,21 @@
   {
     "source": "biospace",
     "success": true,
-    "fetchedAt": "2026-11-29T20:59:28.979Z",
+    "fetchedAt": "2026-12-01T03:16:51.107Z",
     "itemCount": 24,
     "usedFallback": false
   },
   {
     "source": "pubmed",
     "success": true,
-    "fetchedAt": "2026-11-29T20:59:29.873Z",
+    "fetchedAt": "2026-12-01T03:16:51.864Z",
     "itemCount": 60,
     "usedFallback": false
   },
   {
     "source": "mckinsey",
     "success": false,
-    "fetchedAt": "2026-11-29T20:59:56.932Z",
+    "fetchedAt": "2026-12-01T03:17:18.086Z",
     "itemCount": 11,
     "usedFallback": true,
     "fallbackReason": "timeout",
@@ -26,18 +26,15 @@
   {
     "source": "a16z",
     "success": true,
-    "fetchedAt": "2026-11-29T21:02:54.728Z",
+    "fetchedAt": "2026-12-01T03:20:16.543Z",
     "itemCount": 47,
     "usedFallback": false
   },
   {
     "source": "crunchbase",
-    "success": false,
-    "fetchedAt": "2026-11-29T21:03:40.264Z",
-    "itemCount": 24,
-    "usedFallback": true,
-    "fallbackReason": "request failure",
-    "cacheTimestamp": "2026-04-13T14:29:33.153Z",
-    "errorMessage": "HTTP 504 while fetching https://news.crunchbase.com/sections/health-wellness-biotech/"
+    "success": true,
+    "fetchedAt": "2026-12-01T03:21:01.983Z",
+    "itemCount": 21,
+    "usedFallback": false
   }
 ]

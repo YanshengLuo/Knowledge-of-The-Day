@@ -8,7 +8,7 @@
     "publicationName": "Metabolomics : Official journal of the Metabolomic Society",
     "journalName": "Metabolomics : Official journal of the Metabolomic Society",
     "publishedAt": "2026-11-28T00:00:00.000Z",
-    "fetchedAt": "2026-11-29T20:59:29.873Z",
+    "fetchedAt": "2026-12-01T03:16:51.864Z",
     "snippet": "To identify plasma metabolic signatures associated with early recurrence and platinum resistance in advanced ovarian cancer using longitudinal nuclear magnetic resonance (NMR)-based metabolomics combined with multivariate modelling and machine learning. Plasma samples from thirty-six patients undergoing upfront cytoreductive surgery and platinum-based chemo...",
     "tags": [
       "research",
@@ -23,9 +23,9 @@
       "ai"
     ],
     "isNewToday": false,
-    "importanceScore": 92,
+    "importanceScore": 82,
     "importanceSignals": [
-      "very recent",
+      "recent",
       "priority topic: computational biology, oncology",
       "high-signal source",
       "rich summary",
@@ -34,26 +34,23 @@
     "isFeatured": true
   },
   {
-    "id": "908a781bc9189af8",
-    "title": "Lethal clinical outcome and fibrotic contexture in refractory urothelial carcinoma harboring CCND1 amplification or Cyclin D1 overexpression.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43106618",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43106618",
+    "id": "afedc0d6810ab7ca",
+    "title": "ASPH as a prognostic biomarker and regulator of the tumor immune microenvironment in HBV-positive hepatocellular carcinoma.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43111045",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43111045",
     "source": "pubmed",
-    "publicationName": "British journal of cancer",
-    "journalName": "British journal of cancer",
+    "publicationName": "International immunopharmacology",
+    "journalName": "International immunopharmacology",
     "publishedAt": "2026-11-28T00:00:00.000Z",
-    "fetchedAt": "2026-11-29T20:59:29.873Z",
-    "snippet": "Urothelial carcinoma (UC) frequently harbors CCND1 amplification (CCND1) or Cyclin D1 overexpression (Cyclin D1), a key driver of cell cycle progression, while their associations with the prognosis, treatment response, and tumor microenvironment (TME) remains unclear. Eight independent UC cohorts were analyzed in this study, including four local cohorts (ZS...",
+    "fetchedAt": "2026-12-01T03:16:51.864Z",
+    "snippet": "Hepatitis B virus (HBV)-positive hepatocellular carcinoma (HCC) has poor clinical outcomes, but its prognostic determinants and immune mechanisms remain incompletely understood. Aspartate &#x3b2;-hydroxylase (ASPH) promotes tumor progression in several cancers; however, its prognostic and immunoregulatory roles in HBV-positive HCC are unclear. We investigat...",
     "tags": [
       "research",
       "pubmed",
       "Single-cell TME",
       "single-cell",
       "tumor microenvironment",
-      "Biomarkers in oncology",
-      "biomarker",
-      "patient stratification",
-      "oncology"
+      "biomarker"
     ],
     "topicBuckets": [
       "single-cell",
@@ -63,14 +60,85 @@
       "translational medicine"
     ],
     "isNewToday": false,
+    "importanceScore": 82,
     "importanceSignals": [
-      "very recent",
+      "recent",
       "priority topic: oncology, ai",
       "high-signal source",
       "rich summary",
       "rich metadata"
     ],
-    "importanceScore": 92,
+    "isFeatured": false
+  },
+  {
+    "id": "46a05b6127e98417",
+    "title": "Polyamine-based metabolic subtypes predict prognosis and immune landscape in colorectal cancer.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43110974",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43110974",
+    "source": "pubmed",
+    "publicationName": "Cancer treatment and research communications",
+    "journalName": "Cancer treatment and research communications",
+    "publishedAt": "2026-11-28T00:00:00.000Z",
+    "fetchedAt": "2026-12-01T03:16:51.864Z",
+    "snippet": "Polyamine metabolism (PAM) plays a critical role in tumor proliferation, immunomodulation, and metabolic reprogramming. However, its cellular heterogeneity, functional states, and clinical relevance within the colorectal cancer (CRC) tumor microenvironment remain largely undefined. We systematically analyzed single-cell RNA sequencing data from CRC to chara...",
+    "tags": [
+      "research",
+      "pubmed",
+      "Single-cell TME",
+      "single-cell",
+      "tumor microenvironment"
+    ],
+    "topicBuckets": [
+      "single-cell",
+      "oncology",
+      "immunology",
+      "ai",
+      "translational medicine"
+    ],
+    "isNewToday": false,
+    "importanceScore": 82,
+    "importanceSignals": [
+      "recent",
+      "priority topic: oncology, ai",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
+    "isFeatured": true
+  },
+  {
+    "id": "257c209fb1cec8c9",
+    "title": "Metabolic Reprogramming in Brain Tumours. Crosstalk between the Gut Microbiome, Kr&#xfc;ppel-Like Factors, and Tumour Progression.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43110412",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43110412",
+    "source": "pubmed",
+    "publicationName": "Ageing research reviews",
+    "journalName": "Ageing research reviews",
+    "publishedAt": "2026-11-28T00:00:00.000Z",
+    "fetchedAt": "2026-12-01T03:16:51.864Z",
+    "snippet": "Glioblastoma (GBM) is characterised by extensive metabolic plasticity, enabling tumour cells to adapt to nutrient limitation, hypoxia, oxidative stress and therapeutic pressure. These adaptations involve coordinated changes in glucose utilisation, amino acid metabolism, lipid metabolism and mitochondrial function, which contribute to tumour growth, cellular...",
+    "tags": [
+      "research",
+      "pubmed",
+      "Spatial oncology",
+      "spatial transcriptomics",
+      "cancer"
+    ],
+    "topicBuckets": [
+      "spatial",
+      "oncology",
+      "computational biology",
+      "ai"
+    ],
+    "isNewToday": false,
+    "importanceScore": 82,
+    "importanceSignals": [
+      "recent",
+      "priority topic: oncology, computational biology",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
     "isFeatured": true
   },
   {
@@ -82,7 +150,7 @@
     "publicationName": "Naunyn-Schmiedeberg's archives of pharmacology",
     "journalName": "Naunyn-Schmiedeberg's archives of pharmacology",
     "publishedAt": "2026-11-28T00:00:00.000Z",
-    "fetchedAt": "2026-11-29T20:59:29.873Z",
+    "fetchedAt": "2026-12-01T03:16:51.864Z",
     "snippet": "Mitochondrial fatty acid &#x3b2;-oxidation (mtFAO) is increasingly recognized as a metabolic adaptation implicated in cancer progression and therapeutic resistance. However, clinically relevant mtFAO-associated candidates in bladder cancer (BLCA), particularly in the context of age-related tumor heterogeneity, remain incompletely characterized. We performed...",
     "tags": [
       "research",
@@ -99,292 +167,10 @@
       "translational medicine"
     ],
     "isNewToday": false,
-    "importanceScore": 92,
+    "importanceScore": 82,
     "importanceSignals": [
-      "very recent",
+      "recent",
       "priority topic: oncology, computational biology",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
-  },
-  {
-    "id": "c793a20781fcc5ab",
-    "title": "Autonomic phenotyping in overactive bladder: measurement challenges and a roadmap for clinical translation.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43106667",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43106667",
-    "source": "pubmed",
-    "publicationName": "International urology and nephrology",
-    "journalName": "International urology and nephrology",
-    "publishedAt": "2026-11-28T00:00:00.000Z",
-    "fetchedAt": "2026-11-29T20:59:29.873Z",
-    "snippet": "Overactive bladder (OAB) is clinically heterogeneous, and symptom-based classification provides limited insight into the mechanisms that drive treatment response. Autonomic nervous system dysregulation has been proposed as one contributor, but translation has been constrained by inconsistent physiological findings and non-standardized measurement. This narr...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Biomarkers in oncology",
-      "biomarker",
-      "patient stratification",
-      "oncology"
-    ],
-    "topicBuckets": [
-      "translational medicine",
-      "oncology",
-      "ai"
-    ],
-    "isNewToday": false,
-    "importanceScore": 92,
-    "importanceSignals": [
-      "very recent",
-      "priority topic: translational medicine, oncology",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
-  },
-  {
-    "id": "fe8865c418580cfd",
-    "title": "Revisiting the core transcriptional programs of meningioma.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43106632",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43106632",
-    "source": "pubmed",
-    "publicationName": "Journal of neuro-oncology",
-    "journalName": "Journal of neuro-oncology",
-    "publishedAt": "2026-11-28T00:00:00.000Z",
-    "fetchedAt": "2026-11-29T20:59:29.873Z",
-    "snippet": "Meningiomas encompass diverse transcriptional programs. We aimed to revisit their core programs and clarify their biological and clinical significance. We integrated public single-cell datasets with adult and fetal meningeal references, together with bulk RNA sequencing from institutional and public cohorts. Recurrent transcriptional metaprograms were ident...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Biomarkers in oncology",
-      "biomarker",
-      "patient stratification",
-      "oncology"
-    ],
-    "topicBuckets": [
-      "translational medicine",
-      "oncology",
-      "ai",
-      "single-cell"
-    ],
-    "isNewToday": false,
-    "importanceScore": 92,
-    "importanceSignals": [
-      "very recent",
-      "priority topic: translational medicine, oncology",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
-  },
-  {
-    "id": "227ec68773f36e24",
-    "title": "Emerging cancer-associated non-histone post-translational modifications: mechanisms, biological functions, profiling technologies, and clinical translation.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43106627",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43106627",
-    "source": "pubmed",
-    "publicationName": "Experimental hematology & oncology",
-    "journalName": "Experimental hematology & oncology",
-    "publishedAt": "2026-11-28T00:00:00.000Z",
-    "fetchedAt": "2026-11-29T20:59:29.873Z",
-    "snippet": "Protein post-translational modifications (PTMs) regulate fundamental cellular processes and contribute to physiological homeostasis. Recently, emerging cancer-associated non-histone PTMs, including various acylations, lipidations, small ubiquitin-like modifier (SUMO) conjugation, S-sulfhydration (persulfidation), and S-nitrosylation, have attracted increasi...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Biomarkers in oncology",
-      "biomarker",
-      "patient stratification",
-      "oncology"
-    ],
-    "topicBuckets": [
-      "translational medicine",
-      "oncology"
-    ],
-    "isNewToday": false,
-    "importanceScore": 82,
-    "importanceSignals": [
-      "very recent",
-      "priority topic: translational medicine, oncology",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
-  },
-  {
-    "id": "32b350bcd776aec9",
-    "title": "Co-mutations in ctDNA impact clinical outcomes in Danish EML4-ALK-positive NSCLC patients.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43106619",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43106619",
-    "source": "pubmed",
-    "publicationName": "British journal of cancer",
-    "journalName": "British journal of cancer",
-    "publishedAt": "2026-11-28T00:00:00.000Z",
-    "fetchedAt": "2026-11-29T20:59:29.873Z",
-    "snippet": "Outcomes for patients with EML4-ALK-positive non-small cell lung cancer (NSCLC) remain variable despite first-line (1&#x2009;L) ALK tyrosine kinase inhibitor (TKI) therapy. We investigated whether co-mutations detected in circulating tumor DNA (ctDNA) are associated with clinical outcomes. Seventy-two patients with EML4-ALK-positive NSCLC receiving 1&#x2009...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Biomarkers in oncology",
-      "biomarker",
-      "patient stratification",
-      "oncology"
-    ],
-    "topicBuckets": [
-      "translational medicine",
-      "oncology",
-      "ai"
-    ],
-    "isNewToday": false,
-    "importanceScore": 92,
-    "importanceSignals": [
-      "very recent",
-      "priority topic: translational medicine, oncology",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
-  },
-  {
-    "id": "5c298584e4a646d7",
-    "title": "Oncologic Safety of Ovarian Preservation in Neuroendocrine Cervical Carcinoma: A Multicenter, Retrospective Cohort Study.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43106567",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43106567",
-    "source": "pubmed",
-    "publicationName": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
-    "journalName": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
-    "publishedAt": "2026-11-28T00:00:00.000Z",
-    "fetchedAt": "2026-11-29T20:59:29.873Z",
-    "snippet": "Neuroendocrine cervical carcinoma (NECC) is a rare aggressive malignancy with a predilection for young women, yet high-quality evidence guiding ovarian preservation (OP) remains scarce. In this multicenter retrospective cohort study, 492 NECC patients were younger and had a lower OP rate than contemporaneous 12&#xa0;727 patients with other cervical cancer h...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Biomarkers in oncology",
-      "biomarker",
-      "patient stratification",
-      "oncology"
-    ],
-    "topicBuckets": [
-      "translational medicine",
-      "oncology",
-      "ai"
-    ],
-    "isNewToday": false,
-    "importanceScore": 92,
-    "importanceSignals": [
-      "very recent",
-      "priority topic: translational medicine, oncology",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
-  },
-  {
-    "id": "0acab583d97c02de",
-    "title": "Cancer Stem Cells: Biology, Clinical Challenges, and Therapeutic Innovation (Review).",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43106400",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43106400",
-    "source": "pubmed",
-    "publicationName": "Stem cell reviews and reports",
-    "journalName": "Stem cell reviews and reports",
-    "publishedAt": "2026-11-28T00:00:00.000Z",
-    "fetchedAt": "2026-11-29T20:59:29.873Z",
-    "snippet": "Cancer stem cells (CSCs) are a resilient subpopulation of cells within tumors that possess the capacity for self-renewal, multilineage differentiation, and increased resistance to conventional therapeutics. Their crucial roles in tumor initiation, progression, metastasis, and recurrence have positioned them as vital targets in modern oncology. Recent advanc...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Biomarkers in oncology",
-      "biomarker",
-      "patient stratification",
-      "oncology"
-    ],
-    "topicBuckets": [
-      "translational medicine",
-      "oncology",
-      "biotech"
-    ],
-    "isNewToday": false,
-    "importanceScore": 82,
-    "importanceSignals": [
-      "very recent",
-      "priority topic: translational medicine, oncology",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
-  },
-  {
-    "id": "fbfdc2c0c1ff4f7b",
-    "title": "Leiomyosarcoma: First-Line Therapy Options.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43106346",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43106346",
-    "source": "pubmed",
-    "publicationName": "Current treatment options in oncology",
-    "journalName": "Current treatment options in oncology",
-    "publishedAt": "2026-11-28T00:00:00.000Z",
-    "fetchedAt": "2026-11-29T20:59:29.873Z",
-    "snippet": "The therapeutic landscape of advanced leiomyosarcoma (LMS) is evolving, but anthracycline-based chemotherapy remains the cornerstone of first-line treatment, with gemcitabine-based regimens representing an alternative in selected patients. The LMS04 trial challenged doxorubicin monotherapy, demonstrating improved progression-free and overall survival with d...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Biomarkers in oncology",
-      "biomarker",
-      "patient stratification",
-      "oncology"
-    ],
-    "topicBuckets": [
-      "translational medicine",
-      "oncology",
-      "ai"
-    ],
-    "isNewToday": false,
-    "importanceScore": 92,
-    "importanceSignals": [
-      "very recent",
-      "priority topic: translational medicine, oncology",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
-  },
-  {
-    "id": "4830cc835e01c52f",
-    "title": "Integrated multi&#x2011;omics, interpretable machine learning, network toxicology, and molecular docking reveal potential mechanisms underlying tobacco-specific nitrosamines&#x2011;associated lung adenocarcinoma.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43106340",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43106340",
-    "source": "pubmed",
-    "publicationName": "Molecular diversity",
-    "journalName": "Molecular diversity",
-    "publishedAt": "2026-11-28T00:00:00.000Z",
-    "fetchedAt": "2026-11-29T20:59:29.873Z",
-    "snippet": "Lung adenocarcinoma (LUAD) exhibits early invasion and metastasis, resulting in unsatisfactory clinical prognosis and treatment outcomes. Tobacco-specific nitrosamines (TSNAs), major carcinogens derived from tobacco, are pivotal drivers of smoking-associated LUAD tumorigenesis, with representative components including N&#x2011;nitrosonornicotine (NNN), 4&#x...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Biomarkers in oncology",
-      "biomarker",
-      "patient stratification",
-      "oncology",
-      "machine learning"
-    ],
-    "topicBuckets": [
-      "translational medicine",
-      "oncology",
-      "ai",
-      "computational biology"
-    ],
-    "isNewToday": false,
-    "importanceScore": 92,
-    "importanceSignals": [
-      "very recent",
-      "priority topic: translational medicine, oncology",
       "high-signal source",
       "rich summary",
       "rich metadata"

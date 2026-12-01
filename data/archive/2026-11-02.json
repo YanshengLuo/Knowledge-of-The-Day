@@ -1,34 +1,68 @@
 [
   {
-    "id": "1ac5ff4cf31f5e03",
-    "title": "Pectin as a Multifunctional Therapeutic Platform for Ulcerative Colitis: Integrating Colonic Targeting, Microbiota Remodeling, and Antioxidant Synergy.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43093322",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43093322",
+    "id": "06491cef60dd8d3e",
+    "title": "Joint analysis of expression and variation in single-cell transcriptomic data by scMutEx.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43111270",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43111270",
     "source": "pubmed",
-    "publicationName": "Pharmaceuticals (Basel, Switzerland)",
-    "journalName": "Pharmaceuticals (Basel, Switzerland)",
+    "publicationName": "Briefings in bioinformatics",
+    "journalName": "Briefings in bioinformatics",
     "publishedAt": "2026-11-02T00:00:00.000Z",
-    "fetchedAt": "2026-11-26T21:59:05.239Z",
-    "snippet": "Ulcerative colitis (UC) is a refractory intestinal disease characterized by chronic colonic mucosal inflammation, oxidative stress imbalance, and gut microbiota dysbiosis. Existing drugs partially control inflammation but may not simultaneously achieve adequate colonic drug exposure, systemic safety, and sustained efficacy. Pectin, which resists gastric and...",
+    "fetchedAt": "2026-12-01T03:16:51.864Z",
+    "snippet": "Characterizing somatic mutations from single-cell transcriptomic data and jointly analyzing them with gene expression are essential for the precise dissection of tumor heterogeneity. In this study, we introduce Single-cell Mutation and Gene Expression Integration (scMutEx), a comprehensive framework designed for the direct detection of somatic mutations fro...",
     "tags": [
       "research",
       "pubmed",
-      "Gene therapy inflammation",
-      "gene therapy",
-      "mRNA delivery",
-      "inflammation"
+      "Single-cell TME",
+      "single-cell",
+      "tumor microenvironment"
     ],
     "topicBuckets": [
-      "gene therapy",
-      "immunology",
-      "ai",
-      "computational biology"
+      "single-cell",
+      "oncology",
+      "immunology"
+    ],
+    "isNewToday": false,
+    "importanceScore": 55,
+    "importanceSignals": [
+      "published this month",
+      "priority topic: oncology",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
+    "isFeatured": true
+  },
+  {
+    "id": "e0e7c64250da003f",
+    "title": "PheScape: dissecting multiscale phenotypic landscapes of spatial niches via diffusion bridge and hierarchical alignment of unmatched samples.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43111271",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43111271",
+    "source": "pubmed",
+    "publicationName": "Briefings in bioinformatics",
+    "journalName": "Briefings in bioinformatics",
+    "publishedAt": "2026-11-02T00:00:00.000Z",
+    "fetchedAt": "2026-12-01T03:16:51.864Z",
+    "snippet": "Spatial multiomics integration has advanced the joint interpretation of tissue ecosystems and clinical outcomes. However, challenges such as distribution heterogeneity and limited sample correspondence across omics layers impede the construction of clinically interpretable phenotypic landscapes. Here, we propose PheScape, a diffusion framework that bridges....",
+    "tags": [
+      "research",
+      "pubmed",
+      "Spatial oncology",
+      "spatial transcriptomics",
+      "cancer",
+      "spatial"
+    ],
+    "topicBuckets": [
+      "spatial",
+      "oncology",
+      "computational biology",
+      "translational medicine"
     ],
     "isNewToday": false,
     "importanceScore": 75,
     "importanceSignals": [
       "published this month",
-      "priority topic: gene therapy, ai",
+      "priority topic: oncology, computational biology",
       "high-signal source",
       "rich summary",
       "rich metadata"
