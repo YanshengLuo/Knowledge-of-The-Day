@@ -1,28 +1,28 @@
 [
   {
-    "id": "5cc088e8b95ba3d1",
-    "title": "Differentiation Therapy in Acute Myeloid Leukemia: Advances in Phenotypic Screening and CRISPR-Based Functional Genomics.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43108541",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43108541",
+    "id": "192c4830cd69910c",
+    "title": "End-to-end deep learning versus machine learning for biomarker discovery in cancer genomes.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43114554",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43114554",
     "source": "pubmed",
-    "publicationName": "Acta haematologica",
-    "journalName": "Acta haematologica",
+    "publicationName": "Genome medicine",
+    "journalName": "Genome medicine",
     "publishedAt": "2026-11-27T00:00:00.000Z",
-    "fetchedAt": "2026-12-01T03:16:51.864Z",
-    "snippet": "Acute myeloid leukemia (AML) is a clinically and genetically heterogeneous malignancy characterized by a differentiation block in myeloid progenitors. Although advances in molecular targeted therapies have improved outcomes in selected subgroups, long-term prognosis remains poor for many patients. Differentiation therapy, exemplified by the success of all-t...",
+    "fetchedAt": "2026-12-02T11:22:09.886Z",
+    "snippet": "Accurate determination of genomic biomarkers from tumor sequencing is fundamental to precision oncology. In practice, biomarker inference relies on computational pipelines that compress high-dimensional data into predefined summaries that may not fully capture the complexity of cancer genomes. Deep learning (DL) offers an end-to-end alternative by learning....",
     "tags": [
       "research",
       "pubmed",
       "Computational oncology",
       "computational biology",
       "oncology",
-      "crispr"
+      "biomarker",
+      "machine learning"
     ],
     "topicBuckets": [
       "computational biology",
       "oncology",
       "ai",
-      "gene therapy",
       "translational medicine"
     ],
     "isNewToday": false,
@@ -37,16 +37,16 @@
     "isFeatured": true
   },
   {
-    "id": "c41be07af7467879",
-    "title": "Endothelial RRM2B-dependent mitochondrial DNA signalling drives Doxorubicin-cardiotoxicity.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43104142",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43104142",
+    "id": "31ae8741c19a6187",
+    "title": "Restoration of Rb Tumor Suppressor Function in Retinoblastoma with Intravitreal GPC2-Targeted RB1 mRNA Lipid Nanoparticles.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43117307",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43117307",
     "source": "pubmed",
-    "publicationName": "EMBO molecular medicine",
-    "journalName": "EMBO molecular medicine",
+    "publicationName": "ACS nano",
+    "journalName": "ACS nano",
     "publishedAt": "2026-11-27T00:00:00.000Z",
-    "fetchedAt": "2026-12-01T03:16:51.864Z",
-    "snippet": "Doxorubicin remains a mainstay of cancer therapy, yet its clinical use is constrained by severe cardiotoxicity, classically attributed to cardiomyocyte death. Here, we identify endothelial inflammation driven by mitochondrial DNA (mtDNA) turnover and release as a critical mediator of Doxorubicin-induced cardiac injury. In vivo, a standard Doxorubicin regime...",
+    "fetchedAt": "2026-12-02T11:22:09.886Z",
+    "snippet": "Loss of RB1, the first identified tumor suppressor gene, is an oncogenic hallmark of retinoblastoma, a malignant pediatric tumor of the developing retina. Restoration of RB1 and consequent reactivation of the Rb tumor suppressor protein represent an ideal gene therapy against the disease. Here, we employed lipid nanoparticles (LNPs) targeting GPC2, a retino...",
     "tags": [
       "research",
       "pubmed",
@@ -59,50 +59,13 @@
       "gene therapy",
       "immunology",
       "ai",
-      "oncology",
-      "translational medicine"
+      "oncology"
     ],
     "isNewToday": false,
     "importanceScore": 82,
     "importanceSignals": [
       "recent",
       "priority topic: gene therapy, ai",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
-  },
-  {
-    "id": "a48e66a83779c818",
-    "title": "Cell death at the crossroads of metabolism and intestinal inflammation in GSDIb-Associated IBD: Mechanisms, biomarkers, and therapeutic targets.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43103571",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43103571",
-    "source": "pubmed",
-    "publicationName": "Experimental cell research",
-    "journalName": "Experimental cell research",
-    "publishedAt": "2026-11-27T00:00:00.000Z",
-    "fetchedAt": "2026-12-01T03:16:51.864Z",
-    "snippet": "Glycogen storage disease type Ib (GSDIb) is an autosomal recessive metabolic disorder caused by biallelic pathogenic variants in SLC37A4, which encodes the glucose-6-phosphate transporter (G6PT). In addition to the metabolic manifestations shared with other forms of GSD-I, GSDIb is characterized by neutropenia, neutrophil dysfunction, and an inflammatory bo...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Gene therapy inflammation",
-      "gene therapy",
-      "mRNA delivery",
-      "inflammation",
-      "biomarker"
-    ],
-    "topicBuckets": [
-      "gene therapy",
-      "immunology",
-      "translational medicine"
-    ],
-    "isNewToday": false,
-    "importanceScore": 72,
-    "importanceSignals": [
-      "recent",
-      "priority topic: gene therapy, translational medicine",
       "high-signal source",
       "rich summary",
       "rich metadata"

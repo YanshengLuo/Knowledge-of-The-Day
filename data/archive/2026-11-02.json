@@ -1,32 +1,31 @@
 [
   {
-    "id": "06491cef60dd8d3e",
-    "title": "Joint analysis of expression and variation in single-cell transcriptomic data by scMutEx.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43111270",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43111270",
+    "id": "689cb7e4dd1127a7",
+    "title": "Integrating physics-based modeling and artificial intelligence in protein structure and interaction analysis.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43115050",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43115050",
     "source": "pubmed",
     "publicationName": "Briefings in bioinformatics",
     "journalName": "Briefings in bioinformatics",
     "publishedAt": "2026-11-02T00:00:00.000Z",
-    "fetchedAt": "2026-12-01T03:16:51.864Z",
-    "snippet": "Characterizing somatic mutations from single-cell transcriptomic data and jointly analyzing them with gene expression are essential for the precise dissection of tumor heterogeneity. In this study, we introduce Single-cell Mutation and Gene Expression Integration (scMutEx), a comprehensive framework designed for the direct detection of somatic mutations fro...",
+    "fetchedAt": "2026-12-02T11:22:09.886Z",
+    "snippet": "Computational three-dimensional molecular modeling has long played a central role in structural biology, enabling the exploration of protein structure and molecular interactions in the absence of complete experimental data. Classical approaches such as comparative modeling, protein-ligand docking, protein-protein docking, molecular dynamics, and interaction...",
     "tags": [
       "research",
       "pubmed",
-      "Single-cell TME",
-      "single-cell",
-      "tumor microenvironment"
+      "Computational oncology",
+      "computational biology",
+      "oncology"
     ],
     "topicBuckets": [
-      "single-cell",
+      "computational biology",
       "oncology",
-      "immunology"
+      "ai"
     ],
     "isNewToday": false,
-    "importanceScore": 55,
+    "importanceScore": 68,
     "importanceSignals": [
-      "published this month",
-      "priority topic: oncology",
+      "priority topic: computational biology, oncology",
       "high-signal source",
       "rich summary",
       "rich metadata"
@@ -42,7 +41,7 @@
     "publicationName": "Briefings in bioinformatics",
     "journalName": "Briefings in bioinformatics",
     "publishedAt": "2026-11-02T00:00:00.000Z",
-    "fetchedAt": "2026-12-01T03:16:51.864Z",
+    "fetchedAt": "2026-12-02T11:22:09.886Z",
     "snippet": "Spatial multiomics integration has advanced the joint interpretation of tissue ecosystems and clinical outcomes. However, challenges such as distribution heterogeneity and limited sample correspondence across omics layers impede the construction of clinically interpretable phenotypic landscapes. Here, we propose PheScape, a diffusion framework that bridges....",
     "tags": [
       "research",
@@ -59,9 +58,8 @@
       "translational medicine"
     ],
     "isNewToday": false,
-    "importanceScore": 75,
+    "importanceScore": 68,
     "importanceSignals": [
-      "published this month",
       "priority topic: oncology, computational biology",
       "high-signal source",
       "rich summary",
