@@ -7,7 +7,7 @@
     "source": "biospace",
     "publicationName": "BioSpace",
     "publishedAt": "2026-12-01T17:14:30.000Z",
-    "fetchedAt": "2026-12-02T11:22:09.357Z",
+    "fetchedAt": "2026-12-03T15:20:37.428Z",
     "snippet": "Bretisilocin, picked up by AbbVie last year for $1.2 billion, showed rapid reductions on a key depression scale in a Phase 2 trial despite struggling on durability. AbbVie will launch a late-stage program for the brief-duration psychedelic before the end of this year.",
     "tags": [
       "biotech",
@@ -35,7 +35,7 @@
     "source": "biospace",
     "publicationName": "BioSpace",
     "publishedAt": "2026-12-01T15:02:55.000Z",
-    "fetchedAt": "2026-12-02T11:22:09.357Z",
+    "fetchedAt": "2026-12-03T15:20:37.428Z",
     "snippet": "Biolojic Design, which already counts Merck, Teva and Nektar as partners, is focused on autoimmune conditions and oncology.",
     "tags": [
       "biotech",
@@ -48,120 +48,123 @@
       "immunology"
     ],
     "isNewToday": false,
-    "importanceScore": 74,
+    "importanceScore": 64,
     "importanceSignals": [
-      "very recent",
+      "recent",
       "priority topic: ai, oncology",
+      "rich metadata"
+    ],
+    "isFeatured": false
+  },
+  {
+    "id": "51c392d676eb88e3",
+    "title": "Structure Based Immune Profiling Using Multiplex Immunofluorescence Images for Prostate Cancer.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43126810",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43126810",
+    "source": "pubmed",
+    "publicationName": "Cancer medicine",
+    "journalName": "Cancer medicine",
+    "publishedAt": "2026-12-01T00:00:00.000Z",
+    "fetchedAt": "2026-12-03T15:20:37.891Z",
+    "snippet": "Prostate cancer (PCa) is the second leading cause of cancer-related deaths among men in 48 countries. Traditional treatment for PCa includes surgery, radiation, hormonal therapy and chemotherapy in various combinations. In recent years, immunotherapy has emerged as a promising approach, targeting checkpoint molecules or their ligands to achieve improved res...",
+    "tags": [
+      "research",
+      "pubmed",
+      "Computational oncology",
+      "computational biology",
+      "oncology",
+      "Single-cell TME",
+      "single-cell",
+      "tumor microenvironment",
+      "Biomarkers in oncology",
+      "biomarker",
+      "patient stratification"
+    ],
+    "topicBuckets": [
+      "computational biology",
+      "oncology",
+      "immunology",
+      "single-cell",
+      "translational medicine"
+    ],
+    "isNewToday": false,
+    "importanceSignals": [
+      "recent",
+      "priority topic: computational biology, oncology",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
+    "importanceScore": 82,
+    "isFeatured": true
+  },
+  {
+    "id": "16ce29bc0e3642ec",
+    "title": "Signaling granules formed by oncogenic NTRK2 fusion proteins sequester and activate proteins that regulate multiple cellular processes to drive oncogenic activity.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43122563",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43122563",
+    "source": "pubmed",
+    "publicationName": "Cell cycle (Georgetown, Tex.)",
+    "journalName": "Cell cycle (Georgetown, Tex.)",
+    "publishedAt": "2026-12-01T00:00:00.000Z",
+    "fetchedAt": "2026-12-03T15:20:37.891Z",
+    "snippet": "Oncogenic NTRK fusion proteins form cytoplasmic protein complexes that mediate aberrant oncogenic signaling. Although these complexes are recognized as important signaling mediators, their precise molecular composition and broader biological functions remain poorly understood. In this study, we successfully extracted signaling granules formed by the oncogen...",
+    "tags": [
+      "research",
+      "pubmed",
+      "Computational oncology",
+      "computational biology",
+      "oncology"
+    ],
+    "topicBuckets": [
+      "computational biology",
+      "oncology",
+      "ai"
+    ],
+    "isNewToday": false,
+    "importanceScore": 82,
+    "importanceSignals": [
+      "recent",
+      "priority topic: computational biology, oncology",
+      "high-signal source",
+      "rich summary",
       "rich metadata"
     ],
     "isFeatured": true
   },
   {
-    "id": "03cbdf2f3013510a",
-    "title": "The top 5 highest priced drugs launched in 2025",
-    "url": "https://www.biospace.com/business/the-top-5-highest-priced-drugs-launched-in-2025",
-    "canonicalUrl": "https://www.biospace.com/business/the-top-5-highest-priced-drugs-launched-in-2025",
-    "source": "biospace",
-    "publicationName": "BioSpace",
-    "publishedAt": "2026-12-01T14:41:00.000Z",
-    "fetchedAt": "2026-12-02T11:22:09.357Z",
-    "snippet": "Launch prices for drugs are on the rise as treatments become more advanced and require specialized development and manufacturing. These therapies topped the charts last year.",
+    "id": "69c791c6bc71034a",
+    "title": "MDM2 GENOMICS AND IMMUNE DYNAMICS IN LUNG CANCER: A BRIEF COMPUTATIONAL ANALYSIS.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43122444",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43122444",
+    "source": "pubmed",
+    "publicationName": "Experimental oncology",
+    "journalName": "Experimental oncology",
+    "publishedAt": "2026-12-01T00:00:00.000Z",
+    "fetchedAt": "2026-12-03T15:20:37.891Z",
+    "snippet": "Lung cancer heterogeneity poses significant challenges for precision oncology, necessitating integrative approaches to unravel subtype-specific molecular-immune interactions. MDM2, encoded at chromosomal locus 12q15, is a key negative regulator of the tumor suppressor p53 and is frequently amplified or overexpressed in non-small cell lung cancer (NSCLC). De...",
     "tags": [
-      "biotech",
-      "industry"
+      "research",
+      "pubmed",
+      "Computational oncology",
+      "computational biology",
+      "oncology"
     ],
     "topicBuckets": [
-      "biotech"
+      "computational biology",
+      "oncology",
+      "immunology"
     ],
     "isNewToday": false,
-    "importanceScore": 70,
+    "importanceScore": 72,
     "importanceSignals": [
-      "very recent",
-      "rich metadata",
-      "featured placement signal"
-    ],
-    "isFeatured": false
-  },
-  {
-    "id": "dd573a75ca5ab5d6",
-    "title": "Sara Brenner to lead FDA again as Diamantas prepares to step down",
-    "url": "https://www.biospace.com/fda/sara-brenner-to-lead-fda-again-as-diamantas-prepares-to-step-down",
-    "canonicalUrl": "https://www.biospace.com/fda/sara-brenner-to-lead-fda-again-as-diamantas-prepares-to-step-down",
-    "source": "biospace",
-    "publicationName": "BioSpace",
-    "publishedAt": "2026-12-01T14:35:51.000Z",
-    "fetchedAt": "2026-12-02T11:22:09.357Z",
-    "snippet": "The preventative medicine doctor and current Health Department advisor will serve as acting commissioner of the FDA for the second time in two years following the White House’s change of heart on Heidi Overton.",
-    "tags": [
-      "biotech",
-      "industry"
-    ],
-    "topicBuckets": [
-      "ai",
-      "biotech"
-    ],
-    "isNewToday": false,
-    "importanceScore": 70,
-    "importanceSignals": [
-      "very recent",
-      "priority topic: ai",
+      "recent",
+      "priority topic: computational biology, oncology",
+      "high-signal source",
       "rich summary",
       "rich metadata"
     ],
-    "isFeatured": false
-  },
-  {
-    "id": "5a0a6bd1c934557c",
-    "title": "Shionogi buys antifungal partner for up to $1.6B, expanding infectious disease portfolio",
-    "url": "https://www.biospace.com/business/shionogi-buys-antifungal-partner-for-up-to-1-6b-expanding-infectious-disease-portfolio",
-    "canonicalUrl": "https://www.biospace.com/business/shionogi-buys-antifungal-partner-for-up-to-1-6b-expanding-infectious-disease-portfolio",
-    "source": "biospace",
-    "publicationName": "BioSpace",
-    "publishedAt": "2026-12-01T14:30:03.000Z",
-    "fetchedAt": "2026-12-02T11:22:09.357Z",
-    "snippet": "Japan’s Shionogi will buy U.K.-based F2G, a biotech developing the novel antifungal olorofim for aspergillus, a type of mold that can cause severe infections.",
-    "tags": [
-      "biotech",
-      "industry"
-    ],
-    "topicBuckets": [
-      "biotech"
-    ],
-    "isNewToday": false,
-    "importanceScore": 54,
-    "importanceSignals": [
-      "very recent",
-      "rich metadata"
-    ],
-    "isFeatured": false
-  },
-  {
-    "id": "2442ef95c350653f",
-    "title": "Cardiovascular outcomes trials changed practice. Now they’re killing innovation",
-    "url": "https://www.biospace.com/drug-development/opinion-cardiovascular-outcomes-trials-changed-practice-now-theyre-killing-innovation",
-    "canonicalUrl": "https://www.biospace.com/drug-development/opinion-cardiovascular-outcomes-trials-changed-practice-now-theyre-killing-innovation",
-    "source": "biospace",
-    "publicationName": "BioSpace",
-    "publishedAt": "2026-12-01T05:01:00.000Z",
-    "fetchedAt": "2026-12-02T11:22:09.357Z",
-    "snippet": "Novartis’ and Novo’s recent cardio stumbles shine a light on the burden of massive, expensive and long-running studies; these failures risk deterring future investment.",
-    "tags": [
-      "biotech",
-      "industry"
-    ],
-    "topicBuckets": [
-      "ai",
-      "biotech",
-      "funding"
-    ],
-    "isNewToday": false,
-    "importanceScore": 64,
-    "importanceSignals": [
-      "very recent",
-      "priority topic: ai",
-      "rich metadata"
-    ],
-    "isFeatured": false
+    "isFeatured": true
   },
   {
     "id": "53b75f199fe4a6e3",
@@ -172,7 +175,7 @@
     "publicationName": "Cell reports. Medicine",
     "journalName": "Cell reports. Medicine",
     "publishedAt": "2026-12-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-02T11:22:09.886Z",
+    "fetchedAt": "2026-12-03T15:20:37.891Z",
     "snippet": "The immunosuppressive tumor microenvironment (TME) impairs the anti-tumor functions of CD8cytotoxic T lymphocytes (CTLs). Here, we identify SPTBN2 spectrin as a pivotal immunosuppressive regulator induced in CTLs by nutrient deprivation and activation. In human pancreatic and colorectal cancers, high SPTBN2 expression correlates with reduced CTL infiltratio...",
     "tags": [
       "research",
@@ -187,9 +190,9 @@
       "ai"
     ],
     "isNewToday": false,
-    "importanceScore": 92,
+    "importanceScore": 82,
     "importanceSignals": [
-      "very recent",
+      "recent",
       "priority topic: computational biology, oncology",
       "high-signal source",
       "rich summary",
@@ -198,245 +201,107 @@
     "isFeatured": true
   },
   {
-    "id": "5bffba6043b5565c",
-    "title": "Artificial intelligence and computational approaches involving PALB2 gene alterations: a scoping review of variant interpretation and clinical implications.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43117627",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43117627",
+    "id": "d238e213a6a03591",
+    "title": "Identification of the Mechanisms of Hesperidin Against Hepatocellular Carcinoma Through Integrated Network Pharmacology, Molecular Dynamics Simulation, Machine Learning, and Single-Cell Analysis.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43121841",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43121841",
     "source": "pubmed",
-    "publicationName": "Medical oncology (Northwood, London, England)",
-    "journalName": "Medical oncology (Northwood, London, England)",
+    "publicationName": "Food science & nutrition",
+    "journalName": "Food science & nutrition",
     "publishedAt": "2026-12-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-02T11:22:09.886Z",
-    "snippet": "The Partner and Localizer of BRCA2 (PALB2) gene is a key component of homologous recombination DNA repair, and its alterations are associated with increased risks of breast, ovarian, pancreatic, and other cancers. Artificial intelligence (AI) has emerged as a promising tool to improve genomic interpretation, variant classification, and precision oncology de...",
+    "fetchedAt": "2026-12-03T15:20:37.891Z",
+    "snippet": "Hepatocellular carcinoma (HCC) is a major global health challenge characterized by poor prognosis and limited therapeutic options. Hesperidin, a bioactive dietary polyphenol, has potential antitumor properties, but its molecular targets in HCC remain incompletely understood. This study integrated network pharmacology, bioinformatics, machine learning, singl...",
     "tags": [
       "research",
       "pubmed",
-      "Computational oncology",
-      "computational biology",
-      "oncology"
+      "Single-cell TME",
+      "single-cell",
+      "tumor microenvironment",
+      "machine learning"
     ],
     "topicBuckets": [
-      "computational biology",
+      "single-cell",
       "oncology",
+      "immunology",
       "ai",
-      "translational medicine"
-    ],
-    "isNewToday": false,
-    "importanceScore": 92,
-    "importanceSignals": [
-      "very recent",
-      "priority topic: computational biology, oncology",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
-  },
-  {
-    "id": "c405553059a52bff",
-    "title": "Extracellular Vesicles Proteomics-Based Machine-Learning Model Predicts Immunotherapy Response in NSCLC.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43113329",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43113329",
-    "source": "pubmed",
-    "publicationName": "Journal of extracellular vesicles",
-    "journalName": "Journal of extracellular vesicles",
-    "publishedAt": "2026-12-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-02T11:22:09.886Z",
-    "snippet": "Lung cancer remains the most common cause of cancer mortality worldwide. While the introduction of immune checkpoint inhibitors has changed the treatment landscape in non-small cell lung cancer (NSCLC), primary and acquired resistance continue to limit their long-term efficacy. The identification of reliable, minimally invasive biomarkers to guide immunothe...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Computational oncology",
-      "computational biology",
-      "oncology",
-      "immunotherapy"
-    ],
-    "topicBuckets": [
-      "computational biology",
-      "oncology",
-      "ai",
-      "translational medicine",
-      "immunology"
-    ],
-    "isNewToday": false,
-    "importanceScore": 92,
-    "importanceSignals": [
-      "very recent",
-      "priority topic: computational biology, oncology",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
-  },
-  {
-    "id": "953c4d72e585ed7c",
-    "title": "Rapid immunostaining and high-resolution three-dimensional light-sheet microscopy of intact calcified tissues.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43120144",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43120144",
-    "source": "pubmed",
-    "publicationName": "Nature protocols",
-    "journalName": "Nature protocols",
-    "publishedAt": "2026-12-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-02T11:22:09.886Z",
-    "snippet": "High-resolution three-dimensional imaging is an important strategy for visualizing and analyzing complex skeletal tissue architecture and the bone marrow microenvironment. However, multicolor immunolabeling and imaging of intact skeletal tissues are technologically challenging. The current immunolabeling and clearing methods for intact skeletal elements are...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Single-cell TME",
-      "single-cell",
-      "tumor microenvironment"
-    ],
-    "topicBuckets": [
-      "single-cell",
-      "oncology",
-      "immunology",
-      "ai"
-    ],
-    "isNewToday": false,
-    "importanceScore": 82,
-    "importanceSignals": [
-      "very recent",
-      "priority topic: oncology, ai",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
-  },
-  {
-    "id": "9c05f0bb206bb1fe",
-    "title": "Single-Cell RNA Sequencing Unveils Immune Response Mechanisms to &#x3b2;-Emitting Radionuclide-Drug Conjugates in Refractory Solid Tumor Models.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43119474",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43119474",
-    "source": "pubmed",
-    "publicationName": "Journal of nuclear medicine : official publication, Society of Nuclear Medicine",
-    "journalName": "Journal of nuclear medicine : official publication, Society of Nuclear Medicine",
-    "publishedAt": "2026-12-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-02T11:22:09.886Z",
-    "snippet": "Combination therapy with radionuclide-drug conjugates (RDCs) and immune checkpoint inhibitors holds significant promise in treating refractory solid tumors. However, the mechanisms driving immune responses to RDCs remain unclear.We developed and evaluated an intercellular adhesion molecule 1 (ICAM1) antibody-I conjugate (ICAM1-I) for treating genomically st...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Single-cell TME",
-      "single-cell",
-      "tumor microenvironment"
-    ],
-    "topicBuckets": [
-      "single-cell",
-      "oncology",
-      "immunology",
-      "ai"
-    ],
-    "isNewToday": false,
-    "importanceScore": 82,
-    "importanceSignals": [
-      "very recent",
-      "priority topic: oncology, ai",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
-  },
-  {
-    "id": "5d4fae1db1313e9e",
-    "title": "HYDIN-mediated Hedgehog pathway regulates immune homeostasis of NK cells in tumor immune microenvironment.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43118771",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43118771",
-    "source": "pubmed",
-    "publicationName": "Clinics (Sao Paulo, Brazil)",
-    "journalName": "Clinics (Sao Paulo, Brazil)",
-    "publishedAt": "2026-12-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-02T11:22:09.886Z",
-    "snippet": "This study aimed to investigate the role and molecular mechanism of HYDIN in regulating NK cell homeostasis in the OC TME. A total of 120 patients with epithelial ovarian cancer were enrolled. GEPIA database analysis and immunohistochemistry were used to detect HYDIN and immune cell markers, and Spearman correlation analysis was performed. Single-cell RNA s...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Single-cell TME",
-      "single-cell",
-      "tumor microenvironment"
-    ],
-    "topicBuckets": [
-      "single-cell",
-      "oncology",
-      "immunology",
-      "ai"
-    ],
-    "isNewToday": false,
-    "importanceScore": 82,
-    "importanceSignals": [
-      "very recent",
-      "priority topic: oncology, ai",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
-  },
-  {
-    "id": "4ddbf1d54b6d8c3a",
-    "title": "Exploratory multi-cohort prioritization of dendritic-cell and plasma-cell expression programs in breast cancer.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43118700",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43118700",
-    "source": "pubmed",
-    "publicationName": "Experimental and molecular pathology",
-    "journalName": "Experimental and molecular pathology",
-    "publishedAt": "2026-12-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-02T11:22:09.886Z",
-    "snippet": "Bulk breast-cancer transcriptomes associate immune programs with patient outcome, and single-cell atlases resolve cell states, but no framework links cohort-level associations to patient-level cellular attribution and then to validation steps, leaving weak bulk signals unusable. We built an evidence-gated workflow that fills this gap by assigning each datas...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Single-cell TME",
-      "single-cell",
-      "tumor microenvironment"
-    ],
-    "topicBuckets": [
-      "single-cell",
-      "oncology",
-      "immunology"
-    ],
-    "isNewToday": false,
-    "importanceScore": 72,
-    "importanceSignals": [
-      "very recent",
-      "priority topic: oncology",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
-  },
-  {
-    "id": "dd8b7981b95758d0",
-    "title": "Single-cell transcriptomics identifies distinct immune microenvironments associated with metastatic potential in neuroendocrine tumors.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43116839",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43116839",
-    "source": "pubmed",
-    "publicationName": "European journal of endocrinology",
-    "journalName": "European journal of endocrinology",
-    "publishedAt": "2026-12-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-02T11:22:09.886Z",
-    "snippet": "Pituitary tumors (PTs) and pancreatic neuroendocrine tumors (pNETs) share neuroendocrine lineage characteristics but exhibit strikingly different metastatic behavior, with metastases occurring in approximately 60% of pNETs compared with only 0.2% of PTs. We hypothesized that differences in the tumor microenvironment, rather than intrinsic tumor cell program...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Single-cell TME",
-      "single-cell",
-      "tumor microenvironment"
-    ],
-    "topicBuckets": [
-      "single-cell",
-      "oncology",
-      "immunology",
       "computational biology"
     ],
     "isNewToday": false,
     "importanceScore": 82,
     "importanceSignals": [
-      "very recent",
-      "priority topic: oncology, computational biology",
+      "recent",
+      "priority topic: oncology, ai",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
+    "isFeatured": true
+  },
+  {
+    "id": "676ce852106d9097",
+    "title": "Conditional TERT Expression Protects OA-Driven Cartilage Degeneration Through Dual Anti-Senescence and Chondroprotective Effects.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43128035",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43128035",
+    "source": "pubmed",
+    "publicationName": "Aging cell",
+    "journalName": "Aging cell",
+    "publishedAt": "2026-12-01T00:00:00.000Z",
+    "fetchedAt": "2026-12-03T15:20:37.891Z",
+    "snippet": "Osteoarthritis (OA) is the most prevalent degenerative joint disorder, characterized by progressive cartilage degradation, synovial inflammation, and subchondral bone remodeling. Using a preclinical collagenase-induced OA mouse model, we demonstrated that conditional activation of telomerase reverse transcriptase (Tert) under the control of the p21 promoter...",
+    "tags": [
+      "research",
+      "pubmed",
+      "Gene therapy inflammation",
+      "gene therapy",
+      "mRNA delivery",
+      "inflammation"
+    ],
+    "topicBuckets": [
+      "gene therapy",
+      "immunology",
+      "computational biology",
+      "translational medicine"
+    ],
+    "isNewToday": false,
+    "importanceScore": 82,
+    "importanceSignals": [
+      "recent",
+      "priority topic: gene therapy, computational biology",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
+    "isFeatured": true
+  },
+  {
+    "id": "fd287fec105fa375",
+    "title": "Shouhui Tongbian Capsule Alleviates Depressive-Associated Behavior and Dopaminergic Neurodegeneration in a Mouse Model of Parkinson's Disease Depression.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43127983",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43127983",
+    "source": "pubmed",
+    "publicationName": "CNS neuroscience & therapeutics",
+    "journalName": "CNS neuroscience & therapeutics",
+    "publishedAt": "2026-12-01T00:00:00.000Z",
+    "fetchedAt": "2026-12-03T15:20:37.891Z",
+    "snippet": "Parkinson's disease depression (PDD), linked to gut-brain axis dysregulation, lacks effective pharmacotherapy. Shouhui Tongbian Capsule (SHTB), a gut-modulating agent, was investigated for antidepressant-like effects and gut-brain mechanisms in a murine PDD model. Network pharmacology predicted SHTB targets for PDD. A murine PDD model was established using....",
+    "tags": [
+      "research",
+      "pubmed",
+      "Gene therapy inflammation",
+      "gene therapy",
+      "mRNA delivery",
+      "inflammation"
+    ],
+    "topicBuckets": [
+      "gene therapy",
+      "immunology",
+      "ai"
+    ],
+    "isNewToday": false,
+    "importanceScore": 72,
+    "importanceSignals": [
+      "recent",
+      "priority topic: gene therapy, ai",
       "high-signal source",
       "rich summary",
       "rich metadata"
@@ -452,7 +317,7 @@
     "publicationName": "The Lancet. Infectious diseases",
     "journalName": "The Lancet. Infectious diseases",
     "publishedAt": "2026-12-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-02T11:22:09.886Z",
+    "fetchedAt": "2026-12-03T15:20:37.891Z",
     "snippet": "Dengue is the most prevalent arboviral infection, yet its true global burden and temporal trends remain poorly characterised, with burden rising in some settings but stable or declining in others. We aimed to estimate dengue disease burden from 1990 to 2023 by age, sex, and location, compare trends with other communicable diseases, and evaluate progress aga...",
     "tags": [
       "research",
@@ -468,9 +333,9 @@
       "ai"
     ],
     "isNewToday": false,
-    "importanceScore": 82,
+    "importanceScore": 72,
     "importanceSignals": [
-      "very recent",
+      "recent",
       "priority topic: gene therapy, ai",
       "high-signal source",
       "rich summary",
@@ -479,71 +344,36 @@
     "isFeatured": true
   },
   {
-    "id": "fa5ab10564d6b677",
-    "title": "Breaking the CEACAM1 barrier to enhance macrophage-mediated tumor clearance.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43116558",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43116558",
+    "id": "7be97130dab72dac",
+    "title": "Spatial transcriptomics identifies S100A9-high epithelial inflammatory niches as a targetable axis of local immunotherapy resistance in HPV-associated cervical precancer.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43126053",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43126053",
     "source": "pubmed",
-    "publicationName": "The Journal of clinical investigation",
-    "journalName": "The Journal of clinical investigation",
+    "publicationName": "Neoplasia (New York, N.Y.)",
+    "journalName": "Neoplasia (New York, N.Y.)",
     "publishedAt": "2026-12-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-02T11:22:09.886Z",
-    "snippet": "Macrophage-mediated tumor cell phagocytosis is an important component of cancer immunosurveillance. Tumor cells can escape this form of elimination by expressing phagocytosis-inhibiting signals, but these inhibitory signals remain incompletely defined. In this issue of the JCI, Zhou et al. identified carcinoembryonic antigen cell adhesion molecule 1 (CEACAM...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Gene therapy inflammation",
-      "gene therapy",
-      "mRNA delivery",
-      "inflammation"
-    ],
-    "topicBuckets": [
-      "gene therapy",
-      "immunology",
-      "ai",
-      "oncology"
-    ],
-    "isNewToday": false,
-    "importanceScore": 92,
-    "importanceSignals": [
-      "very recent",
-      "priority topic: gene therapy, ai",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
-  },
-  {
-    "id": "f0535d5e3baba58d",
-    "title": "Spatial transcriptomics for studying the tumor microenvironment and malignant cells in bone marrow samples.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43105798",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43105798",
-    "source": "pubmed",
-    "publicationName": "MethodsX",
-    "journalName": "MethodsX",
-    "publishedAt": "2026-12-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-02T11:22:09.886Z",
-    "snippet": "Digital Spatial Profiling (DSP) enables spatially resolved transcriptomic analysis of specific cell populations within their native tissue context. However, application of DSP to formalin-fixed paraffin-embedded (FFPE) bone marrow (BM) remains challenging due to strong tissue autofluorescence caused by fixation and decalcification procedures, limiting relia...",
+    "fetchedAt": "2026-12-03T15:20:37.891Z",
+    "snippet": "Persistent high-risk human papillomavirus (HPV) infection and cervical squamous intraepithelial lesions (SILs) are clinically important precursors of cervical cancer, but the spatial tissue programs associated with response to local immunomodulatory therapy remain poorly defined. We applied high-resolution Xenium spatial transcriptomics to pretreatment HPV-...",
     "tags": [
       "research",
       "pubmed",
       "Spatial oncology",
       "spatial transcriptomics",
       "cancer",
-      "spatial"
+      "spatial",
+      "immunotherapy"
     ],
     "topicBuckets": [
       "spatial",
       "oncology",
       "computational biology",
       "ai",
-      "immunology"
+      "translational medicine"
     ],
     "isNewToday": false,
-    "importanceScore": 92,
+    "importanceScore": 82,
     "importanceSignals": [
-      "very recent",
+      "recent",
       "priority topic: oncology, computational biology",
       "high-signal source",
       "rich summary",
@@ -552,16 +382,90 @@
     "isFeatured": true
   },
   {
-    "id": "5273ddf1767f3d9b",
-    "title": "Tumor angiogenesis proteome dynamic changes across different grades of gliomas: analysis within the framework of 3P&#x200b; medical approaches.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43121536",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43121536",
+    "id": "8ab0cc24cb5d377a",
+    "title": "Longitudinal single-cell and spatial transcriptomics reveals intratumor heterogeneity, therapeutic response, and comparative value of canine marginal zone lymphoma.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43122754",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43122754",
     "source": "pubmed",
-    "publicationName": "The EPMA journal",
-    "journalName": "The EPMA journal",
+    "publicationName": "Cancer research communications",
+    "journalName": "Cancer research communications",
     "publishedAt": "2026-12-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-02T11:22:09.886Z",
-    "snippet": "Glioma is highly neovascularized, which is a pathological hallmark. Tumor angiogenesis molecular pattern alterations remain unclear. This study aimed at the use of proteome-centered multiomics to identify tumor angiogenesis molecular pattern alterations and biomarker-sets with laser-capture microdissection (LCM)-isolated neovascular tissues from different s...",
+    "fetchedAt": "2026-12-03T15:20:37.891Z",
+    "snippet": "Diffuse B-cell lymphomas are the most prevalent canine hematologic malignancies, and their clinical presentation resembles that of human B-cell non-Hodgkin lymphomas (NHLs). However, a lack of a clear subtyping framework perpetuates imprecise treatment approaches that fail to address mechanisms of therapy resistance. Here, we employed deep phenotyping via s...",
+    "tags": [
+      "research",
+      "pubmed",
+      "Spatial oncology",
+      "spatial transcriptomics",
+      "cancer",
+      "single-cell",
+      "spatial"
+    ],
+    "topicBuckets": [
+      "spatial",
+      "oncology",
+      "computational biology",
+      "ai",
+      "single-cell",
+      "translational medicine",
+      "immunology"
+    ],
+    "isNewToday": false,
+    "importanceScore": 82,
+    "importanceSignals": [
+      "recent",
+      "priority topic: oncology, computational biology",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
+    "isFeatured": true
+  },
+  {
+    "id": "d81dff3f5d3ba48a",
+    "title": "Glioneuronal Tumor With ATRX Alteration, Kinase Fusion and Anaplastic Features (GTAKA) Harboring Regional 1p and 19q Deletions Producing a False-Positive Codeletion FISH Pattern.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43122370",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43122370",
+    "source": "pubmed",
+    "publicationName": "Neuropathology : official journal of the Japanese Society of Neuropathology",
+    "journalName": "Neuropathology : official journal of the Japanese Society of Neuropathology",
+    "publishedAt": "2026-12-01T00:00:00.000Z",
+    "fetchedAt": "2026-12-03T15:20:37.891Z",
+    "snippet": "Glioneuronal tumors represent a heterogeneous group of central nervous system neoplasms whose classification continues to evolve. Diagnosis is usually based on distinctive morphological features and characteristic immunophenotype. In special cases, overlapping features can result in a misleading diagnosis, requiring further molecular tests. Detection of mol...",
+    "tags": [
+      "research",
+      "pubmed",
+      "Spatial oncology",
+      "spatial transcriptomics",
+      "cancer"
+    ],
+    "topicBuckets": [
+      "spatial",
+      "oncology",
+      "computational biology"
+    ],
+    "isNewToday": false,
+    "importanceScore": 72,
+    "importanceSignals": [
+      "recent",
+      "priority topic: oncology, computational biology",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
+    "isFeatured": true
+  },
+  {
+    "id": "e456af14abd07b48",
+    "title": "Claudin-18.2 Expression and Outcomes of First-Line Nivolumab Plus Chemotherapy in Advanced Gastric Cancer: A Retrospective Cohort Study.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43127951",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43127951",
+    "source": "pubmed",
+    "publicationName": "Cancer reports (Hoboken, N.J.)",
+    "journalName": "Cancer reports (Hoboken, N.J.)",
+    "publishedAt": "2026-12-01T00:00:00.000Z",
+    "fetchedAt": "2026-12-03T15:20:37.891Z",
+    "snippet": "The relationship between CLDN18.2 expression and outcomes during first-line immune checkpoint inhibitor plus chemotherapy remains uncertain in observational cohorts affected by metastatic pattern and treatment selection. We examined survival and response by CLDN18.2 status and the sensitivity of estimates to baseline imbalance. This single-center retrospect...",
     "tags": [
       "research",
       "pubmed",
@@ -574,46 +478,12 @@
       "translational medicine",
       "oncology",
       "ai",
-      "computational biology"
-    ],
-    "isNewToday": false,
-    "importanceScore": 92,
-    "importanceSignals": [
-      "very recent",
-      "priority topic: translational medicine, oncology",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
-  },
-  {
-    "id": "d06f5293c818e623",
-    "title": "Membrane Sensing Peptides - Enhanced SiMoA Platform for the Detection of HER2 on Extracellular Vesicles in Metastatic Breast Cancer Patients.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43121341",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43121341",
-    "source": "pubmed",
-    "publicationName": "Journal of extracellular biology",
-    "journalName": "Journal of extracellular biology",
-    "publishedAt": "2026-12-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-02T11:22:09.886Z",
-    "snippet": "The assessment of HER2 status by extracellular vesicles (EVs) analysis offers a possible liquid biopsy approach for the dynamic monitoring of metastatic breast cancer (mBC). The clinical translation of EVs as biomarkers, however, is currently limited by the lack of scalable, sensitive detection methods. To address this, we designed two Single Molecule Array...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Biomarkers in oncology",
-      "biomarker",
-      "patient stratification",
-      "oncology"
-    ],
-    "topicBuckets": [
-      "translational medicine",
-      "oncology"
+      "immunology"
     ],
     "isNewToday": false,
     "importanceScore": 82,
     "importanceSignals": [
-      "very recent",
+      "recent",
       "priority topic: translational medicine, oncology",
       "high-signal source",
       "rich summary",
@@ -622,16 +492,16 @@
     "isFeatured": true
   },
   {
-    "id": "47cbb0cfbf39ebfd",
-    "title": "One Year Clinical Course of De Novo Overactive Bladder After Robot-Assisted Radical Prostatectomy.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43121265",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43121265",
+    "id": "f240ab5aa1b14776",
+    "title": "Pancreatic Cancer and Non-Coding RNAs: Insights Into Epigenetic and Pharmacogenetic Implications.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43126677",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43126677",
     "source": "pubmed",
-    "publicationName": "International journal of urology : official journal of the Japanese Urological Association",
-    "journalName": "International journal of urology : official journal of the Japanese Urological Association",
+    "publicationName": "Cancer reports (Hoboken, N.J.)",
+    "journalName": "Cancer reports (Hoboken, N.J.)",
     "publishedAt": "2026-12-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-02T11:22:09.886Z",
-    "snippet": "We aimed to describe the medication-adjusted clinical course of de novo overactive bladder (OAB) after robot-assisted radical prostatectomy (RARP) and identify factors associated with OAB symptoms or continued OAB medication use at 12&#x2009;months. Patients who underwent RARP between December 2012 and March 2025 and developed de novo OAB at 1&#x2009;month....",
+    "fetchedAt": "2026-12-03T15:20:37.891Z",
+    "snippet": "Pancreatic cancer (PC) remains one of the most aggressive malignancies, with poor outcomes driven by late diagnosis, metastatic progression, and resistance to systemic therapies. Non-coding RNAs (ncRNAs), including microRNAs (miRNAs), long non-coding RNAs (lncRNAs), circular RNAs (circRNAs), and PIWI-interacting RNAs (piRNAs), have emerged as important regu...",
     "tags": [
       "research",
       "pubmed",
@@ -646,9 +516,9 @@
       "ai"
     ],
     "isNewToday": false,
-    "importanceScore": 92,
+    "importanceScore": 82,
     "importanceSignals": [
-      "very recent",
+      "recent",
       "priority topic: translational medicine, oncology",
       "high-signal source",
       "rich summary",

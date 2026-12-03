@@ -1,101 +1,34 @@
 [
   {
-    "id": "f6c22b9316d0fe43",
-    "title": "Large-scale quantitative assessment of tissue preparation and staining conditions for robust multiplexed imaging of FFPE tissue samples.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43099163",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43099163",
+    "id": "d9d3b65fe1037c22",
+    "title": "Coordinated multi-lineage immune activation in ascites following hapten-enhanced intratumoral chemotherapy for epithelial ovarian cancer: A single-cell RNA sequencing case series.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43125939",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43125939",
     "source": "pubmed",
-    "publicationName": "Nature methods",
-    "journalName": "Nature methods",
+    "publicationName": "Cancer treatment and research communications",
+    "journalName": "Cancer treatment and research communications",
     "publishedAt": "2026-11-26T00:00:00.000Z",
-    "fetchedAt": "2026-11-29T20:59:29.873Z",
-    "snippet": "Multiplexed protein imaging or spatial proteomics enables the simultaneous measurement of over 50 proteins in intact tissues at single-cell resolution, providing insights into tissue organization and cellular interactions. However, variation in tissue preparation and staining protocols remains a major source of technical variability, limiting reproducibilit...",
+    "fetchedAt": "2026-12-03T15:20:37.891Z",
+    "snippet": "Epithelial ovarian cancer (EOC) remains a leading cause of gynecologic cancer mortality, with ascites accumulation signaling peritoneal dissemination. Hapten-enhanced intratumoral chemotherapy (HEIC) combines intratumoral cytotoxic agents with penicillin as a hapten to potentially modulate tumor immunogenicity; however, the molecular changes occurring in as...",
     "tags": [
       "research",
       "pubmed",
-      "Computational oncology",
-      "computational biology",
-      "oncology"
+      "Single-cell TME",
+      "single-cell",
+      "tumor microenvironment"
     ],
     "topicBuckets": [
-      "computational biology",
+      "single-cell",
       "oncology",
+      "immunology",
       "ai",
-      "single-cell"
+      "funding"
     ],
     "isNewToday": false,
-    "importanceScore": 82,
+    "importanceScore": 65,
     "importanceSignals": [
-      "recent",
-      "priority topic: computational biology, oncology",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
-  },
-  {
-    "id": "835f6561f54ac0fc",
-    "title": "Mitochondrial profiling links tumor genotype to metabolic and immune vulnerabilities in liver cancer.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43097621",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43097621",
-    "source": "pubmed",
-    "publicationName": "Science (New York, N.Y.)",
-    "journalName": "Science (New York, N.Y.)",
-    "publishedAt": "2026-11-26T00:00:00.000Z",
-    "fetchedAt": "2026-11-29T20:59:29.873Z",
-    "snippet": "Although oncogenic alterations influence tumor metabolism, how they impose distinct metabolic programs within a shared tissue remains poorly defined. We developed mitochondrial profiling platforms comparing metabolites and proteins in primary liver cancer (PLC) models. Analysis of six PLCs revealed that mitochondrial metabolism is dictated by oncogene ident...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Computational oncology",
-      "computational biology",
-      "oncology"
-    ],
-    "topicBuckets": [
-      "computational biology",
-      "oncology",
-      "ai",
-      "immunology"
-    ],
-    "isNewToday": false,
-    "importanceScore": 82,
-    "importanceSignals": [
-      "recent",
-      "priority topic: computational biology, oncology",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
-  },
-  {
-    "id": "2b4f6be726c05c65",
-    "title": "Unveiling the silent player: miR-135a-5p as a candidate marker in 5-FU resistance in colorectal cancer.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43097250",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43097250",
-    "source": "pubmed",
-    "publicationName": "Molecular biology reports",
-    "journalName": "Molecular biology reports",
-    "publishedAt": "2026-11-26T00:00:00.000Z",
-    "fetchedAt": "2026-11-29T20:59:29.873Z",
-    "snippet": "Colorectal cancer (CRC) is a leading cause of cancer-related mortality, and resistance to 5-fluorouracil (5-FU) is a major obstacle to effective treatment. A better understanding of the microRNA (miRNA)-associated expression mechanisms underlying this chemoresistance is crucial for improving patient outcomes. This study combined bioinformatics with experime...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Computational oncology",
-      "computational biology",
-      "oncology"
-    ],
-    "topicBuckets": [
-      "computational biology",
-      "oncology"
-    ],
-    "isNewToday": false,
-    "importanceScore": 72,
-    "importanceSignals": [
-      "recent",
-      "priority topic: computational biology, oncology",
+      "published this month",
+      "priority topic: oncology, ai",
       "high-signal source",
       "rich summary",
       "rich metadata"
