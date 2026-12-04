@@ -1,15 +1,15 @@
 [
   {
-    "id": "0db5e0dd5e3f2598",
-    "title": "Cytokine and growth factor networks determine the stage-specific progression of brain metastasis.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43126090",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43126090",
+    "id": "7990215c961551c3",
+    "title": "deficiency promotes tumor CXCL16 secretion and a CXCL16-dependent expansion ofV&#x3b3;6 &#x3b3;&#x3b4;T17 in lung cancer.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43134726",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43134726",
     "source": "pubmed",
-    "publicationName": "Cytokine & growth factor reviews",
-    "journalName": "Cytokine & growth factor reviews",
+    "publicationName": "bioRxiv : the preprint server for biology",
+    "journalName": "bioRxiv : the preprint server for biology",
     "publishedAt": "2026-11-27T00:00:00.000Z",
-    "fetchedAt": "2026-12-03T15:20:37.891Z",
-    "snippet": "Brain metastases from lung cancer, breast cancer and melanoma develop through reciprocal signaling between disseminated tumor cells and the brain microenvironment, in which cytokines and growth factors act as the principal mediators. Here we organize this signaling around four stages of metastatic progression: brain colonization, metastatic niche formation,...",
+    "fetchedAt": "2026-12-04T21:14:49.289Z",
+    "snippet": "IL-17-producing gamma delta (&#x3b3;&#x3b4;T17) T cells can promote tumor growth and metastasis. How the tumor microenvironment controls the activation, expansion, and function of &#x3b3;&#x3b4;T17 in different cancers remains unclear. Using an autochthonous model of-driven lung adenocarcinoma coupled with scRNAseq and V(D)J profiling, we found that-loss tu...",
     "tags": [
       "research",
       "pubmed",
@@ -24,14 +24,49 @@
       "ai"
     ],
     "isNewToday": false,
-    "importanceScore": 72,
+    "importanceScore": 65,
     "importanceSignals": [
-      "recent",
+      "published this month",
       "priority topic: oncology, ai",
       "high-signal source",
       "rich summary",
       "rich metadata"
     ],
-    "isFeatured": true
+    "isFeatured": false
+  },
+  {
+    "id": "664971b7d16f25db",
+    "title": "ComProg resolves spatial cell-cell communication into dynamic communication programs and receiver responses.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43134612",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43134612",
+    "source": "pubmed",
+    "publicationName": "bioRxiv : the preprint server for biology",
+    "journalName": "bioRxiv : the preprint server for biology",
+    "publishedAt": "2026-11-27T00:00:00.000Z",
+    "fetchedAt": "2026-12-04T21:14:49.289Z",
+    "snippet": "Spatial transcriptomics enables cell-resolved inference of ligand-receptor (LR) signaling, but the resulting communication maps are highly redundant, sensitive to LR database choice and difficult to relate to receiver-cell transcriptional responses while accounting for cell identity and spatial context. Here we present ComProg, a framework that organizes sp...",
+    "tags": [
+      "research",
+      "pubmed",
+      "Spatial oncology",
+      "spatial transcriptomics",
+      "cancer",
+      "spatial"
+    ],
+    "topicBuckets": [
+      "spatial",
+      "oncology",
+      "computational biology"
+    ],
+    "isNewToday": false,
+    "importanceScore": 65,
+    "importanceSignals": [
+      "published this month",
+      "priority topic: oncology, computational biology",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
+    "isFeatured": false
   }
 ]

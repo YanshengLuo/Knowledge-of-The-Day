@@ -2,21 +2,21 @@
   {
     "source": "biospace",
     "success": true,
-    "fetchedAt": "2026-12-03T15:20:37.428Z",
+    "fetchedAt": "2026-12-04T21:14:48.641Z",
     "itemCount": 24,
     "usedFallback": false
   },
   {
     "source": "pubmed",
     "success": true,
-    "fetchedAt": "2026-12-03T15:20:37.891Z",
+    "fetchedAt": "2026-12-04T21:14:49.289Z",
     "itemCount": 60,
     "usedFallback": false
   },
   {
     "source": "mckinsey",
     "success": false,
-    "fetchedAt": "2026-12-03T15:21:04.730Z",
+    "fetchedAt": "2026-12-04T21:15:15.030Z",
     "itemCount": 11,
     "usedFallback": true,
     "fallbackReason": "timeout",
@@ -26,18 +26,18 @@
   {
     "source": "a16z",
     "success": true,
-    "fetchedAt": "2026-12-03T15:24:03.974Z",
-    "itemCount": 47,
+    "fetchedAt": "2026-12-04T21:18:13.843Z",
+    "itemCount": 46,
     "usedFallback": false
   },
   {
     "source": "crunchbase",
     "success": false,
-    "fetchedAt": "2026-12-03T15:24:49.369Z",
+    "fetchedAt": "2026-12-04T21:18:59.294Z",
     "itemCount": 24,
     "usedFallback": true,
     "fallbackReason": "request failure",
     "cacheTimestamp": "2026-04-13T14:29:33.153Z",
-    "errorMessage": "HTTP 403 while fetching https://news.crunchbase.com/sections/health-wellness-biotech/"
+    "errorMessage": "HTTP 403 while fetching https://news.crunchbase.com/sections/venture/"
   }
 ]

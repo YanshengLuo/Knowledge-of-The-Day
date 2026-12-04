@@ -1,37 +1,73 @@
 [
   {
-    "id": "bd2e36447e27f54e",
-    "title": "A TME-Selective PEGylated Anti-Mesothelin Nanobody Unmasked by Single-Cell Antigen-Specificity Profiling in Pancreatic Ductal Adenocarcinoma.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43125427",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43125427",
+    "id": "c0f78180fac4e064",
+    "title": "CA19-9-associated transcriptional programs in pancreatic ductal adenocarcinoma are linked to survival and drug sensitivity.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43134464",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43134464",
     "source": "pubmed",
-    "publicationName": "Molecular pharmaceutics",
-    "journalName": "Molecular pharmaceutics",
+    "publicationName": "bioRxiv : the preprint server for biology",
+    "journalName": "bioRxiv : the preprint server for biology",
     "publishedAt": "2026-11-24T00:00:00.000Z",
-    "fetchedAt": "2026-12-03T15:20:37.891Z",
-    "snippet": "Mesothelin (MSLN) is an attractive antibody target in pancreatic ductal adenocarcinoma (PDAC), yet its therapeutic utility is constrained by expression on normal ductal epithelium. Using single-cell RNA sequencing across three independent, treatment-naive PDAC cohorts, we demonstrate that MSLN is confined to the ductal lineage and is expressed by both malig...",
+    "fetchedAt": "2026-12-04T21:14:49.289Z",
+    "snippet": "Pancreatic cancer contains diverse cancer-cell states that complicate treatment selection. We asked whether targeted transcriptomics of glycan-defined PDAC cells would reveal novel and clinically informative subtypes. Spatial profiling of CA19-9-positive regions from 3 tumors with divergent clinical outcomes identified four transcriptional programs: inflamm...",
     "tags": [
       "research",
       "pubmed",
-      "Single-cell TME",
-      "single-cell",
-      "tumor microenvironment"
+      "Spatial oncology",
+      "spatial transcriptomics",
+      "cancer"
     ],
     "topicBuckets": [
-      "single-cell",
+      "spatial",
       "oncology",
-      "immunology",
-      "ai"
+      "computational biology",
+      "ai",
+      "translational medicine"
     ],
     "isNewToday": false,
-    "importanceScore": 65,
+    "importanceScore": 75,
     "importanceSignals": [
       "published this month",
-      "priority topic: oncology, ai",
+      "priority topic: oncology, computational biology",
       "high-signal source",
       "rich summary",
       "rich metadata"
     ],
     "isFeatured": true
+  },
+  {
+    "id": "765833fbee90bb28",
+    "title": "Senescence-associated stromal remodeling in bone marrow aging and hematologic and bone-metastatic diseases.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43134178",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43134178",
+    "source": "pubmed",
+    "publicationName": "bioRxiv : the preprint server for biology",
+    "journalName": "bioRxiv : the preprint server for biology",
+    "publishedAt": "2026-11-24T00:00:00.000Z",
+    "fetchedAt": "2026-12-04T21:14:49.289Z",
+    "snippet": "Cellular senescence is implicated as a driver of age-related tissue dysfunction and chronic inflammation. However, no single marker defines a senescent cell, and distinguishing senescence from other stressors requires both experimental perturbation and comparison across contexts. As part of the Cellular Senescence Network (SenNet), we generated a multimodal...",
+    "tags": [
+      "research",
+      "pubmed",
+      "Spatial oncology",
+      "spatial transcriptomics",
+      "cancer"
+    ],
+    "topicBuckets": [
+      "spatial",
+      "oncology",
+      "computational biology",
+      "immunology"
+    ],
+    "isNewToday": false,
+    "importanceScore": 65,
+    "importanceSignals": [
+      "published this month",
+      "priority topic: oncology, computational biology",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
+    "isFeatured": false
   }
 ]

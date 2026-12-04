@@ -1,34 +1,35 @@
 [
   {
-    "id": "7046409abe7f180d",
-    "title": "Adipose mesenchymal stem cell exosomes and &#x3b3;-aminobutyric acid combination therapy ameliorates experimental psoriasis: Effects on redox balance, inflammation, and NRF2/NF-&#x3ba;B signaling.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43111048",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43111048",
+    "id": "d667e0f9285b7c04",
+    "title": "Transforming acidic coiled-coil containing protein 3 is a potential biomarker and therapeutic vulnerability in Wilms tumor regulated by YBX1.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43131843",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43131843",
     "source": "pubmed",
-    "publicationName": "Tissue & cell",
-    "journalName": "Tissue & cell",
+    "publicationName": "Neoplasia (New York, N.Y.)",
+    "journalName": "Neoplasia (New York, N.Y.)",
     "publishedAt": "2026-11-23T00:00:00.000Z",
-    "fetchedAt": "2026-12-02T11:22:09.886Z",
-    "snippet": "Psoriasis is a chronic inflammatory skin disease driven by oxidative stress and immune dysregulation. Mesenchymal stem cell exosomes and &#x3b3;-aminobutyric acid (GABA) individually possess anti-inflammatory and antioxidant properties, but their combined effect remains unexplored. This study evaluated the therapeutic potential of combined adipose-derived m...",
+    "fetchedAt": "2026-12-04T21:14:49.289Z",
+    "snippet": "Wilms tumor (WT) is the most common pediatric renal malignancy, yet effective biomarkers and therapeutic vulnerabilities for high-risk disease remain limited. This study investigated the prognostic and therapeutic significance of transforming acidic coiled-coil containing protein 3 (TACC3) and its upstream regulation by Y-box binding protein 1 (YBX1) in WT....",
     "tags": [
       "research",
       "pubmed",
-      "Gene therapy inflammation",
-      "gene therapy",
-      "mRNA delivery",
-      "inflammation"
+      "Single-cell TME",
+      "single-cell",
+      "tumor microenvironment",
+      "biomarker"
     ],
     "topicBuckets": [
-      "gene therapy",
+      "single-cell",
+      "oncology",
       "immunology",
       "ai",
-      "funding"
+      "translational medicine"
     ],
     "isNewToday": false,
-    "importanceScore": 65,
+    "importanceScore": 75,
     "importanceSignals": [
       "published this month",
-      "priority topic: gene therapy, ai",
+      "priority topic: oncology, ai",
       "high-signal source",
       "rich summary",
       "rich metadata"
@@ -36,16 +37,16 @@
     "isFeatured": true
   },
   {
-    "id": "68e0619d457deec0",
-    "title": "ClumPyCells resolves spatial aggregation in complex tissues overcoming size biases.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43107804",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43107804",
+    "id": "a7423b41c28cf13f",
+    "title": "Scalable, unsupervised, and annotation-free discovery of cell-cell communication modules across 2D and 3D spatial omics with STARComm.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43134888",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43134888",
     "source": "pubmed",
-    "publicationName": "Nucleic acids research",
-    "journalName": "Nucleic acids research",
+    "publicationName": "Research square",
+    "journalName": "Research square",
     "publishedAt": "2026-11-23T00:00:00.000Z",
-    "fetchedAt": "2026-12-02T11:22:09.886Z",
-    "snippet": "The spatial arrangement of cells within a tissue microenvironment shapes their interactions and cell states, which are essential for development, aging, homeostasis, and disease. Spatial-omics technologies can precisely map the location of each cell within complex tissue structures, while also profiling their protein content and transcriptional diversity. V...",
+    "fetchedAt": "2026-12-04T21:14:49.289Z",
+    "snippet": "Background Spatial transcriptomics enables cell-cell communication to be studied within intact tissue, but most spatially aware methods score individual ligand-receptor pairs, depend on prior cell-type annotation, scale poorly to large datasets, or do not support three-dimensional data. Methods that identify higher-order communication programs directly from...",
     "tags": [
       "research",
       "pubmed",
@@ -57,10 +58,11 @@
     "topicBuckets": [
       "spatial",
       "oncology",
-      "computational biology"
+      "computational biology",
+      "ai"
     ],
     "isNewToday": false,
-    "importanceScore": 65,
+    "importanceScore": 75,
     "importanceSignals": [
       "published this month",
       "priority topic: oncology, computational biology",

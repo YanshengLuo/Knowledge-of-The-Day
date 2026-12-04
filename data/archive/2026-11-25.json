@@ -1,71 +1,78 @@
 [
   {
-    "id": "f0c2a448961be748",
-    "title": "[Safety and long-term efficacy of single-incision laparoscopic intragastric surgery for gastric gastrointestinal stromal tumors in special intragastric locations].",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43126615",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43126615",
+    "id": "84c8833e8862d6a9",
+    "title": "XenoType: Decoding cellular identity in breast cancer histology through molecular supervision.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43134229",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43134229",
     "source": "pubmed",
-    "publicationName": "Zhonghua wei chang wai ke za zhi = Chinese journal of gastrointestinal surgery",
-    "journalName": "Zhonghua wei chang wai ke za zhi = Chinese journal of gastrointestinal surgery",
+    "publicationName": "bioRxiv : the preprint server for biology",
+    "journalName": "bioRxiv : the preprint server for biology",
     "publishedAt": "2026-11-25T00:00:00.000Z",
-    "fetchedAt": "2026-12-03T15:20:37.891Z",
-    "snippet": "This study aimed to evaluate the safety and long-term outcomes of single-incision laparoscopic intragastric surgery for gastric gastrointestinal stromal tumors (GISTs) located near the esophagogastric junction or in other difficult sites.A retrospective analysis was conducted on clinical data of 25 patients with gastric GISTs who underwent single-port lapar...",
+    "fetchedAt": "2026-12-04T21:14:49.289Z",
+    "snippet": "Characterizing the cellular composition of the tumor microenvironment from histological images is fundamental to understanding cancer biology and informing treatment decisions. Deep learning has enabled automated nuclear detection and classification from hematoxylin and eosin (H&E) images, yet cell classifiers remain largely confined to broad morphological....",
     "tags": [
       "research",
       "pubmed",
-      "Biomarkers in oncology",
-      "biomarker",
-      "patient stratification",
-      "oncology"
+      "Single-cell TME",
+      "single-cell",
+      "tumor microenvironment",
+      "Spatial oncology",
+      "spatial transcriptomics",
+      "cancer"
     ],
     "topicBuckets": [
-      "translational medicine",
+      "single-cell",
       "oncology",
-      "ai"
+      "immunology",
+      "ai",
+      "spatial",
+      "computational biology"
     ],
     "isNewToday": false,
-    "importanceScore": 75,
     "importanceSignals": [
       "published this month",
-      "priority topic: translational medicine, oncology",
+      "priority topic: oncology, ai",
       "high-signal source",
       "rich summary",
       "rich metadata"
     ],
+    "importanceScore": 75,
     "isFeatured": true
   },
   {
-    "id": "9f8f9093cb287dd3",
-    "title": "[Propensity score-matched comparison of laparoscopic versus open surgery for gastric gastrointestinal stromal tumors in unfavorable locations: a multicenter study of 11 tertiary hospitals].",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43126613",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43126613",
+    "id": "55b2044a9631d01d",
+    "title": "Syndri: Context-aware removal of transcript spillover in imaging-based spatial transcriptomics.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43134217",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43134217",
     "source": "pubmed",
-    "publicationName": "Zhonghua wei chang wai ke za zhi = Chinese journal of gastrointestinal surgery",
-    "journalName": "Zhonghua wei chang wai ke za zhi = Chinese journal of gastrointestinal surgery",
+    "publicationName": "bioRxiv : the preprint server for biology",
+    "journalName": "bioRxiv : the preprint server for biology",
     "publishedAt": "2026-11-25T00:00:00.000Z",
-    "fetchedAt": "2026-12-03T15:20:37.891Z",
-    "snippet": "To compare the efficacy of laparoscopic versus open surgery for gastrointestinal stromal tumors (GIST) located in unfavorable locations of the stomach.A retrospective cohort study was conducted using the clinical data of patients with primary gastric GIST treated at 11 tertiary hospitals in China between January 2010 and December 2023. The inclusion criteri...",
+    "fetchedAt": "2026-12-04T21:14:49.289Z",
+    "snippet": "Imaging-based spatial transcriptomics (ST) measures gene expression at single-cell resolution, but imperfect segmentation often misassigns transcripts between neighboring cells, a problem known as transcript spillover. This spillover is niche-dependent and can therefore confound downstream analyses that rely on niche-specific differential expression. True s...",
     "tags": [
       "research",
       "pubmed",
-      "Biomarkers in oncology",
-      "biomarker",
-      "patient stratification",
-      "oncology"
+      "Spatial oncology",
+      "spatial transcriptomics",
+      "cancer",
+      "spatial"
     ],
     "topicBuckets": [
-      "translational medicine",
-      "oncology"
+      "spatial",
+      "oncology",
+      "computational biology",
+      "single-cell"
     ],
     "isNewToday": false,
     "importanceScore": 65,
     "importanceSignals": [
       "published this month",
-      "priority topic: translational medicine, oncology",
+      "priority topic: oncology, computational biology",
       "high-signal source",
       "rich summary",
       "rich metadata"
     ],
-    "isFeatured": true
+    "isFeatured": false
   }
 ]
