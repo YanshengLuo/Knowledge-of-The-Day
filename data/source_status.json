@@ -2,21 +2,21 @@
   {
     "source": "biospace",
     "success": true,
-    "fetchedAt": "2026-12-04T21:14:48.641Z",
+    "fetchedAt": "2026-12-05T20:57:36.987Z",
     "itemCount": 24,
     "usedFallback": false
   },
   {
     "source": "pubmed",
     "success": true,
-    "fetchedAt": "2026-12-04T21:14:49.289Z",
+    "fetchedAt": "2026-12-05T20:57:37.726Z",
     "itemCount": 60,
     "usedFallback": false
   },
   {
     "source": "mckinsey",
     "success": false,
-    "fetchedAt": "2026-12-04T21:15:15.030Z",
+    "fetchedAt": "2026-12-05T20:58:03.929Z",
     "itemCount": 11,
     "usedFallback": true,
     "fallbackReason": "timeout",
@@ -26,18 +26,15 @@
   {
     "source": "a16z",
     "success": true,
-    "fetchedAt": "2026-12-04T21:18:13.843Z",
+    "fetchedAt": "2026-12-05T21:01:01.690Z",
     "itemCount": 46,
     "usedFallback": false
   },
   {
     "source": "crunchbase",
-    "success": false,
-    "fetchedAt": "2026-12-04T21:18:59.294Z",
-    "itemCount": 24,
-    "usedFallback": true,
-    "fallbackReason": "request failure",
-    "cacheTimestamp": "2026-04-13T14:29:33.153Z",
-    "errorMessage": "HTTP 403 while fetching https://news.crunchbase.com/sections/venture/"
+    "success": true,
+    "fetchedAt": "2026-12-05T21:01:47.211Z",
+    "itemCount": 16,
+    "usedFallback": false
   }
 ]
