@@ -1,15 +1,15 @@
 [
   {
-    "id": "a398f1be855b9cb4",
-    "title": "Pan-cancer benchmarking reveals complementary copy number signatures with distinct multi-omic predictability.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43129386",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43129386",
+    "id": "d8af4ec39d867010",
+    "title": "A Cell-Cycle-Associated Phosphoproteomic Program Tracks Histological Grade and Has a Prognostic Transcriptomic Correlate in Clear Cell Renal Cell Carcinoma: A Multi-Cohort Study.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43146553",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43146553",
     "source": "pubmed",
-    "publicationName": "NAR genomics and bioinformatics",
-    "journalName": "NAR genomics and bioinformatics",
+    "publicationName": "International journal of urology : official journal of the Japanese Urological Association",
+    "journalName": "International journal of urology : official journal of the Japanese Urological Association",
     "publishedAt": "2026-12-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-06T20:58:31.616Z",
-    "snippet": "Copy number signatures provide compact representations of the processes that shape cancer genomes, but signatures derived with different feature encodings are often interpreted as if they were interchangeable. We established a matched-sample pan-cancer benchmark of three major copy number signature compendia, comparing their activity structure, cross-framew...",
+    "fetchedAt": "2026-12-08T02:39:09.804Z",
+    "snippet": "Histological grade is prognostic in clear cell renal cell carcinoma, but its signaling basis remains unclear. The primary objective was to determine whether a cell-cycle-associated phosphoproteomic program is more strongly associated with grade than with anatomical stage; secondary analyses examined cross-cohort consistency and a prognostic transcriptomic c...",
     "tags": [
       "research",
       "pubmed",
@@ -19,12 +19,13 @@
     ],
     "topicBuckets": [
       "computational biology",
-      "oncology"
+      "oncology",
+      "ai"
     ],
     "isNewToday": false,
-    "importanceScore": 72,
+    "importanceScore": 75,
     "importanceSignals": [
-      "recent",
+      "published this month",
       "priority topic: computational biology, oncology",
       "high-signal source",
       "rich summary",
@@ -33,16 +34,86 @@
     "isFeatured": true
   },
   {
-    "id": "02326a246c3d891f",
-    "title": "Abstract Supplement: Basic Science and Pathogenesis.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43137461",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43137461",
+    "id": "03aff52b8c90376b",
+    "title": "Prion Protein Gene-Associated Myeloid Metabolic Features and Immune Suppression: A Single-Cell and Bulk Transcriptomic Analysis for Prognosis in Colorectal Cancer.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43145539",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43145539",
     "source": "pubmed",
-    "publicationName": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
-    "journalName": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+    "publicationName": "Journal of cellular and molecular medicine",
+    "journalName": "Journal of cellular and molecular medicine",
     "publishedAt": "2026-12-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-06T20:58:31.616Z",
-    "snippet": "Alzheimer's disease (AD) and migraine are among the most prevalent neurological disorders worldwide and frequently co-occur, suggesting shared biological mechanisms. While inflammatory processes have been implicated in both conditions, the underlying genetic and molecular mechanisms responsible for this overlap are not well understood. Integrative genomic a...",
+    "fetchedAt": "2026-12-08T02:39:09.804Z",
+    "snippet": "Colorectal cancer (CRC) has poor outcomes and the cell-specific prognostic role of prion protein gene (PRNP) remains unclear. This study aimed to define PRNP-associated immune-metabolic programs and construct a prognostic model for CRC. We integrated bulk RNA sequencing (RNA-seq) data from the Cancer Genome Atlas (TCGA) and Gene Expression Omnibus (GEO) and...",
+    "tags": [
+      "research",
+      "pubmed",
+      "Single-cell TME",
+      "single-cell",
+      "tumor microenvironment"
+    ],
+    "topicBuckets": [
+      "single-cell",
+      "oncology",
+      "immunology",
+      "ai"
+    ],
+    "isNewToday": false,
+    "importanceScore": 65,
+    "importanceSignals": [
+      "published this month",
+      "priority topic: oncology, ai",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
+    "isFeatured": true
+  },
+  {
+    "id": "eb73888d816ec20a",
+    "title": "Prediction and Evaluation of Immune Subtypes in Papillary Thyroid Carcinoma Based on Immune Cell Infiltration and Whole Slide Image.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43145526",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43145526",
+    "source": "pubmed",
+    "publicationName": "IUBMB life",
+    "journalName": "IUBMB life",
+    "publishedAt": "2026-12-01T00:00:00.000Z",
+    "fetchedAt": "2026-12-08T02:39:09.804Z",
+    "snippet": "Thyroid cancer patients show highly heterogeneous responses to immunotherapy, highlighting the need to define immune subtypes for personalized therapy. This study integrated transcriptomic, clinical, single-cell, and histopathological data from TCGA. Multidimensional analyses revealed subtype-specific immunological heterogeneity, with external validation in...",
+    "tags": [
+      "research",
+      "pubmed",
+      "Single-cell TME",
+      "single-cell",
+      "tumor microenvironment"
+    ],
+    "topicBuckets": [
+      "single-cell",
+      "oncology",
+      "immunology",
+      "translational medicine"
+    ],
+    "isNewToday": false,
+    "importanceScore": 65,
+    "importanceSignals": [
+      "published this month",
+      "priority topic: oncology, translational medicine",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
+    "isFeatured": true
+  },
+  {
+    "id": "53fee3e2ddaa4168",
+    "title": "The HMGB1/JAK/STAT3 Axis in Neurological Diseases: Mechanisms and Therapeutic Perspectives.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43145660",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43145660",
+    "source": "pubmed",
+    "publicationName": "CNS neuroscience & therapeutics",
+    "journalName": "CNS neuroscience & therapeutics",
+    "publishedAt": "2026-12-01T00:00:00.000Z",
+    "fetchedAt": "2026-12-08T02:39:09.804Z",
+    "snippet": "To critically evaluate the mechanistic evidence supporting the HMGB1/JAK/STAT3 axis in neurological disease, distinguish directly demonstrated relationships from indirect or correlative observations, and assess the translational plausibility of interventions proposed to modulate this network. This is a narrative review with a structured PubMed/MEDLINE updat...",
     "tags": [
       "research",
       "pubmed",
@@ -54,17 +125,17 @@
     "topicBuckets": [
       "gene therapy",
       "immunology",
-      "ai"
+      "translational medicine"
     ],
     "isNewToday": false,
+    "importanceScore": 65,
     "importanceSignals": [
-      "recent",
-      "priority topic: gene therapy, ai",
+      "published this month",
+      "priority topic: gene therapy, translational medicine",
       "high-signal source",
       "rich summary",
       "rich metadata"
     ],
-    "importanceScore": 72,
     "isFeatured": true
   },
   {
@@ -76,7 +147,7 @@
     "publicationName": "Cancer medicine",
     "journalName": "Cancer medicine",
     "publishedAt": "2026-12-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-06T20:58:31.616Z",
+    "fetchedAt": "2026-12-08T02:39:09.804Z",
     "snippet": "Gestational choriocarcinoma (GCC) is exceptionally chemosensitive, yet resistance to first-line methotrexate (MTX) and actinomycin D (Act-D) persists with poorly elucidated mechanisms. This review synthesizes two decades of fragmented research into a two-tier framework. Drug-specific mechanisms include DHFR upregulation via gene amplification/post-transcrip...",
     "tags": [
       "research",
@@ -91,9 +162,9 @@
       "computational biology"
     ],
     "isNewToday": false,
-    "importanceScore": 72,
+    "importanceScore": 65,
     "importanceSignals": [
-      "recent",
+      "published this month",
       "priority topic: oncology, computational biology",
       "high-signal source",
       "rich summary",
@@ -102,16 +173,16 @@
     "isFeatured": true
   },
   {
-    "id": "7437bc0d5d9f51db",
-    "title": "A Continuous Plasmacytoid Dendritic Cell-Like State in Acute Myeloid Leukemia LinksStatus toVenetoclax Sensitivity.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43144385",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43144385",
+    "id": "7e3d520e4f0b049c",
+    "title": "Chinese Expert Consensus on Recurrence Risk and Clinical Management of HER2-Positive Early Breast Cancer (2026 Edition).",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43146147",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43146147",
     "source": "pubmed",
-    "publicationName": "Journal of hematology",
-    "journalName": "Journal of hematology",
+    "publicationName": "Cancer innovation",
+    "journalName": "Cancer innovation",
     "publishedAt": "2026-12-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-06T20:58:31.616Z",
-    "snippet": "Plasmacytoid dendritic cell-associated acute myeloid leukemia (pDC-AML) is a rare, morphologically and immunophenotypically defined form of acute myeloid leukemia (AML) associated withmutations and poor outcomes. We asked whether a pDC-like transcriptional program can be measured continuously in bulk RNA sequencing of unselected AML. A 10-gene pDC single-sa...",
+    "fetchedAt": "2026-12-08T02:39:09.804Z",
+    "snippet": "Breast cancer is the most common malignancy among women worldwide, and human epidermal growth factor receptor 2 positive (HER2+) breast cancer accounts for about 15%-20% of all breast cancer cases. Anti-HER2 targeted therapies have significantly improved outcomes in patients with early-stage HER2-positive breast cancer. However, 10%-30% of patients still ex...",
     "tags": [
       "research",
       "pubmed",
@@ -125,77 +196,9 @@
       "oncology"
     ],
     "isNewToday": false,
-    "importanceScore": 72,
+    "importanceScore": 65,
     "importanceSignals": [
-      "recent",
-      "priority topic: translational medicine, oncology",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
-  },
-  {
-    "id": "c52e40c86c90c897",
-    "title": "Risk Stratification of Surgical Site Infection in Head and Neck Surgery and Preoperative Oral Swab Culture-Based Antibiotic Prophylaxis: Our Institutional Experience.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43143831",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43143831",
-    "source": "pubmed",
-    "publicationName": "Journal of maxillofacial and oral surgery",
-    "journalName": "Journal of maxillofacial and oral surgery",
-    "publishedAt": "2026-12-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-06T20:58:31.616Z",
-    "snippet": "SSI (surgical site infection) is one of the most frequent postoperative complications of&#xa0;oral cancer&#xa0;surgery, which causes detrimental effect in overall management and outcome.To study the risk factors for SSI in head and neck cancer patients which were treated with curative intent and implement its finding in suggesting intervention. It also eval...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Biomarkers in oncology",
-      "biomarker",
-      "patient stratification",
-      "oncology"
-    ],
-    "topicBuckets": [
-      "translational medicine",
-      "oncology"
-    ],
-    "isNewToday": false,
-    "importanceScore": 72,
-    "importanceSignals": [
-      "recent",
-      "priority topic: translational medicine, oncology",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
-  },
-  {
-    "id": "ba979a08194da8bc",
-    "title": "Hypertensive crisis hospitalizations in patients with and without cancer: Clinical characteristics, mortality risk, and implications for cardio-oncology.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43143705",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43143705",
-    "source": "pubmed",
-    "publicationName": "American heart journal plus : cardiology research and practice",
-    "journalName": "American heart journal plus : cardiology research and practice",
-    "publishedAt": "2026-12-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-06T20:58:31.616Z",
-    "snippet": "Hypertensive crisis (HC) represents a life-threatening manifestation of uncontrolled hypertension. Cancer and several anticancer therapies are associated with vascular toxicity and hypertension, yet the characteristics and outcomes of HC in hospitalizations with cancer are not well defined. To compare hospitalization patterns, comorbidity burden, and in-hos...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Biomarkers in oncology",
-      "biomarker",
-      "patient stratification",
-      "oncology"
-    ],
-    "topicBuckets": [
-      "translational medicine",
-      "oncology"
-    ],
-    "isNewToday": false,
-    "importanceScore": 72,
-    "importanceSignals": [
-      "recent",
+      "published this month",
       "priority topic: translational medicine, oncology",
       "high-signal source",
       "rich summary",
