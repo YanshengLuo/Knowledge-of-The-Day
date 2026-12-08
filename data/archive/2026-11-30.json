@@ -7,7 +7,7 @@
     "source": "biospace",
     "publicationName": "BioSpace",
     "publishedAt": "2026-11-30T05:01:00.000Z",
-    "fetchedAt": "2026-12-08T02:39:09.264Z",
+    "fetchedAt": "2026-12-08T23:49:00.767Z",
     "snippet": "Overton is out as the next FDA commissioner and who will be nominated in her stead remains to be seen. For now, the newly permanent division directors continue working to stabilize the agency after former chief Marty Makary’s chaotic reign.",
     "tags": [
       "biotech",
@@ -28,23 +28,23 @@
     "isFeatured": false
   },
   {
-    "id": "5feace18760ce1cc",
-    "title": "A copy number variation-driven six-gene prognostic model derived from multi-omics integration for predicting survival and immunotherapy response in gastric cancer.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43141137",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43141137",
+    "id": "890e058351c71efd",
+    "title": "Single-cell and spatial transcriptomics identify a PRG4fibroblast subpopulation associated with predicted MIF pathway communication and prognosis in prostate cancer.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43151137",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43151137",
     "source": "pubmed",
-    "publicationName": "Translational cancer research",
-    "journalName": "Translational cancer research",
+    "publicationName": "Translational andrology and urology",
+    "journalName": "Translational andrology and urology",
     "publishedAt": "2026-11-30T00:00:00.000Z",
-    "fetchedAt": "2026-12-08T02:39:09.804Z",
-    "snippet": "Intratumoral heterogeneity driven by copy number variation (CNV) is a major contributor to poor prognosis and therapeutic resistance in gastric cancer (GC). However, how CNV-driven malignant programs shape the tumor microenvironment and how they can be translated into clinically robust prognostic tools remain incompletely understood. Here, we aimed to disse...",
+    "fetchedAt": "2026-12-08T23:49:01.622Z",
+    "snippet": "Prostate cancer-associated fibroblasts (CAFs) are functionally heterogeneous, but the specialization of individual CAF subsets and their specific modes of communication with malignant epithelial cells remain incompletely defined. This study aimed to dissect CAF heterogeneity in prostate cancer and to identify candidate stromal-epithelial signaling axes with...",
     "tags": [
       "research",
       "pubmed",
       "Single-cell TME",
       "single-cell",
       "tumor microenvironment",
-      "immunotherapy",
+      "spatial",
       "Spatial oncology",
       "spatial transcriptomics",
       "cancer"
@@ -55,7 +55,6 @@
       "immunology",
       "ai",
       "computational biology",
-      "translational medicine",
       "spatial"
     ],
     "isNewToday": false,
@@ -70,84 +69,40 @@
     "isFeatured": true
   },
   {
-    "id": "d0076e36c059c6e9",
-    "title": "High PSME2 expression is associated with favorable outcomes and an immune-active tumor microenvironment in anti-PD-1/PD-L1-treated lung adenocarcinoma.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43141119",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43141119",
+    "id": "5feace18760ce1cc",
+    "title": "A copy number variation-driven six-gene prognostic model derived from multi-omics integration for predicting survival and immunotherapy response in gastric cancer.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43141137",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43141137",
     "source": "pubmed",
     "publicationName": "Translational cancer research",
     "journalName": "Translational cancer research",
     "publishedAt": "2026-11-30T00:00:00.000Z",
-    "fetchedAt": "2026-12-08T02:39:09.804Z",
-    "snippet": "Immune checkpoint inhibitors (ICIs) have transformed lung adenocarcinoma (LUAD) treatment, but mechanism-informed biomarkers are lacking. Proteasome activator subunit 2 (PSME2) encodes an immunoproteasome subunit driving major histocompatibility complex class I (MHC-I) antigen processing; its predictive value for ICI efficacy remains unknown. This study aim...",
+    "fetchedAt": "2026-12-08T23:49:01.622Z",
+    "snippet": "Intratumoral heterogeneity driven by copy number variation (CNV) is a major contributor to poor prognosis and therapeutic resistance in gastric cancer (GC). However, how CNV-driven malignant programs shape the tumor microenvironment and how they can be translated into clinically robust prognostic tools remain incompletely understood. Here, we aimed to disse...",
     "tags": [
       "research",
       "pubmed",
-      "Single-cell TME",
-      "single-cell",
-      "tumor microenvironment",
       "Spatial oncology",
       "spatial transcriptomics",
-      "cancer"
+      "cancer",
+      "immunotherapy"
     ],
     "topicBuckets": [
-      "single-cell",
-      "oncology",
-      "immunology",
-      "ai",
-      "translational medicine",
       "spatial",
-      "computational biology"
-    ],
-    "isNewToday": false,
-    "importanceSignals": [
-      "published this month",
-      "priority topic: oncology, ai",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "importanceScore": 75,
-    "isFeatured": false
-  },
-  {
-    "id": "9ca318b9c2bb66e2",
-    "title": "Integrated multi-omics identifies a liquid-liquid phase separation-based prognostic signature and reveals PDLIM7-mediated immunosuppression in lung adenocarcinoma.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43141084",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43141084",
-    "source": "pubmed",
-    "publicationName": "Translational cancer research",
-    "journalName": "Translational cancer research",
-    "publishedAt": "2026-11-30T00:00:00.000Z",
-    "fetchedAt": "2026-12-08T02:39:09.804Z",
-    "snippet": "Liquid-liquid phase separation (LLPS) is critically involved in tumor progression and immune microenvironment remodeling. However, its role in lung adenocarcinoma (LUAD) remains poorly defined. This study aimed to investigate the role of LLPS in LUAD progression, focusing on its association with malignant epithelial cell phenotypes and tumor microenvironmen...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Single-cell TME",
-      "single-cell",
-      "tumor microenvironment",
-      "Spatial oncology",
-      "spatial transcriptomics",
-      "cancer"
-    ],
-    "topicBuckets": [
-      "single-cell",
       "oncology",
-      "immunology",
-      "ai",
       "computational biology",
-      "spatial"
+      "ai",
+      "translational medicine"
     ],
     "isNewToday": false,
+    "importanceScore": 75,
     "importanceSignals": [
       "published this month",
-      "priority topic: oncology, ai",
+      "priority topic: oncology, computational biology",
       "high-signal source",
       "rich summary",
       "rich metadata"
     ],
-    "importanceScore": 75,
     "isFeatured": true
   }
 ]
