@@ -1,132 +1,63 @@
 [
   {
-    "id": "4c61067c86a8887b",
-    "title": "Functional analysis of DNA polymerase &#x3b8; variants found in human cancers.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43152493",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43152493",
+    "id": "9c64882442703614",
+    "title": "Multi-omics and single-cell analyses reveal INAVA as an epithelial-associated gene linked to tumor progression and immune features in lung adenocarcinoma.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43159430",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43159430",
     "source": "pubmed",
-    "publicationName": "Scientific reports",
-    "journalName": "Scientific reports",
+    "publicationName": "PloS one",
+    "journalName": "PloS one",
     "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-08T23:49:01.622Z",
-    "snippet": "Numerous variants of uncertain significance have been identified in genes critical for DNA repair, and it is important to identify variants that alter function. For example, germline mutations in genes critical for DNA repair are associated with predisposition to several types of cancer. DNA polymerase theta (Pol &#x3b8;, encoded by) functions in theta-medi...",
+    "fetchedAt": "2026-12-10T03:46:12.377Z",
+    "snippet": "INAVA is implicated in innate immune regulation and epithelial barrier function, but its role in lung adenocarcinoma (LUAD) remains unclear. In the present study, public transcriptomic, methylation, genomic, clinical, single-cell RNA sequencing and spatial transcriptomic datasets from The Cancer Genome Atlas, the Genotype-Tissue Expression project, Gene Exp...",
     "tags": [
       "research",
       "pubmed",
       "Computational oncology",
       "computational biology",
-      "oncology"
+      "oncology",
+      "single-cell",
+      "Single-cell TME",
+      "tumor microenvironment",
+      "Biomarkers in oncology",
+      "biomarker",
+      "patient stratification"
     ],
     "topicBuckets": [
       "computational biology",
       "oncology",
-      "ai"
+      "ai",
+      "single-cell",
+      "translational medicine",
+      "immunology"
     ],
     "isNewToday": false,
-    "importanceScore": 68,
     "importanceSignals": [
       "priority topic: computational biology, oncology",
       "high-signal source",
       "rich summary",
       "rich metadata"
     ],
+    "importanceScore": 68,
     "isFeatured": true
   },
   {
-    "id": "42ffa68c1c455eaa",
-    "title": "Single-cell and spatial multi-omics of myeloid-stromal immune regulation in hepatocellular carcinoma and intrahepatic cholangiocarcinoma.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43151453",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43151453",
+    "id": "9457213b0d76d81a",
+    "title": "Triple-negative breast cancer as a dynamic ecosystem: from molecular heterogeneity and cell-state plasticity to metastatic fitness and evolutionary therapeutic vulnerabilities.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43157397",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43157397",
     "source": "pubmed",
     "publicationName": "Frontiers in immunology",
     "journalName": "Frontiers in immunology",
     "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-08T23:49:01.622Z",
-    "snippet": "Single-cell and spatial technologies reveal how immune behavior varies with cellular state and tissue location, but added molecular detail does not by itself establish mechanism. This narrative review examines myeloid-stromal interactions in hepatocellular carcinoma (HCC) and intrahepatic cholangiocarcinoma (iCCA). In HCC, macrophage-fibroblast boundary stu...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Computational oncology",
-      "computational biology",
-      "oncology",
-      "single-cell",
-      "spatial",
-      "Single-cell TME",
-      "tumor microenvironment",
-      "Spatial oncology",
-      "spatial transcriptomics",
-      "cancer"
-    ],
-    "topicBuckets": [
-      "computational biology",
-      "oncology",
-      "ai",
-      "single-cell",
-      "immunology",
-      "spatial"
-    ],
-    "isNewToday": false,
-    "importanceSignals": [
-      "priority topic: computational biology, oncology",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "importanceScore": 68,
-    "isFeatured": true
-  },
-  {
-    "id": "c93e0633e2b0979c",
-    "title": "Single-Cell Mapping Reveals a P2RY12-Gi-cAMP-CREB Circuit That Programs Microglial State and Function in Glioma.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43151670",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43151670",
-    "source": "pubmed",
-    "publicationName": "Human mutation",
-    "journalName": "Human mutation",
-    "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-08T23:49:01.622Z",
-    "snippet": "Tumor-associated myeloid cells dominate the glioma microenvironment, yet how receptor signaling programs microglial identity and function remains unresolved. P2RY12, a hallmark microglial receptor for ADP, is an attractive candidate, but its causal placement within intracellular pathways in glioma is unclear. We built a single-cell RNA-seq atlas of glioma t...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Single-cell TME",
-      "single-cell",
-      "tumor microenvironment"
-    ],
-    "topicBuckets": [
-      "single-cell",
-      "oncology",
-      "immunology",
-      "ai"
-    ],
-    "isNewToday": false,
-    "importanceScore": 58,
-    "importanceSignals": [
-      "priority topic: oncology, ai",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
-  },
-  {
-    "id": "165dc57ccec96742",
-    "title": "Spatial and single-cell landscape of glioblastoma: decoding tumor heterogeneity, cellular ecosystems and therapeutic resistance.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43151572",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43151572",
-    "source": "pubmed",
-    "publicationName": "Frontiers in oncology",
-    "journalName": "Frontiers in oncology",
-    "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-08T23:49:01.622Z",
-    "snippet": "Glioblastoma (GBM) continues to be the most aggressive form of primary cancer in the brain and continues to be a disease that is incurable in spite of optimal resection followed by radiotherapy and chemotherapy with temozolomide. The limited success of conventional and targeted therapies are being explained increasingly not only due to genetic factors but a...",
+    "fetchedAt": "2026-12-10T03:46:12.377Z",
+    "snippet": "Triple-negative breast cancer (TNBC) encompasses genetically and phenotypically heterogeneous tumors in which baseline molecular classifications incompletely predict response to treatment. This review interprets TNBC as a dynamic ecosystem governed by three interconnected processes: therapy-driven selection of malignant populations, potentially reversible c...",
     "tags": [
       "research",
       "pubmed",
       "Single-cell TME",
       "single-cell",
       "tumor microenvironment",
-      "spatial",
       "Spatial oncology",
       "spatial transcriptomics",
       "cancer"
@@ -135,224 +66,91 @@
       "single-cell",
       "oncology",
       "immunology",
-      "ai",
       "spatial",
       "computational biology"
     ],
     "isNewToday": false,
     "importanceSignals": [
-      "priority topic: oncology, ai",
+      "priority topic: oncology, computational biology",
       "high-signal source",
       "rich summary",
       "rich metadata"
     ],
-    "importanceScore": 68,
-    "isFeatured": true
-  },
-  {
-    "id": "350b2d9e4fac0a21",
-    "title": "PLAUR promotes tumor-associated neutrophil recruitment and glioblastoma progression.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43151289",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43151289",
-    "source": "pubmed",
-    "publicationName": "Frontiers in immunology",
-    "journalName": "Frontiers in immunology",
-    "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-08T23:49:01.622Z",
-    "snippet": "Glioblastoma (GBM) is the most aggressive primary brain tumor with extensive vascularization and poor prognosis. Tumor-associated neutrophils (TANs) have been linked to tumor progression, yet their functional roles in GBM remain unclear. This study aimed to systematically characterize TANs and identify key molecular regulators. We integrated multi-cohort bu...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Single-cell TME",
-      "single-cell",
-      "tumor microenvironment"
-    ],
-    "topicBuckets": [
-      "single-cell",
-      "oncology",
-      "immunology",
-      "ai"
-    ],
-    "isNewToday": false,
     "importanceScore": 58,
-    "importanceSignals": [
-      "priority topic: oncology, ai",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
     "isFeatured": false
   },
   {
-    "id": "cd548709faeed4d0",
-    "title": "CEBPB links metabolic alterations to S100B-associated natural killer cell dysfunction in clear cell renal cell carcinoma.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43151247",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43151247",
+    "id": "ec91adb7515d55d9",
+    "title": "Integrative multi-omics of metabolic reprogramming in gallbladder cancer: mechanisms, tumor microenvironment interactions, diagnostics, and therapeutic opportunities.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43156689",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43156689",
     "source": "pubmed",
-    "publicationName": "Frontiers in immunology",
-    "journalName": "Frontiers in immunology",
+    "publicationName": "Frontiers in genetics",
+    "journalName": "Frontiers in genetics",
     "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-08T23:49:01.622Z",
-    "snippet": "Clear cell renal cell carcinoma exhibits profound metabolic reprogramming. Yet, the mechanisms by which metabolic crosstalk within the tumor microenvironment drives natural killer cell dysfunction and immune evasion remain unclear. We integrated bulk transcriptomic datasets, single-cell RNA sequencing, clinical tissue validation, andfunctional experiments t...",
+    "fetchedAt": "2026-12-10T03:46:12.377Z",
+    "snippet": "Gallbladder cancer (GBC) is an aggressive biliary tract malignancy typically diagnosed at an advanced stage, resulting in poor overall survival and limited curative surgical options. Unlike most solid tumors, GBC develops within a biologically unique, bile-exposed niche continuously influenced by bile acids, cholesterol, phospholipids, bilirubin derivatives...",
     "tags": [
       "research",
       "pubmed",
       "Single-cell TME",
       "single-cell",
-      "tumor microenvironment"
+      "tumor microenvironment",
+      "Spatial oncology",
+      "spatial transcriptomics",
+      "cancer"
     ],
     "topicBuckets": [
       "single-cell",
       "oncology",
       "immunology",
-      "ai",
+      "computational biology",
+      "spatial"
+    ],
+    "isNewToday": false,
+    "importanceSignals": [
+      "priority topic: oncology, computational biology",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
+    "importanceScore": 58,
+    "isFeatured": true
+  },
+  {
+    "id": "bd530895b9bb3799",
+    "title": "RHO protein prenylation paradox in immune cell function and inflammation.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43157561",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43157561",
+    "source": "pubmed",
+    "publicationName": "Frontiers in immunology",
+    "journalName": "Frontiers in immunology",
+    "publishedAt": "2026-01-01T00:00:00.000Z",
+    "fetchedAt": "2026-12-10T03:46:12.377Z",
+    "snippet": "Protein prenylation is a conserved post-translational modification that regulates the localization, stability, and function of a wide range of signaling proteins. Since the initial discovery, over three decades ago, that a prenyl lipid moiety modifies RAS proteins, extensive efforts have focused on targeting this pathway for cancer therapy. The subsequent i...",
+    "tags": [
+      "research",
+      "pubmed",
+      "Gene therapy inflammation",
+      "gene therapy",
+      "mRNA delivery",
+      "inflammation"
+    ],
+    "topicBuckets": [
+      "gene therapy",
+      "immunology",
+      "oncology",
       "translational medicine"
     ],
     "isNewToday": false,
     "importanceScore": 68,
     "importanceSignals": [
-      "priority topic: oncology, ai",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": false
-  },
-  {
-    "id": "b4f756c03795d070",
-    "title": "Single-cell-informed MCM5-HELLS-GMNN program is associated with inflammatory-immune remodeling and survival in cervical squamous cell carcinoma.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43151024",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43151024",
-    "source": "pubmed",
-    "publicationName": "Frontiers in medicine",
-    "journalName": "Frontiers in medicine",
-    "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-08T23:49:01.622Z",
-    "snippet": "Tumor-associated inflammation and immune-stromal interactions contribute to cervical cancer progression, but their relationships with epithelial proliferation programs remain incompletely characterized. We investigated an MCM5-HELLS-GMNN-centered program and its associations with inflammatory-immune remodeling and prognosis in cervical squamous cell carcino...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Single-cell TME",
-      "single-cell",
-      "tumor microenvironment"
-    ],
-    "topicBuckets": [
-      "single-cell",
-      "oncology",
-      "immunology",
-      "ai",
-      "computational biology"
-    ],
-    "isNewToday": false,
-    "importanceScore": 68,
-    "importanceSignals": [
-      "priority topic: oncology, ai",
+      "priority topic: gene therapy, oncology",
       "high-signal source",
       "rich summary",
       "rich metadata"
     ],
     "isFeatured": true
-  },
-  {
-    "id": "dc059bd2573178fc",
-    "title": "Synovial macrophage metabolic reprogramming and mitophagy in osteoarthritis: a narrative review of mechanistic links, conflicting evidence and therapeutic strategies.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43151712",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43151712",
-    "source": "pubmed",
-    "publicationName": "Frontiers in immunology",
-    "journalName": "Frontiers in immunology",
-    "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-08T23:49:01.622Z",
-    "snippet": "Osteoarthritis (OA) is a whole-joint disease in which synovial inflammation, cartilage damage and subchondral remodeling interact with mechanical and metabolic stress. Synovial macrophages contribute to surveillance, debris clearance and inflammatory signaling, but their functions vary by origin, location and disease stage. This narrative review examines ho...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Gene therapy inflammation",
-      "gene therapy",
-      "mRNA delivery",
-      "inflammation"
-    ],
-    "topicBuckets": [
-      "gene therapy",
-      "immunology",
-      "computational biology"
-    ],
-    "isNewToday": false,
-    "importanceScore": 58,
-    "importanceSignals": [
-      "priority topic: gene therapy, computational biology",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": false
-  },
-  {
-    "id": "d1e685a9a7cf7174",
-    "title": "NLRP3 inflammasomes and inflammatory feedback in neurodegenerative diseases.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43151675",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43151675",
-    "source": "pubmed",
-    "publicationName": "Frontiers in immunology",
-    "journalName": "Frontiers in immunology",
-    "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-08T23:49:01.622Z",
-    "snippet": "Neurodegenerative diseases arise from distinct protein and genetic lesions but share chronic cellular stress and maladaptive neuroimmune responses. We review whether the NOD-like receptor family pyrin domain-containing protein 3 (NLRP3) inflammasome initiates neurodegeneration or instead amplifies damage after disease-specific pathology develops. Evidence i...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Gene therapy inflammation",
-      "gene therapy",
-      "mRNA delivery",
-      "inflammation"
-    ],
-    "topicBuckets": [
-      "gene therapy",
-      "immunology",
-      "ai"
-    ],
-    "isNewToday": false,
-    "importanceScore": 58,
-    "importanceSignals": [
-      "priority topic: gene therapy, ai",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": false
-  },
-  {
-    "id": "da176583101d4385",
-    "title": "Beyond hemostasis: platelets in immune tolerance and homeostasis.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43151629",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43151629",
-    "source": "pubmed",
-    "publicationName": "Frontiers in immunology",
-    "journalName": "Frontiers in immunology",
-    "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-08T23:49:01.622Z",
-    "snippet": "Platelets, the anucleate megakaryocyte-derived cells traditionally known for their role in hemostasis, are now additionally being considered important players in innate and adaptive immunity on the basis of growing experimental evidence. While they are well-known mediators of thromboinflammation, platelets also produce and release (i) transforming growth fa...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Gene therapy inflammation",
-      "gene therapy",
-      "mRNA delivery",
-      "inflammation"
-    ],
-    "topicBuckets": [
-      "gene therapy",
-      "immunology"
-    ],
-    "isNewToday": false,
-    "importanceScore": 48,
-    "importanceSignals": [
-      "priority topic: gene therapy",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": false
   },
   {
     "id": "c690b198b8d6c605",
@@ -363,7 +161,7 @@
     "publicationName": "Frontiers in immunology",
     "journalName": "Frontiers in immunology",
     "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-08T23:49:01.622Z",
+    "fetchedAt": "2026-12-10T03:46:12.377Z",
     "snippet": "Immune-checkpoint inhibitors (ICIs) have transformed treatment of solid tumours, but durable benefit remains difficult to predict. Tumour mutational burden, PD-L1 expression and bulk transcriptomic signatures do not capture how malignant, immune, stromal and vascular compartments are arranged. We focus on the tumour invasive front, the pathology-defined, bi...",
     "tags": [
       "research",
@@ -390,33 +188,34 @@
       "rich summary",
       "rich metadata"
     ],
-    "isFeatured": true
+    "isFeatured": false
   },
   {
-    "id": "2d040ef5d965f1c0",
-    "title": "Transcriptomics, Microbiomics, and Metabolomics in Cutaneous Squamous Cell Carcinoma: From Biomarkers and Mechanisms to Therapy.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43141569",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43141569",
+    "id": "165dc57ccec96742",
+    "title": "Spatial and single-cell landscape of glioblastoma: decoding tumor heterogeneity, cellular ecosystems and therapeutic resistance.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43151572",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43151572",
     "source": "pubmed",
-    "publicationName": "Oncology research",
-    "journalName": "Oncology research",
+    "publicationName": "Frontiers in oncology",
+    "journalName": "Frontiers in oncology",
     "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-08T23:49:01.622Z",
-    "snippet": "The global incidence of cutaneous squamous cell carcinoma (cSCC) is steadily rising, and its aggressive and metastatic phenotypes, particularly in immunocompromised populations such as solid organ transplant recipients, remain a major clinical challenge. This review integrates recent advances in transcriptomics, microbiomics, and metabolomics to construct a...",
+    "fetchedAt": "2026-12-10T03:46:12.377Z",
+    "snippet": "Glioblastoma (GBM) continues to be the most aggressive form of primary cancer in the brain and continues to be a disease that is incurable in spite of optimal resection followed by radiotherapy and chemotherapy with temozolomide. The limited success of conventional and targeted therapies are being explained increasingly not only due to genetic factors but a...",
     "tags": [
       "research",
       "pubmed",
       "Spatial oncology",
       "spatial transcriptomics",
       "cancer",
-      "biomarker"
+      "single-cell",
+      "spatial"
     ],
     "topicBuckets": [
       "spatial",
       "oncology",
       "computational biology",
       "ai",
-      "translational medicine"
+      "single-cell"
     ],
     "isNewToday": false,
     "importanceScore": 68,
@@ -429,99 +228,37 @@
     "isFeatured": true
   },
   {
-    "id": "290858e7fa53da5c",
-    "title": "A PI3K-AKT-mTOR transcript score and pathologic complete response in HER2-positive breast cancer in the I-SPY2 platform trial.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43153498",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43153498",
+    "id": "42ffa68c1c455eaa",
+    "title": "Single-cell and spatial multi-omics of myeloid-stromal immune regulation in hepatocellular carcinoma and intrahepatic cholangiocarcinoma.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43151453",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43151453",
     "source": "pubmed",
-    "publicationName": "PloS one",
-    "journalName": "PloS one",
+    "publicationName": "Frontiers in immunology",
+    "journalName": "Frontiers in immunology",
     "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-08T23:49:01.622Z",
-    "snippet": "We examined whether a pretreatment PI3K-AKT-mTOR transcript score was associated with pathologic complete response (pCR) in 245 patients with HER2-positive breast cancer across six I-SPY2 treatment arms. The score averaged standardized expression of measured genes from a fixed 105-gene Hallmark set. A total of 113 patients achieved pCR. The odds ratio (OR)....",
+    "fetchedAt": "2026-12-10T03:46:12.377Z",
+    "snippet": "Single-cell and spatial technologies reveal how immune behavior varies with cellular state and tissue location, but added molecular detail does not by itself establish mechanism. This narrative review examines myeloid-stromal interactions in hepatocellular carcinoma (HCC) and intrahepatic cholangiocarcinoma (iCCA). In HCC, macrophage-fibroblast boundary stu...",
     "tags": [
       "research",
       "pubmed",
-      "Biomarkers in oncology",
-      "biomarker",
-      "patient stratification",
-      "oncology"
+      "Spatial oncology",
+      "spatial transcriptomics",
+      "cancer",
+      "single-cell",
+      "spatial"
     ],
     "topicBuckets": [
-      "translational medicine",
+      "spatial",
       "oncology",
-      "ai"
+      "computational biology",
+      "ai",
+      "single-cell",
+      "immunology"
     ],
     "isNewToday": false,
     "importanceScore": 68,
     "importanceSignals": [
-      "priority topic: translational medicine, oncology",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
-  },
-  {
-    "id": "39d8277bfe98bf5d",
-    "title": "Serum MALR improves diagnosis and malignancy assessment of esophageal cancer among patients with esophageal symptoms: A retrospective study.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43153456",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43153456",
-    "source": "pubmed",
-    "publicationName": "PloS one",
-    "journalName": "PloS one",
-    "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-08T23:49:01.622Z",
-    "snippet": "Esophageal cancer (EC) shares symptoms with non-malignant esophageal diseases (NM-ED), and endoscopy is invasive and not always well tolerated, creating a need for blood-based markers in symptomatic patients. In this single-centre retrospective study we analysed 290 patients who underwent endoscopy for esophageal symptoms between March 2022 and March 2025 (...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Biomarkers in oncology",
-      "biomarker",
-      "patient stratification",
-      "oncology"
-    ],
-    "topicBuckets": [
-      "translational medicine",
-      "oncology"
-    ],
-    "isNewToday": false,
-    "importanceScore": 58,
-    "importanceSignals": [
-      "priority topic: translational medicine, oncology",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": false
-  },
-  {
-    "id": "023a557ca8f0c3ef",
-    "title": "Stromal CD3+ cells in distant metastases as a potential prognostic factor for shorter survival in metastatic breast cancer: An exploratory study.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43153446",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43153446",
-    "source": "pubmed",
-    "publicationName": "PloS one",
-    "journalName": "PloS one",
-    "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-08T23:49:01.622Z",
-    "snippet": "Metastatic breast cancer (MBC) is regarded as an incurable disease with poor prognosis. There is an unmet clinical need for novel prognostic markers to improve risk stratification and guide individualized treatment strategies. Tumor-infiltrating lymphocytes are important players in the tumor microenvironment. Distinct populations function as treatment predi...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Biomarkers in oncology",
-      "biomarker",
-      "patient stratification",
-      "oncology"
-    ],
-    "topicBuckets": [
-      "translational medicine",
-      "oncology"
-    ],
-    "isNewToday": false,
-    "importanceScore": 58,
-    "importanceSignals": [
-      "priority topic: translational medicine, oncology",
+      "priority topic: oncology, computational biology",
       "high-signal source",
       "rich summary",
       "rich metadata"
