@@ -1,15 +1,15 @@
 [
   {
-    "id": "5432c278e5dd4ba4",
-    "title": "Peritumoral niches are associated with adjuvant therapy outcomes in colorectal liver metastases.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43156891",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43156891",
+    "id": "4a33fcbf1300815a",
+    "title": "Immune checkpoint inhibitors beyond PD-1/PD-L1: emerging targets and resistance mechanisms.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43166274",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43166274",
     "source": "pubmed",
-    "publicationName": "iMeta",
-    "journalName": "iMeta",
+    "publicationName": "Cancer treatment and research communications",
+    "journalName": "Cancer treatment and research communications",
     "publishedAt": "2026-12-07T00:00:00.000Z",
-    "fetchedAt": "2026-12-10T03:46:12.377Z",
-    "snippet": "Adjuvant therapy (AT) improves outcomes for patients with colorectal liver metastases (CRLM). However, it remains difficult to predict who will benefit, particularly from the addition of targeted agents to chemotherapy. The spatial organization of the tumor microenvironment influences treatment response, yet its role in AT efficacy of CRLM is unclear. To ad...",
+    "fetchedAt": "2026-12-11T06:13:14.240Z",
+    "snippet": "Immune checkpoint blockade (ICB) targeting PD-1/PD-L1 has transformed cancer therapy, yet primary and acquired resistance remain major barriers. Resistance is increasingly recognized as a multilayered phenomenon involving T-cell intrinsic programs, tumor-intrinsic adaptations, and suppressive tumor microenvironment features. This review synthesizes mechanis...",
     "tags": [
       "research",
       "pubmed",
@@ -35,37 +35,42 @@
     "isFeatured": true
   },
   {
-    "id": "0170ebeb78725981",
-    "title": "Global Research Trends on Immune Evasion in Gastric Cancer: A Bibliometric and Visualization Analysis Based on Three Databases.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43155911",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43155911",
+    "id": "b7a02b31965e19fe",
+    "title": "Cancer-associated fibroblasts: spatiotemporal heterogeneity, immunosuppression, and precision targeting.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43161653",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43161653",
     "source": "pubmed",
-    "publicationName": "Current medicinal chemistry",
-    "journalName": "Current medicinal chemistry",
+    "publicationName": "Molecular cancer",
+    "journalName": "Molecular cancer",
     "publishedAt": "2026-12-07T00:00:00.000Z",
-    "fetchedAt": "2026-12-10T03:46:12.377Z",
-    "snippet": "Gastric cancer (GC) ranks as the fifth most commonly diagnosed cancer worldwide, and immune evasion drives tumor progression and limits the efficacy of immunotherapy. This bibliometric study mapped the knowledge structure, research hotspots, emerging frontiers, and future directions of research on immune evasion in GC. Publications indexed between January 1...",
+    "fetchedAt": "2026-12-11T06:13:14.240Z",
+    "snippet": "Cancer-associated fibroblasts (CAFs) are major stromal regulators of tumor progression, immune evasion, and therapeutic resistance. Advances in single-cell transcriptomics, spatial omics, spatial proteomics, and multiplex imaging have shown that CAFs do not constitute a uniform stromal population but comprise spatiotemporally organized and functionally plas...",
     "tags": [
       "research",
       "pubmed",
       "Single-cell TME",
       "single-cell",
-      "tumor microenvironment"
+      "tumor microenvironment",
+      "Spatial oncology",
+      "spatial transcriptomics",
+      "cancer"
     ],
     "topicBuckets": [
       "single-cell",
       "oncology",
-      "immunology"
+      "immunology",
+      "computational biology",
+      "spatial"
     ],
     "isNewToday": false,
-    "importanceScore": 62,
     "importanceSignals": [
       "recent",
-      "priority topic: oncology",
+      "priority topic: oncology, computational biology",
       "high-signal source",
       "rich summary",
       "rich metadata"
     ],
+    "importanceScore": 72,
     "isFeatured": true
   }
 ]

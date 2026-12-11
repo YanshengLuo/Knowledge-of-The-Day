@@ -1,15 +1,15 @@
 [
   {
-    "id": "30d94c0dc695a26d",
-    "title": "Significance of DPP-4 Inhibition for Glucose Modulation and Its Bioimaging with Small Molecular Probes.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43093461",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43093461",
+    "id": "280413dae83759b1",
+    "title": "Treatment Patterns and Outcomes in Patients With TP53-Mutated Chronic Lymphocytic Leukemia.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43161182",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43161182",
     "source": "pubmed",
-    "publicationName": "Molecules (Basel, Switzerland)",
-    "journalName": "Molecules (Basel, Switzerland)",
+    "publicationName": "Clinical lymphoma, myeloma & leukemia",
+    "journalName": "Clinical lymphoma, myeloma & leukemia",
     "publishedAt": "2026-11-11T00:00:00.000Z",
-    "fetchedAt": "2026-11-26T21:59:05.239Z",
-    "snippet": "Diabetes mellitus is a metabolic disease that results from a reduced response to insulin, or a lack of it, either due to a deficiency of insulin or a diminished effectiveness of the insulin. The pharmacological inhibition of human DPP-4 results in increased incretin activity, and this has beneficial effects on glucose control in type 2 diabetes mellitus. Co...",
+    "fetchedAt": "2026-12-11T06:13:14.240Z",
+    "snippet": "TP53 aberrations in chronic lymphocytic leukemia (CLL) confer poor prognosis and chemoimmunotherapy resistance, yet real-world outcomes among patients with TP53 mutations remain incompletely defined. We retrospectively analyzed CLL patients with TP53 mutations identified by Sanger sequencing at Mayo Clinic Rochester between June 2014 and April 2021. Clinica...",
     "tags": [
       "research",
       "pubmed",
@@ -19,54 +19,17 @@
     ],
     "topicBuckets": [
       "computational biology",
-      "oncology"
+      "oncology",
+      "ai"
     ],
     "isNewToday": false,
-    "importanceScore": 65,
+    "importanceScore": 68,
     "importanceSignals": [
-      "published this month",
       "priority topic: computational biology, oncology",
       "high-signal source",
       "rich summary",
       "rich metadata"
     ],
-    "isFeatured": false
-  },
-  {
-    "id": "a91f92d14906f6a3",
-    "title": "FViT: A Foundation-Tokenized Vision Transformer with Retrieval-Augmented Multi-Scale Ensembling for Deep Learning-Based Spatial Gene Expression Prediction from Histopathology.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43091733",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43091733",
-    "source": "pubmed",
-    "publicationName": "International journal of molecular sciences",
-    "journalName": "International journal of molecular sciences",
-    "publishedAt": "2026-11-11T00:00:00.000Z",
-    "fetchedAt": "2026-11-26T21:59:05.239Z",
-    "snippet": "Spatial transcriptomics links gene expression to tissue morphology but is too costly for routine clinical use, motivating prediction of expression from hematoxylin-and-eosin (H&E) images. FViT (Foundation-tokenized Vision Transformer) tokenizes a spot and itsnearest neighbours with the frozen foundation model Phikon, fuses the tokens with a small trainable....",
-    "tags": [
-      "research",
-      "pubmed",
-      "Spatial oncology",
-      "spatial transcriptomics",
-      "cancer",
-      "spatial"
-    ],
-    "topicBuckets": [
-      "spatial",
-      "oncology",
-      "computational biology",
-      "ai",
-      "translational medicine"
-    ],
-    "isNewToday": false,
-    "importanceScore": 75,
-    "importanceSignals": [
-      "published this month",
-      "priority topic: oncology, computational biology",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": false
+    "isFeatured": true
   }
 ]
