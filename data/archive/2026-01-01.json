@@ -8,7 +8,7 @@
     "publicationName": "Journal of biomolecular techniques : JBT",
     "journalName": "Journal of biomolecular techniques : JBT",
     "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-11T06:13:14.240Z",
+    "fetchedAt": "2026-12-12T06:11:34.297Z",
     "snippet": "The concordance of DNA variant mapping, filtering, and annotation was assessed for an analysis pipeline intended to replace a portion of the laboratory's cancer gene sequencing workflow. A customized implementation of the Golden Helix VarSeq system met all technical and clinical expectations for use in this diagnostic test. VarSeq DNA variant processing dem...",
     "tags": [
       "research",
@@ -41,7 +41,7 @@
     "publicationName": "Frontiers in immunology",
     "journalName": "Frontiers in immunology",
     "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-11T06:13:14.240Z",
+    "fetchedAt": "2026-12-12T06:11:34.297Z",
     "snippet": "Muscle-invasive bladder cancer (MIBC) is a clinically aggressive and highly heterogeneous malignancy. The driving mechanisms remain incompletely defined, with a particular lack of systematic understanding of the spatial remodeling mechanisms within the tumor microenvironment (TME), especially those involving endothelial cells and their endothelial-to-mesenc...",
     "tags": [
       "research",
@@ -50,9 +50,6 @@
       "computational biology",
       "oncology",
       "spatial",
-      "Single-cell TME",
-      "single-cell",
-      "tumor microenvironment",
       "Spatial oncology",
       "spatial transcriptomics",
       "cancer"
@@ -62,8 +59,6 @@
       "oncology",
       "ai",
       "translational medicine",
-      "single-cell",
-      "immunology",
       "spatial"
     ],
     "isNewToday": false,
@@ -85,7 +80,7 @@
     "publicationName": "Frontiers in oncology",
     "journalName": "Frontiers in oncology",
     "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-11T06:13:14.240Z",
+    "fetchedAt": "2026-12-12T06:11:34.297Z",
     "snippet": "Pancreatic ductal adenocarcinoma (PDAC) is a highly lethal cancer, characterized by distinct molecular subtypes with varying prognoses. Recent advances have highlighted the role of the microbiome in modulating the tumor microenvironment and influencing cancer progression. Microbial abundance is associated with the malignancy of PDAC and can influence the in...",
     "tags": [
       "research",
@@ -111,16 +106,128 @@
     "isFeatured": true
   },
   {
-    "id": "72c40a3b6e96f188",
-    "title": "Integrated Transcriptomic and Single-Cell Characterization of,, andacross the Tumor Microenvironment in Lung Adenocarcinoma.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43163357",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43163357",
+    "id": "5cc3bf9926e716e1",
+    "title": "A paradigm shift and emerging challenges in precision oncology for liver cancer: a narrative review.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43169032",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43169032",
     "source": "pubmed",
-    "publicationName": "Computational and structural biotechnology journal",
-    "journalName": "Computational and structural biotechnology journal",
+    "publicationName": "Frontiers in medicine",
+    "journalName": "Frontiers in medicine",
     "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-11T06:13:14.240Z",
-    "snippet": "Lung adenocarcinoma (LUAD) exhibits substantial molecular heterogeneity and diversity in tumor microenvironment (TME) composition. We integrated bulk transcriptomic, coexpression network, and preliminary survival analyses to identify and explore candidate genes in LUAD. Following candidate-gene integration and protein-protein interaction network characteriz...",
+    "fetchedAt": "2026-12-12T06:11:34.297Z",
+    "snippet": "Hepatocellular carcinoma (HCC) represents a significant global health challenge, characterized by high genomic, epigenomic, and metabolic heterogeneity. Conventional systemic therapies, including tyrosine kinase inhibitors (TKIs) and immune checkpoint inhibitors (ICIs), often encounter efficacy ceilings due to complex resistance networks within the tumor mi...",
+    "tags": [
+      "research",
+      "pubmed",
+      "Single-cell TME",
+      "single-cell",
+      "tumor microenvironment",
+      "Spatial oncology",
+      "spatial transcriptomics",
+      "cancer"
+    ],
+    "topicBuckets": [
+      "single-cell",
+      "oncology",
+      "immunology",
+      "spatial",
+      "computational biology"
+    ],
+    "isNewToday": false,
+    "importanceSignals": [
+      "priority topic: oncology, computational biology",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
+    "importanceScore": 58,
+    "isFeatured": true
+  },
+  {
+    "id": "249f9e0661cf892d",
+    "title": "Integrated single-cell and spatial transcriptomics identifies a PLAUR-associated MMP7+epithelial-POSTN+fibroblast ecosystem in gastric cancer.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43168957",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43168957",
+    "source": "pubmed",
+    "publicationName": "Frontiers in immunology",
+    "journalName": "Frontiers in immunology",
+    "publishedAt": "2026-01-01T00:00:00.000Z",
+    "fetchedAt": "2026-12-12T06:11:34.297Z",
+    "snippet": "Gastric cancer (GC) remains a major global health burden, and long-term survival remains poor despite advances in treatment. The varied responses to therapy reflect the complexity of GC and highlight the need to understand how tumor, stromal, and immune cells, including those involved in innate immunity, contribute to disease progression and patient outcome...",
+    "tags": [
+      "research",
+      "pubmed",
+      "Single-cell TME",
+      "single-cell",
+      "tumor microenvironment",
+      "spatial",
+      "Spatial oncology",
+      "spatial transcriptomics",
+      "cancer"
+    ],
+    "topicBuckets": [
+      "single-cell",
+      "oncology",
+      "immunology",
+      "ai",
+      "computational biology",
+      "spatial"
+    ],
+    "isNewToday": false,
+    "importanceSignals": [
+      "priority topic: oncology, ai",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
+    "importanceScore": 68,
+    "isFeatured": true
+  },
+  {
+    "id": "ae0fb185fc40abe1",
+    "title": "Targeting HDAC1 Overcomes Osimertinib Resistance and Triggers Immune Remodeling in Non-Small-Cell Lung Cancer via the STAT3-CSN3-PD-L1 Axis.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43168808",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43168808",
+    "source": "pubmed",
+    "publicationName": "Cancer communications (London, England)",
+    "journalName": "Cancer communications (London, England)",
+    "publishedAt": "2026-01-01T00:00:00.000Z",
+    "fetchedAt": "2026-12-12T06:11:34.297Z",
+    "snippet": "While the front-line use of osimertinib and the advent of immune checkpoint inhibitors (ICIs) have markedly improved the treatment of advanced non-small-cell lung cancer (NSCLC), patients harboring epidermal growth factor receptor&#x200c; () mutations continue to face the dual obstacles of acquired tyrosine kinase inhibitor (TKI) resistance and an immunosup...",
+    "tags": [
+      "research",
+      "pubmed",
+      "Single-cell TME",
+      "single-cell",
+      "tumor microenvironment"
+    ],
+    "topicBuckets": [
+      "single-cell",
+      "oncology",
+      "immunology",
+      "computational biology"
+    ],
+    "isNewToday": false,
+    "importanceScore": 58,
+    "importanceSignals": [
+      "priority topic: oncology, computational biology",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
+    "isFeatured": true
+  },
+  {
+    "id": "a8363a8529f7cb48",
+    "title": "The RNA-binding protein YWHAG influences cervical cancer progression and immune microenvironment.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43168621",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43168621",
+    "source": "pubmed",
+    "publicationName": "Frontiers in immunology",
+    "journalName": "Frontiers in immunology",
+    "publishedAt": "2026-01-01T00:00:00.000Z",
+    "fetchedAt": "2026-12-12T06:11:34.297Z",
+    "snippet": "Cervical cancer (CC) is one of the leading causes of cancer-related deaths among women worldwide. The roles of RNA-binding proteins (RBPs) in regulating alternative splicing (AS) and the tumor microenvironment (TME) in CC are not well understood. This study investigated the associations between prognosis- and immune-related RBPs and CC progression. Bioinfor...",
     "tags": [
       "research",
       "pubmed",
@@ -141,36 +248,36 @@
       "rich summary",
       "rich metadata"
     ],
-    "isFeatured": true
+    "isFeatured": false
   },
   {
-    "id": "7e3e7b04a2c9453e",
-    "title": "Single-cell transcriptomic profiling identifies a proliferativetumor cell state with MYBL1 as a predicted regulator in osteosarcoma.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43163073",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43163073",
+    "id": "cad03b0df29032ae",
+    "title": "The current understanding of long non-coding RNAs in macrophage responses to infection: molecular mechanisms, host-pathogen interactions, and therapeutic potential.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43169658",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43169658",
     "source": "pubmed",
     "publicationName": "Frontiers in immunology",
     "journalName": "Frontiers in immunology",
     "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-11T06:13:14.240Z",
-    "snippet": "Osteosarcoma is aggressive. It metastasizes early, and current therapy often fails. Tumor cells (TCs) come in many functional states. Their interplay with immune and stromal cells shapes a microenvironment that favors tumor growth. Which TC state drives malignant progression, immune escape, and microenvironmental control is still unclear. This uncertainty l...",
+    "fetchedAt": "2026-12-12T06:11:34.297Z",
+    "snippet": "Macrophages are highly malleable innate immune cells that integrate pathogen-derived signals with tissue and metabolic cues to coordinate antimicrobial defense, inflammation, tissue repair, and immune homeostasis. For decades, macrophage immunity has been studied with a focus on the role of transcription factors, cytokines, and signaling proteins. Accumulat...",
     "tags": [
       "research",
       "pubmed",
-      "Single-cell TME",
-      "single-cell",
-      "tumor microenvironment"
+      "Gene therapy inflammation",
+      "gene therapy",
+      "mRNA delivery",
+      "inflammation"
     ],
     "topicBuckets": [
-      "single-cell",
-      "oncology",
+      "gene therapy",
       "immunology",
       "ai"
     ],
     "isNewToday": false,
     "importanceScore": 58,
     "importanceSignals": [
-      "priority topic: oncology, ai",
+      "priority topic: gene therapy, ai",
       "high-signal source",
       "rich summary",
       "rich metadata"
@@ -178,187 +285,16 @@
     "isFeatured": false
   },
   {
-    "id": "8aa244e9472cd4b2",
-    "title": "Harnessing BCL2 inhibition with zanubrutinib in follicular lymphoma: a translational trial with mechanistic insights from single cell analysis.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43162793",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43162793",
+    "id": "444c1362fa92476d",
+    "title": "Alzheimer's disease: recent advances in pathophysiology, biomarkers, diagnosis, and therapeutics-challenges for clinical translation.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43169424",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43169424",
     "source": "pubmed",
-    "publicationName": "Frontiers in immunology",
-    "journalName": "Frontiers in immunology",
+    "publicationName": "Frontiers in aging neuroscience",
+    "journalName": "Frontiers in aging neuroscience",
     "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-11T06:13:14.240Z",
-    "snippet": "Follicular lymphoma (FL), the most common indolent non-Hodgkin lymphoma, remains incurable, with many patients developing relapsed or refractory disease. Although FL is characterized by BCL2 translocations and heightened B-cell receptor (BCR) signaling, single-agent BCL2 or BTK inhibitors have shown limited efficacy. We hypothesized that tumor microenvironm...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Single-cell TME",
-      "single-cell",
-      "tumor microenvironment"
-    ],
-    "topicBuckets": [
-      "single-cell",
-      "oncology",
-      "immunology",
-      "ai",
-      "translational medicine"
-    ],
-    "isNewToday": false,
-    "importanceScore": 68,
-    "importanceSignals": [
-      "priority topic: oncology, ai",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": false
-  },
-  {
-    "id": "2b9066e255531f89",
-    "title": "Cardiovascular toxicity during EGFR-targeted therapy in EGFR-mutant lung adenocarcinoma: single-cell tumor-immune remodeling.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43162775",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43162775",
-    "source": "pubmed",
-    "publicationName": "Frontiers in cardiovascular medicine",
-    "journalName": "Frontiers in cardiovascular medicine",
-    "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-11T06:13:14.240Z",
-    "snippet": "EGFR-mutant lung adenocarcinoma (LUAD) exhibits distinct tumor-immune interactions that may influence immune surveillance and tumor biology. We investigated EGFR-associated cellular composition, transcriptional programs, and intercellular communication using publicly available transcriptomic datasets. Single-cell RNA-sequencing data from nine treatment-naiv...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Single-cell TME",
-      "single-cell",
-      "tumor microenvironment"
-    ],
-    "topicBuckets": [
-      "single-cell",
-      "oncology",
-      "immunology",
-      "ai",
-      "computational biology"
-    ],
-    "isNewToday": false,
-    "importanceScore": 68,
-    "importanceSignals": [
-      "priority topic: oncology, ai",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
-  },
-  {
-    "id": "81a9b8a1ed9dedce",
-    "title": "Chaperone-mediated autophagy-related transcriptional signatures in the progression of cervical lesions and an exploratory prognostic risk score for cervical cancer: a single-cell and multi-cohort analysis.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43162661",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43162661",
-    "source": "pubmed",
-    "publicationName": "Frontiers in oncology",
-    "journalName": "Frontiers in oncology",
-    "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-11T06:13:14.240Z",
-    "snippet": "T4o characterize chaperone-mediated autophagy (CMA)-related transcriptional signatures across cervical lesion stages, to evaluate an exploratory random survival forest (RSF) risk score built from CMA-related candidate genes, and to test candidate genes. We analyzed single-cell data (GSE208653; 9 samples, 60,762 cells), TCGA-CESC (TCGA-CESC; n = 304; overall...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Single-cell TME",
-      "single-cell",
-      "tumor microenvironment"
-    ],
-    "topicBuckets": [
-      "single-cell",
-      "oncology",
-      "immunology"
-    ],
-    "isNewToday": false,
-    "importanceScore": 48,
-    "importanceSignals": [
-      "priority topic: oncology",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
-  },
-  {
-    "id": "2375cecf6e04f42f",
-    "title": "Quercetin attenuates 5-Fluorouracil-induced hepatorenal toxicity through inhibiting oxidative, inflammatory, and apoptotic cascades.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43163845",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43163845",
-    "source": "pubmed",
-    "publicationName": "Frontiers in veterinary science",
-    "journalName": "Frontiers in veterinary science",
-    "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-11T06:13:14.240Z",
-    "snippet": "5-Fluorouracil (5-FU), an effective antineoplastic agent, is broadly used for the treatment of several types of cancers; however, the development of associated hepatic and nephrotoxicity restricts its clinical use. Quercetin (Qu) is a natural flavonoid found in many plants with multiple biological and pharmacological activities. This study investigated the....",
-    "tags": [
-      "research",
-      "pubmed",
-      "Gene therapy inflammation",
-      "gene therapy",
-      "mRNA delivery",
-      "inflammation"
-    ],
-    "topicBuckets": [
-      "gene therapy",
-      "immunology",
-      "oncology",
-      "translational medicine"
-    ],
-    "isNewToday": false,
-    "importanceScore": 68,
-    "importanceSignals": [
-      "priority topic: gene therapy, oncology",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
-  },
-  {
-    "id": "feefd2b8e87d07be",
-    "title": "Complement system activity in complex glomerulopathies: from pathogenesis to therapeutic blockade and monitoring.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43163781",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43163781",
-    "source": "pubmed",
-    "publicationName": "Frontiers in medicine",
-    "journalName": "Frontiers in medicine",
-    "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-11T06:13:14.240Z",
-    "snippet": "Dysregulation of the complement system (CS) is a direct cause or a significant contributor to the development of various glomerulopathies. In C3 glomerulopathy and complement-mediated hemolytic uremic syndrome, there is excessive and primary activation of the alternative pathway, associated in more than 50% of cases with genetic mutations in CS regulatory p...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Gene therapy inflammation",
-      "gene therapy",
-      "mRNA delivery",
-      "inflammation"
-    ],
-    "topicBuckets": [
-      "gene therapy",
-      "immunology"
-    ],
-    "isNewToday": false,
-    "importanceScore": 48,
-    "importanceSignals": [
-      "priority topic: gene therapy",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
-  },
-  {
-    "id": "067d0c015f7ae305",
-    "title": "When lymphoma drives the storm: IFN-&#x3b3; dynamics as a candidate relapse biomarker in pediatric ALK positive ALCL with HLH.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43162729",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43162729",
-    "source": "pubmed",
-    "publicationName": "Frontiers in immunology",
-    "journalName": "Frontiers in immunology",
-    "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-11T06:13:14.240Z",
-    "snippet": "Anaplastic large cell lymphoma (ALCL) is a rare mature T-cell lymphoma, and its coexistence with hemophagocytic lymphohistiocytosis (HLH) represents an uncommon but clinically challenging entity. The immunological interplay between ALK positive tumor cells and hyperactivated macrophages gives rise to a self-perpetuating cytokine storm, yet the clinical spec...",
+    "fetchedAt": "2026-12-12T06:11:34.297Z",
+    "snippet": "Alzheimer's disease (AD) is a progressive neurodegenerative disorder with growing global prevalence and represents a critical public-health challenge. In 2019, 57.4 million people were living with dementia worldwide, a figure projected to reach 152.8 million by 2050, and AD accounts for an estimated 60-70% of these cases. This review summarizes recent advan...",
     "tags": [
       "research",
       "pubmed",
@@ -371,13 +307,13 @@
     "topicBuckets": [
       "gene therapy",
       "immunology",
-      "oncology",
+      "biotech",
       "translational medicine"
     ],
     "isNewToday": false,
-    "importanceScore": 68,
+    "importanceScore": 58,
     "importanceSignals": [
-      "priority topic: gene therapy, oncology",
+      "priority topic: gene therapy, translational medicine",
       "high-signal source",
       "rich summary",
       "rich metadata"
@@ -385,32 +321,35 @@
     "isFeatured": true
   },
   {
-    "id": "9457213b0d76d81a",
-    "title": "Triple-negative breast cancer as a dynamic ecosystem: from molecular heterogeneity and cell-state plasticity to metastatic fitness and evolutionary therapeutic vulnerabilities.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43157397",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43157397",
+    "id": "dafb28daeee9438e",
+    "title": "The APRIL-TACI-BCMA axis in lupus nephritis: maintenance of terminal humoral immunity, requirements for biomarker validation, and dual BAFF/BLyS-APRIL blockade.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43169157",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43169157",
     "source": "pubmed",
     "publicationName": "Frontiers in immunology",
     "journalName": "Frontiers in immunology",
     "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-11T06:13:14.240Z",
-    "snippet": "Triple-negative breast cancer (TNBC) encompasses genetically and phenotypically heterogeneous tumors in which baseline molecular classifications incompletely predict response to treatment. This review interprets TNBC as a dynamic ecosystem governed by three interconnected processes: therapy-driven selection of malignant populations, potentially reversible c...",
+    "fetchedAt": "2026-12-12T06:11:34.297Z",
+    "snippet": "Lupus nephritis (LN) is a major organ manifestation of systemic lupus erythematosus (SLE), and its long-term prognosis reflects the interplay between control of active inflammation, immune-mediated injury, and chronic structural damage. A proliferation-inducing ligand (APRIL) promotes plasma cell survival through transmembrane activator and calcium-modulato...",
     "tags": [
       "research",
       "pubmed",
-      "Spatial oncology",
-      "spatial transcriptomics",
-      "cancer"
+      "Gene therapy inflammation",
+      "gene therapy",
+      "mRNA delivery",
+      "inflammation",
+      "biomarker"
     ],
     "topicBuckets": [
-      "spatial",
-      "oncology",
-      "computational biology"
+      "gene therapy",
+      "immunology",
+      "ai",
+      "translational medicine"
     ],
     "isNewToday": false,
-    "importanceScore": 58,
+    "importanceScore": 68,
     "importanceSignals": [
-      "priority topic: oncology, computational biology",
+      "priority topic: gene therapy, ai",
       "high-signal source",
       "rich summary",
       "rich metadata"
@@ -418,16 +357,16 @@
     "isFeatured": false
   },
   {
-    "id": "ec91adb7515d55d9",
-    "title": "Integrative multi-omics of metabolic reprogramming in gallbladder cancer: mechanisms, tumor microenvironment interactions, diagnostics, and therapeutic opportunities.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43156689",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43156689",
+    "id": "b252852b3d7a760a",
+    "title": "High-Risk HPV Integration Reprograms Cis-Regulatory Architecture through HPV-Specific Stripe Transcription Factors.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43168834",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43168834",
     "source": "pubmed",
-    "publicationName": "Frontiers in genetics",
-    "journalName": "Frontiers in genetics",
+    "publicationName": "Cancer communications (London, England)",
+    "journalName": "Cancer communications (London, England)",
     "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-11T06:13:14.240Z",
-    "snippet": "Gallbladder cancer (GBC) is an aggressive biliary tract malignancy typically diagnosed at an advanced stage, resulting in poor overall survival and limited curative surgical options. Unlike most solid tumors, GBC develops within a biologically unique, bile-exposed niche continuously influenced by bile acids, cholesterol, phospholipids, bilirubin derivatives...",
+    "fetchedAt": "2026-12-12T06:11:34.297Z",
+    "snippet": "The integration of high-risk human papillomavirus (hrHPV) DNA into the host genome contributes to persistent viral infection and malignant progression in hrHPV-related carcinomas, but the integration-associated cis-regulatory programs remain incompletely defined, limiting the identification of potential therapeutic vulnerabilities. We aimed to characterize....",
     "tags": [
       "research",
       "pubmed",
@@ -438,10 +377,11 @@
     "topicBuckets": [
       "spatial",
       "oncology",
-      "computational biology"
+      "computational biology",
+      "ai"
     ],
     "isNewToday": false,
-    "importanceScore": 58,
+    "importanceScore": 68,
     "importanceSignals": [
       "priority topic: oncology, computational biology",
       "high-signal source",
