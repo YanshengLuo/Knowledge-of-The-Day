@@ -1,38 +1,72 @@
 [
   {
-    "id": "b7a02b31965e19fe",
-    "title": "Cancer-associated fibroblasts: spatiotemporal heterogeneity, immunosuppression, and precision targeting.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43161653",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43161653",
+    "id": "5696b5e37702250c",
+    "title": "Computational Modelling of Metastatic Prostate Cancer: A Systematic Review of Agent-Based, Hybrid, and Integrative Approaches.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43177473",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43177473",
     "source": "pubmed",
-    "publicationName": "Molecular cancer",
-    "journalName": "Molecular cancer",
+    "publicationName": "Biology",
+    "journalName": "Biology",
     "publishedAt": "2026-12-07T00:00:00.000Z",
-    "fetchedAt": "2026-12-12T06:11:34.297Z",
-    "snippet": "Cancer-associated fibroblasts (CAFs) are major stromal regulators of tumor progression, immune evasion, and therapeutic resistance. Advances in single-cell transcriptomics, spatial omics, spatial proteomics, and multiplex imaging have shown that CAFs do not constitute a uniform stromal population but comprise spatiotemporally organized and functionally plas...",
+    "fetchedAt": "2026-12-13T04:56:43.135Z",
+    "snippet": "Metastatic castration-resistant prostate cancer (mCRPC) arises from the interplay of local invasion, immune evasion, and systemic metastasis. Mechanistic computational models are increasingly used to study this process, but their scope and quality have not been systematically appraised. Following PRISMA 2020, we searched PubMed/MEDLINE, Scopus, and Web of S...",
     "tags": [
       "research",
       "pubmed",
-      "Spatial oncology",
-      "spatial transcriptomics",
-      "cancer"
+      "Computational oncology",
+      "computational biology",
+      "oncology"
     ],
     "topicBuckets": [
-      "spatial",
-      "oncology",
       "computational biology",
-      "single-cell",
+      "oncology",
+      "ai",
+      "funding",
       "immunology"
     ],
     "isNewToday": false,
-    "importanceScore": 72,
+    "importanceScore": 82,
     "importanceSignals": [
       "recent",
-      "priority topic: oncology, computational biology",
+      "priority topic: computational biology, oncology",
       "high-signal source",
       "rich summary",
       "rich metadata"
     ],
     "isFeatured": true
+  },
+  {
+    "id": "3f661b7c0a5a8209",
+    "title": "Wild-Derived PWK/PhJ Background Accelerates Mammary Tumor Onset with Reduced Expression of Stat1-Associated Antigen Presentation Components.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43173977",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43173977",
+    "source": "pubmed",
+    "publicationName": "Cancers",
+    "journalName": "Cancers",
+    "publishedAt": "2026-12-07T00:00:00.000Z",
+    "fetchedAt": "2026-12-13T04:56:43.135Z",
+    "snippet": "Genetic background modifies cancer risk and phenotype in humans, but its influence on the tumor immune microenvironment and antigen-presentation machinery in ErbB2 (HER2/neu)-driven breast cancer is less defined. We used a genetically diverse mouse cross to test if the wild-derived PWK/PhJ background alters immune representation and antigen presentation in....",
+    "tags": [
+      "research",
+      "pubmed",
+      "Single-cell TME",
+      "single-cell",
+      "tumor microenvironment"
+    ],
+    "topicBuckets": [
+      "single-cell",
+      "oncology",
+      "immunology"
+    ],
+    "isNewToday": false,
+    "importanceScore": 62,
+    "importanceSignals": [
+      "recent",
+      "priority topic: oncology",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
+    "isFeatured": false
   }
 ]

@@ -7,7 +7,7 @@
     "source": "biospace",
     "publicationName": "BioSpace",
     "publishedAt": "2026-12-11T15:48:37.000Z",
-    "fetchedAt": "2026-12-12T06:11:33.693Z",
+    "fetchedAt": "2026-12-13T04:56:42.429Z",
     "snippet": "BioNTech co-founders Ugur Sahin and Özlem Türeci announced their departure from the mRNA specialist earlier this year to build a new company leveraging technology from the former. But in an SEC filing on Friday, the parties said they “would not proceed with the previously reported potential transaction.”",
     "tags": [
       "biotech",
@@ -35,7 +35,7 @@
     "source": "biospace",
     "publicationName": "BioSpace",
     "publishedAt": "2026-12-11T15:40:19.000Z",
-    "fetchedAt": "2026-12-12T06:11:33.693Z",
+    "fetchedAt": "2026-12-13T04:56:42.429Z",
     "snippet": "Takeda is working on three major launches in the near term, which will keep revenues flat or drive low-single-digit growth in the near term, before a busy pipeline takes over.",
     "tags": [
       "biotech",
@@ -62,7 +62,7 @@
     "source": "biospace",
     "publicationName": "BioSpace",
     "publishedAt": "2026-12-11T14:11:00.000Z",
-    "fetchedAt": "2026-12-12T06:11:33.693Z",
+    "fetchedAt": "2026-12-13T04:56:42.429Z",
     "snippet": "Follow along as BioSpace tracks job cuts and restructuring initiatives.",
     "tags": [
       "biotech",
@@ -88,7 +88,7 @@
     "source": "biospace",
     "publicationName": "BioSpace",
     "publishedAt": "2026-12-11T13:46:04.000Z",
-    "fetchedAt": "2026-12-12T06:11:33.693Z",
+    "fetchedAt": "2026-12-13T04:56:42.429Z",
     "snippet": "Bausch Health CEO Thomas Appio argues that his company is best suited to lead the launches of Vanda’s motion sickness and bipolar I disorder/schizophrenia medicines, both of which have been approved in the past year.",
     "tags": [
       "biotech",
@@ -107,7 +107,7 @@
       "rich summary",
       "rich metadata"
     ],
-    "isFeatured": false
+    "isFeatured": true
   },
   {
     "id": "e6d0070d00bc03f4",
@@ -117,7 +117,7 @@
     "source": "biospace",
     "publicationName": "BioSpace",
     "publishedAt": "2026-12-11T05:36:00.000Z",
-    "fetchedAt": "2026-12-12T06:11:33.693Z",
+    "fetchedAt": "2026-12-13T04:56:42.429Z",
     "snippet": "After much handwringing over China’s growing influence over the biotech industry, a plan has arrived to bolster American’s home-grown innovations.",
     "tags": [
       "biotech",
@@ -142,7 +142,7 @@
     "source": "biospace",
     "publicationName": "BioSpace",
     "publishedAt": "2026-12-11T05:01:00.000Z",
-    "fetchedAt": "2026-12-12T06:11:33.693Z",
+    "fetchedAt": "2026-12-13T04:56:42.429Z",
     "snippet": "The upcoming American Society of Hematology meeting, which kicks off Saturday in New Orleans, will feature presentations that could upend the competitive landscape in multiple myeloma and alter the current treatment standard in acute myeloid leukemia.",
     "tags": [
       "biotech",
@@ -153,9 +153,9 @@
       "gene therapy"
     ],
     "isNewToday": false,
-    "importanceScore": 70,
+    "importanceScore": 60,
     "importanceSignals": [
-      "very recent",
+      "recent",
       "priority topic: gene therapy",
       "rich summary",
       "rich metadata"
@@ -172,7 +172,7 @@
     "source": "crunchbase",
     "publicationName": "Crunchbase News",
     "publishedAt": "2026-12-11T00:00:00.000Z",
-    "fetchedAt": "2026-12-12T06:15:49.263Z",
+    "fetchedAt": "2026-12-13T05:00:51.816Z",
     "snippet": "",
     "tags": [
       "funding",
@@ -183,9 +183,9 @@
       "funding"
     ],
     "isNewToday": false,
-    "importanceScore": 62,
+    "importanceScore": 52,
     "importanceSignals": [
-      "very recent",
+      "recent",
       "priority topic: ai",
       "rich metadata"
     ],
@@ -200,7 +200,7 @@
     "publicationName": "Cancer cell",
     "journalName": "Cancer cell",
     "publishedAt": "2026-12-11T00:00:00.000Z",
-    "fetchedAt": "2026-12-12T06:11:34.297Z",
+    "fetchedAt": "2026-12-13T04:56:43.135Z",
     "snippet": "Currently, there are no predictors of clinical outcome in brain tumors treated with oncolytic virotherapy. We analyzed surgical specimens from a window-of-opportunity trial of the oncolytic adenovirus Delta-24-RGD in malignant gliomas. Post-treatment T cell receptor diversity was positively associated with overall survival, and the abundance of spatially de...",
     "tags": [
       "research",
@@ -222,282 +222,44 @@
     ],
     "isNewToday": false,
     "importanceSignals": [
-      "very recent",
+      "recent",
       "priority topic: computational biology, oncology",
       "high-signal source",
       "rich summary",
       "rich metadata"
     ],
-    "importanceScore": 92,
-    "isFeatured": true
-  },
-  {
-    "id": "e9b65bec323379b5",
-    "title": "Spatial architecture of the tumor microenvironment reveals TLS vascular-immune contexts associated with recurrence in early-stage melanoma.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43172737",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43172737",
-    "source": "pubmed",
-    "publicationName": "Journal for immunotherapy of cancer",
-    "journalName": "Journal for immunotherapy of cancer",
-    "publishedAt": "2026-12-11T00:00:00.000Z",
-    "fetchedAt": "2026-12-12T06:11:34.297Z",
-    "snippet": "Tertiary lymphoid structures (TLSs) have been associated with improved outcomes in metastatic melanoma, but their prognostic relevance in early-stage (stage I-II) primary disease remains poorly defined. To systematically detect and quantify TLS, we applied two digital pathology pipelines (HookNet-TLS to H&E, and HDBSCAN to CD20 immunohistochemistry-stained....",
-    "tags": [
-      "research",
-      "pubmed",
-      "Single-cell TME",
-      "single-cell",
-      "tumor microenvironment",
-      "spatial"
-    ],
-    "topicBuckets": [
-      "single-cell",
-      "oncology",
-      "immunology",
-      "ai"
-    ],
-    "isNewToday": false,
     "importanceScore": 82,
-    "importanceSignals": [
-      "very recent",
-      "priority topic: oncology, ai",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
     "isFeatured": true
   },
   {
-    "id": "b5f8898842f251ee",
-    "title": "Integrative transcriptomics analysis reveals the differences of genomic alteration and immune microenvironment reprogramming between primary and metastatic PDAC.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43172155",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43172155",
+    "id": "4d6b41a6325db070",
+    "title": "Genetic determinants of idiopathic nephrotic syndrome and its complications across diverse ancestries and therapy response.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43173169",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43173169",
     "source": "pubmed",
-    "publicationName": "Translational oncology",
-    "journalName": "Translational oncology",
+    "publicationName": "Nature communications",
+    "journalName": "Nature communications",
     "publishedAt": "2026-12-11T00:00:00.000Z",
-    "fetchedAt": "2026-12-12T06:11:34.297Z",
-    "snippet": "Pancreatic ductal adenocarcinoma (PDAC) is highly lethal, with metastasis as the primary cause of death. The genomic and microenvironmental divergence between primary and metastatic lesions remains insufficiently characterized. We integrated bulk genomic, clinical, and public single-cell transcriptomic data. Somatic alterations, copy-number variation, tumor...",
+    "fetchedAt": "2026-12-13T04:56:43.135Z",
+    "snippet": "Genetic studies on idiopathic nephrotic syndrome (INS) have predominantly focused on Europeans with drug-resistant response without addressing the genetic predisposition to complications. We study 2004 INS cases and 54,119 controls by performing exome-based multi-tier clinical genetic testing, and polygenic risk scores (PRS) calculations for thromboembolic....",
     "tags": [
       "research",
       "pubmed",
-      "Single-cell TME",
-      "single-cell",
-      "tumor microenvironment",
-      "Spatial oncology",
-      "spatial transcriptomics",
-      "cancer"
+      "Gene therapy inflammation",
+      "gene therapy",
+      "mRNA delivery",
+      "inflammation"
     ],
     "topicBuckets": [
-      "single-cell",
-      "oncology",
+      "gene therapy",
       "immunology",
-      "ai",
-      "computational biology",
-      "translational medicine",
-      "spatial"
-    ],
-    "isNewToday": false,
-    "importanceSignals": [
-      "very recent",
-      "priority topic: oncology, ai",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "importanceScore": 92,
-    "isFeatured": true
-  },
-  {
-    "id": "2a549edc8c6ba67e",
-    "title": "Integrated single-cell and machine learning analyses reveal a MARCO&#x207a; tumor-associated macrophage-driven immunosuppressive microenvironment and a prognostic risk model in colorectal cancer.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43172154",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43172154",
-    "source": "pubmed",
-    "publicationName": "Translational oncology",
-    "journalName": "Translational oncology",
-    "publishedAt": "2026-12-11T00:00:00.000Z",
-    "fetchedAt": "2026-12-12T06:11:34.297Z",
-    "snippet": "Tumor-associated macrophages (TAMs) drive immunosuppression and poor prognosis in colorectal cancer (CRC), yet the prognostic relevance of macrophage subpopulations at single-cell resolution remains unclear. Single-cell RNA-seq data (GSE225857) from CRC primary tumor, liver metastasis and adjacent normal tissue identified macrophage subtypes. Deconvolution-...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Single-cell TME",
-      "single-cell",
-      "tumor microenvironment",
-      "machine learning",
-      "Biomarkers in oncology",
-      "biomarker",
-      "patient stratification",
-      "oncology"
-    ],
-    "topicBuckets": [
-      "single-cell",
-      "oncology",
-      "immunology",
-      "ai",
       "translational medicine"
     ],
     "isNewToday": false,
+    "importanceScore": 72,
     "importanceSignals": [
-      "very recent",
-      "priority topic: oncology, ai",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "importanceScore": 92,
-    "isFeatured": true
-  },
-  {
-    "id": "bb7ddb96239e34d5",
-    "title": "Divergent immune-vascular dynamics govern response to immunotherapy in in-transit melanoma.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43171486",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43171486",
-    "source": "pubmed",
-    "publicationName": "Science advances",
-    "journalName": "Science advances",
-    "publishedAt": "2026-12-11T00:00:00.000Z",
-    "fetchedAt": "2026-12-12T06:11:34.297Z",
-    "snippet": "In-transit metastasis (ITM) melanoma, where tumors spread between the primary site and nearby lymph nodes, remains challenging to treat. Only some patients benefit from immune checkpoint inhibitors (ICIs), and the tissue-level determinants underlying therapeutic response remain poorly defined. We integrated spatial proteomics, single-cell multiomics sequenc...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Single-cell TME",
-      "single-cell",
-      "tumor microenvironment",
-      "immunotherapy"
-    ],
-    "topicBuckets": [
-      "single-cell",
-      "oncology",
-      "immunology",
-      "ai",
-      "computational biology"
-    ],
-    "isNewToday": false,
-    "importanceScore": 92,
-    "importanceSignals": [
-      "very recent",
-      "priority topic: oncology, ai",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
-  },
-  {
-    "id": "d463063aa4409a34",
-    "title": "TBC1D4 sustains FOXP3-dependent suppressive programs in tumor-infiltrating regulatory T cells.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43171275",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43171275",
-    "source": "pubmed",
-    "publicationName": "Cell reports",
-    "journalName": "Cell reports",
-    "publishedAt": "2026-12-11T00:00:00.000Z",
-    "fetchedAt": "2026-12-12T06:11:34.297Z",
-    "snippet": "Regulatory T (Treg) cells are critical for tumor immune evasion. Defining tumor-specific mechanisms that sustain Treg cell function within the microenvironment is essential for advancing cancer immunotherapy. Here, we report TBC1D4 as a previously unrecognized regulator of tumor-infiltrating Treg cells across multiple cancer types. Treg-specific TBC1D4 dele...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Single-cell TME",
-      "single-cell",
-      "tumor microenvironment",
-      "Biomarkers in oncology",
-      "biomarker",
-      "patient stratification",
-      "oncology"
-    ],
-    "topicBuckets": [
-      "single-cell",
-      "oncology",
-      "immunology",
-      "ai",
-      "translational medicine"
-    ],
-    "isNewToday": false,
-    "importanceSignals": [
-      "very recent",
-      "priority topic: oncology, ai",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "importanceScore": 92,
-    "isFeatured": true
-  },
-  {
-    "id": "7c97ee0c0cf9a564",
-    "title": "Co-occurrence of metabolic reprogramming and spatial-intrinsic immune exclusion in CD73microsatellite-stable colorectal cancer cells.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43170299",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43170299",
-    "source": "pubmed",
-    "publicationName": "Molecular oncology",
-    "journalName": "Molecular oncology",
-    "publishedAt": "2026-12-11T00:00:00.000Z",
-    "fetchedAt": "2026-12-12T06:11:34.297Z",
-    "snippet": "CD73 is a key ectonucleotidase that generates immunosuppressive adenosine in the tumor microenvironment (TME) and has been implicated in tumor progression and immune evasion. In microsatellite-stable colorectal cancer (MSS CRC), the dominant cellular source of CD73 and its spatial and functional role remain unclear. Here, we assessed CD73 protein expression...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Single-cell TME",
-      "single-cell",
-      "tumor microenvironment",
-      "spatial",
-      "Spatial oncology",
-      "spatial transcriptomics",
-      "cancer"
-    ],
-    "topicBuckets": [
-      "single-cell",
-      "oncology",
-      "immunology",
-      "ai",
-      "spatial",
-      "computational biology"
-    ],
-    "isNewToday": false,
-    "importanceSignals": [
-      "very recent",
-      "priority topic: oncology, ai",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "importanceScore": 92,
-    "isFeatured": true
-  },
-  {
-    "id": "663538963e6e1bb3",
-    "title": "Anti-VEGF vascular remodeling drives B cell-rich tertiary lymphoid structures during antibody-toxin and anti-CD40 therapy in glioblastoma.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43168491",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43168491",
-    "source": "pubmed",
-    "publicationName": "Neuro-oncology",
-    "journalName": "Neuro-oncology",
-    "publishedAt": "2026-12-11T00:00:00.000Z",
-    "fetchedAt": "2026-12-12T06:11:34.297Z",
-    "snippet": "Glioblastoma is characterized by aberrant neovascularization. Bevacizumab, a vascular endothelial growth factor-targeting antibody (&#x3b1;VEGF), is clinically used with chemotherapy to treat glioblastoma, yet its impact on the tumor immune microenvironment remains poorly understood. We investigated whether &#x3b1;VEGF could improve antitumor responses when...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Single-cell TME",
-      "single-cell",
-      "tumor microenvironment"
-    ],
-    "topicBuckets": [
-      "single-cell",
-      "oncology",
-      "immunology",
-      "ai",
-      "computational biology",
-      "translational medicine"
-    ],
-    "isNewToday": false,
-    "importanceScore": 92,
-    "importanceSignals": [
-      "very recent",
-      "priority topic: oncology, ai",
+      "recent",
+      "priority topic: gene therapy, translational medicine",
       "high-signal source",
       "rich summary",
       "rich metadata"
@@ -513,7 +275,7 @@
     "publicationName": "International immunopharmacology",
     "journalName": "International immunopharmacology",
     "publishedAt": "2026-12-11T00:00:00.000Z",
-    "fetchedAt": "2026-12-12T06:11:34.297Z",
+    "fetchedAt": "2026-12-13T04:56:43.135Z",
     "snippet": "Ischemia-reperfusion injury (IRI) represents a critical prognostic barrier in clinical multi-organ diseases, occurring extensively across organs, including the heart, brain, liver, kidneys, lungs, and intestines, during relevant therapeutic scenarios. It severely impairs patient recovery and long-term survival. Current conventional treatments (such as ische...",
     "tags": [
       "research",
@@ -530,9 +292,9 @@
       "translational medicine"
     ],
     "isNewToday": false,
-    "importanceScore": 92,
+    "importanceScore": 82,
     "importanceSignals": [
-      "very recent",
+      "recent",
       "priority topic: gene therapy, ai",
       "high-signal source",
       "rich summary",
@@ -549,7 +311,7 @@
     "publicationName": "The international journal of biochemistry & cell biology",
     "journalName": "The international journal of biochemistry & cell biology",
     "publishedAt": "2026-12-11T00:00:00.000Z",
-    "fetchedAt": "2026-12-12T06:11:34.297Z",
+    "fetchedAt": "2026-12-13T04:56:43.135Z",
     "snippet": "Thymosin &#x3b2;4 (T&#x3b2;4) is a 43-amino-acid intrinsically disordered peptide that regulates actin dynamics, survival, migration, inflammation and differentiation. Although first studied as a thymic factor, it is now recognized as a widely expressed actin-sequestering peptide with additional intra- and extracellular interactions whose directness varies....",
     "tags": [
       "research",
@@ -564,9 +326,9 @@
       "immunology"
     ],
     "isNewToday": false,
-    "importanceScore": 72,
+    "importanceScore": 62,
     "importanceSignals": [
-      "very recent",
+      "recent",
       "priority topic: gene therapy",
       "high-signal source",
       "rich summary",
@@ -583,7 +345,7 @@
     "publicationName": "Stem cell reviews and reports",
     "journalName": "Stem cell reviews and reports",
     "publishedAt": "2026-12-11T00:00:00.000Z",
-    "fetchedAt": "2026-12-12T06:11:34.297Z",
+    "fetchedAt": "2026-12-13T04:56:43.135Z",
     "snippet": "There is no curative therapy for radiation cystitis (RC), an unpredictable complication of treating pelvic organ malignancies with radiation therapy (RT). A mouse model of RC was developed to evaluate the efficacy of primed fresh OCT4 (PFO)-enriched mesenchymal stem cells (PFO-MSCs). Five mice (six-week-old female C57BL/6) from the sham, 20 Gy, and 30 Gy gr...",
     "tags": [
       "research",
@@ -598,9 +360,9 @@
       "immunology"
     ],
     "isNewToday": false,
-    "importanceScore": 72,
+    "importanceScore": 62,
     "importanceSignals": [
-      "very recent",
+      "recent",
       "priority topic: gene therapy",
       "high-signal source",
       "rich summary",
@@ -617,7 +379,7 @@
     "publicationName": "Human cell",
     "journalName": "Human cell",
     "publishedAt": "2026-12-11T00:00:00.000Z",
-    "fetchedAt": "2026-12-12T06:11:34.297Z",
+    "fetchedAt": "2026-12-13T04:56:43.135Z",
     "snippet": "Atopic dermatitis (AD) is a chronic inflammatory skin disorder characterized by epidermal barrier disruption and type 2 immune dysregulation. Type 2 inflammation, particularly IL-4/IL-13 signaling, is an established driver of barrier dysfunction in AD, but the mechanisms linking lipid peroxidation to structural epidermal damage remain undefined. Ferroptosis...",
     "tags": [
       "research",
@@ -633,10 +395,48 @@
       "ai"
     ],
     "isNewToday": false,
+    "importanceScore": 72,
+    "importanceSignals": [
+      "recent",
+      "priority topic: gene therapy, ai",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
+    "isFeatured": true
+  },
+  {
+    "id": "b5f8898842f251ee",
+    "title": "Integrative transcriptomics analysis reveals the differences of genomic alteration and immune microenvironment reprogramming between primary and metastatic PDAC.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43172155",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43172155",
+    "source": "pubmed",
+    "publicationName": "Translational oncology",
+    "journalName": "Translational oncology",
+    "publishedAt": "2026-12-11T00:00:00.000Z",
+    "fetchedAt": "2026-12-13T04:56:43.135Z",
+    "snippet": "Pancreatic ductal adenocarcinoma (PDAC) is highly lethal, with metastasis as the primary cause of death. The genomic and microenvironmental divergence between primary and metastatic lesions remains insufficiently characterized. We integrated bulk genomic, clinical, and public single-cell transcriptomic data. Somatic alterations, copy-number variation, tumor...",
+    "tags": [
+      "research",
+      "pubmed",
+      "Spatial oncology",
+      "spatial transcriptomics",
+      "cancer"
+    ],
+    "topicBuckets": [
+      "spatial",
+      "oncology",
+      "computational biology",
+      "ai",
+      "single-cell",
+      "translational medicine",
+      "immunology"
+    ],
+    "isNewToday": false,
     "importanceScore": 82,
     "importanceSignals": [
-      "very recent",
-      "priority topic: gene therapy, ai",
+      "recent",
+      "priority topic: oncology, computational biology",
       "high-signal source",
       "rich summary",
       "rich metadata"
@@ -652,7 +452,7 @@
     "publicationName": "Cancer research",
     "journalName": "Cancer research",
     "publishedAt": "2026-12-11T00:00:00.000Z",
-    "fetchedAt": "2026-12-12T06:11:34.297Z",
+    "fetchedAt": "2026-12-13T04:56:43.135Z",
     "snippet": "Early recurrence after curative therapy remains a major barrier to long-term survival in hepatocellular carcinoma (HCC). A range of cellular and molecular features distinguish recurrent tumors from primary ones, but further work is needed to elucidate the specific molecular mechanisms responsible for driving relapse. Using bulk, single-cell, and spatial tra...",
     "tags": [
       "research",
@@ -669,9 +469,9 @@
       "single-cell"
     ],
     "isNewToday": false,
-    "importanceScore": 92,
+    "importanceScore": 82,
     "importanceSignals": [
-      "very recent",
+      "recent",
       "priority topic: oncology, computational biology",
       "high-signal source",
       "rich summary",
@@ -680,245 +480,36 @@
     "isFeatured": true
   },
   {
-    "id": "27e06aac4da7ef05",
-    "title": "Multiomic determinants of adjuvant abemaciclib benefit in HR+, HER2- early breast cancer in the monarchE trial.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43172678",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43172678",
+    "id": "7c97ee0c0cf9a564",
+    "title": "Co-occurrence of metabolic reprogramming and spatial-intrinsic immune exclusion in CD73microsatellite-stable colorectal cancer cells.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43170299",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43170299",
     "source": "pubmed",
-    "publicationName": "Nature medicine",
-    "journalName": "Nature medicine",
+    "publicationName": "Molecular oncology",
+    "journalName": "Molecular oncology",
     "publishedAt": "2026-12-11T00:00:00.000Z",
-    "fetchedAt": "2026-12-12T06:11:34.297Z",
-    "snippet": "Adjuvant CDK4/6 inhibitor therapy is the standard of care for HR+, HER2-, high-risk early breast cancer, yet biomarkers predictive of treatment response remain undefined. We performed exploratory multiomic analyses of tumours from patients in the global, open-label, randomised phase 3 monarchE trial of adjuvant endocrine therapy (ET) with or without abemaci...",
+    "fetchedAt": "2026-12-13T04:56:43.135Z",
+    "snippet": "CD73 is a key ectonucleotidase that generates immunosuppressive adenosine in the tumor microenvironment (TME) and has been implicated in tumor progression and immune evasion. In microsatellite-stable colorectal cancer (MSS CRC), the dominant cellular source of CD73 and its spatial and functional role remain unclear. Here, we assessed CD73 protein expression...",
     "tags": [
       "research",
       "pubmed",
-      "Biomarkers in oncology",
-      "biomarker",
-      "patient stratification",
-      "oncology"
+      "Spatial oncology",
+      "spatial transcriptomics",
+      "cancer",
+      "spatial"
     ],
     "topicBuckets": [
-      "translational medicine",
+      "spatial",
       "oncology",
-      "ai"
-    ],
-    "isNewToday": false,
-    "importanceScore": 92,
-    "importanceSignals": [
-      "very recent",
-      "priority topic: translational medicine, oncology",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
-  },
-  {
-    "id": "33bb684267ad2ffb",
-    "title": "Transplant oncology: integrating tumour biology, transplant benefit and allocation.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43172566",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43172566",
-    "source": "pubmed",
-    "publicationName": "American journal of transplantation : official journal of the American Society of Transplantation and the American Society of Transplant Surgeons",
-    "journalName": "American journal of transplantation : official journal of the American Society of Transplantation and the American Society of Transplant Surgeons",
-    "publishedAt": "2026-12-11T00:00:00.000Z",
-    "fetchedAt": "2026-12-12T06:11:34.297Z",
-    "snippet": "Liver transplantation for cancer has been guided by the treatment of hepatocellular carcinoma (HCC), where selection criteria, biomarkers and allocation policy have matured. Renewed interest in transplanting patients with other malignancies affecting the liver (colorectal liver metastases, cholangiocarcinoma and neuroendocrine liver metastases) has outpaced...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Biomarkers in oncology",
-      "biomarker",
-      "patient stratification",
-      "oncology"
-    ],
-    "topicBuckets": [
-      "translational medicine",
-      "oncology"
-    ],
-    "isNewToday": false,
-    "importanceScore": 82,
-    "importanceSignals": [
-      "very recent",
-      "priority topic: translational medicine, oncology",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
-  },
-  {
-    "id": "77f20f12a9814068",
-    "title": "Thymus output and peripheral blood telomere length changes in elderly breast cancer patients and their association with treatment tolerance.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43172340",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43172340",
-    "source": "pubmed",
-    "publicationName": "Experimental gerontology",
-    "journalName": "Experimental gerontology",
-    "publishedAt": "2026-12-11T00:00:00.000Z",
-    "fetchedAt": "2026-12-12T06:11:34.297Z",
-    "snippet": "Immune senescence complicates chemotherapy management in elderly breast cancer patients: reduced thymic output limits the reconstitution of naive T-cell pools depleted by cytotoxic drugs, while shortened peripheral blood telomeres signal the proliferative exhaustion of residual lymphocyte progenitors. The combined effect on treatment tolerance is poorly cha...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Biomarkers in oncology",
-      "biomarker",
-      "patient stratification",
-      "oncology"
-    ],
-    "topicBuckets": [
-      "translational medicine",
-      "oncology",
+      "computational biology",
       "ai",
       "immunology"
     ],
     "isNewToday": false,
-    "importanceScore": 92,
-    "importanceSignals": [
-      "very recent",
-      "priority topic: translational medicine, oncology",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
-  },
-  {
-    "id": "295a6947ab9075ea",
-    "title": "Digital Pathology Artificial Intelligence for Precision Oncology.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43172081",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43172081",
-    "source": "pubmed",
-    "publicationName": "Seminars in radiation oncology",
-    "journalName": "Seminars in radiation oncology",
-    "publishedAt": "2026-12-11T00:00:00.000Z",
-    "fetchedAt": "2026-12-12T06:11:34.297Z",
-    "snippet": "As cancer care becomes increasingly biomarker driven, oncologists must integrate complex prognostic and predictive information into routine treatment decisions. Artificial intelligence (AI)-enhanced digital pathology is emerging within this precision oncology ecosystem as a bridge between standard histopathology and next-generation techniques, with applicat...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Biomarkers in oncology",
-      "biomarker",
-      "patient stratification",
-      "oncology"
-    ],
-    "topicBuckets": [
-      "translational medicine",
-      "oncology",
-      "ai"
-    ],
-    "isNewToday": false,
-    "importanceScore": 92,
-    "importanceSignals": [
-      "very recent",
-      "priority topic: translational medicine, oncology",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
-  },
-  {
-    "id": "48e25a4e1c81b30d",
-    "title": "Management of CNS involvement by systemic large B-cell lymphoma.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43171241",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43171241",
-    "source": "pubmed",
-    "publicationName": "Hematology. American Society of Hematology. Education Program",
-    "journalName": "Hematology. American Society of Hematology. Education Program",
-    "publishedAt": "2026-12-11T00:00:00.000Z",
-    "fetchedAt": "2026-12-12T06:11:34.297Z",
-    "snippet": "Secondary central nervous system lymphoma (SCNSL) in large B-cell lymphoma remains a high-risk and biologically heterogeneous entity associated with poor outcomes, particularly in patients with synchronous central nervous system (CNS) and systemic relapse. Management is guided by disease timing, anatomic compartment, systemic involvement, patient fitness, k...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Biomarkers in oncology",
-      "biomarker",
-      "patient stratification",
-      "oncology"
-    ],
-    "topicBuckets": [
-      "translational medicine",
-      "oncology",
-      "ai",
-      "immunology"
-    ],
-    "isNewToday": false,
-    "importanceScore": 92,
-    "importanceSignals": [
-      "very recent",
-      "priority topic: translational medicine, oncology",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
-  },
-  {
-    "id": "b32bb564e0fb55ad",
-    "title": "Clones and clots: clonal hematopoiesis in the management of venous thromboembolism.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43171233",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43171233",
-    "source": "pubmed",
-    "publicationName": "Hematology. American Society of Hematology. Education Program",
-    "journalName": "Hematology. American Society of Hematology. Education Program",
-    "publishedAt": "2026-12-11T00:00:00.000Z",
-    "fetchedAt": "2026-12-12T06:11:34.297Z",
-    "snippet": "Myeloproliferative neoplasms have long been recognized as a risk factor for venous thromboembolism (VTE). In recent years, clonal hematopoiesis (CH), defined as the detection of somatic myeloid mutations without fulfilling formal criteria for a hematologic malignancy, has been linked to atherosclerotic cardiovascular disease through thrombo-inflammatory mec...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Biomarkers in oncology",
-      "biomarker",
-      "patient stratification",
-      "oncology"
-    ],
-    "topicBuckets": [
-      "translational medicine",
-      "oncology"
-    ],
-    "isNewToday": false,
     "importanceScore": 82,
     "importanceSignals": [
-      "very recent",
-      "priority topic: translational medicine, oncology",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": false
-  },
-  {
-    "id": "a72f443f65216bae",
-    "title": "Beyond remission: long-term hematopoietic toxicity and second malignancies after CAR-T cell therapy.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43171221",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43171221",
-    "source": "pubmed",
-    "publicationName": "Hematology. American Society of Hematology. Education Program",
-    "journalName": "Hematology. American Society of Hematology. Education Program",
-    "publishedAt": "2026-12-11T00:00:00.000Z",
-    "fetchedAt": "2026-12-12T06:11:34.297Z",
-    "snippet": "Chimeric antigen receptor T cell (CAR-T cell) therapy has transformed the treatment of hematologic malignancies, producing durable remissions and long-term survival in an increasing number of patients. As CAR-T cell therapy expands to earlier lines of treatment and new disease indications, optimizing long-term survivorship has become an increasingly importa...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Biomarkers in oncology",
-      "biomarker",
-      "patient stratification",
-      "oncology"
-    ],
-    "topicBuckets": [
-      "translational medicine",
-      "oncology",
-      "gene therapy",
-      "immunology"
-    ],
-    "isNewToday": false,
-    "importanceScore": 92,
-    "importanceSignals": [
-      "very recent",
-      "priority topic: translational medicine, oncology",
+      "recent",
+      "priority topic: oncology, computational biology",
       "high-signal source",
       "rich summary",
       "rich metadata"
