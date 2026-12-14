@@ -1,15 +1,15 @@
 [
   {
-    "id": "76411f54ec766c30",
-    "title": "Validation of VarSeq tools for processing and interpreting DNA variants from a targeted cancer panel.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43163458",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43163458",
+    "id": "1d9f7f39017c12bb",
+    "title": "Quantifying the impact of model choice on personalized radiotherapy planning for high-grade gliomas using mathematical modeling.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43178290",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43178290",
     "source": "pubmed",
-    "publicationName": "Journal of biomolecular techniques : JBT",
-    "journalName": "Journal of biomolecular techniques : JBT",
+    "publicationName": "Frontiers in oncology",
+    "journalName": "Frontiers in oncology",
     "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-13T04:56:43.135Z",
-    "snippet": "The concordance of DNA variant mapping, filtering, and annotation was assessed for an analysis pipeline intended to replace a portion of the laboratory's cancer gene sequencing workflow. A customized implementation of the Golden Helix VarSeq system met all technical and clinical expectations for use in this diagnostic test. VarSeq DNA variant processing dem...",
+    "fetchedAt": "2026-12-14T04:00:12.867Z",
+    "snippet": "Conventional radiotherapy (RT) planning targets tumors assuming uniform treatment effectiveness, a fundamental limitation when treating high-grade gliomas, which are biologically heterogeneous tumors. To better understand the effects of intratumoral heterogeneity on predicted outcomes, we retrospectively evaluated the impact of model assumptions on the pred...",
     "tags": [
       "research",
       "pubmed",
@@ -19,11 +19,10 @@
     ],
     "topicBuckets": [
       "computational biology",
-      "oncology",
-      "translational medicine"
+      "oncology"
     ],
     "isNewToday": false,
-    "importanceScore": 68,
+    "importanceScore": 58,
     "importanceSignals": [
       "priority topic: computational biology, oncology",
       "high-signal source",
@@ -33,34 +32,146 @@
     "isFeatured": true
   },
   {
-    "id": "532d032cda958f97",
-    "title": "Spatially resolved multi-omics identifies an EndMT-like cell-enriched progression niche for prognostic and immunotherapeutic stratification in MIBC.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43163138",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43163138",
+    "id": "07caace8dc60616c",
+    "title": "Perioperative immunotherapy in mismatch repair-deficient colon cancer: spatial immunity, metabolic escape and residual disease.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43178878",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43178878",
     "source": "pubmed",
     "publicationName": "Frontiers in immunology",
     "journalName": "Frontiers in immunology",
     "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-13T04:56:43.135Z",
-    "snippet": "Muscle-invasive bladder cancer (MIBC) is a clinically aggressive and highly heterogeneous malignancy. The driving mechanisms remain incompletely defined, with a particular lack of systematic understanding of the spatial remodeling mechanisms within the tumor microenvironment (TME), especially those involving endothelial cells and their endothelial-to-mesenc...",
+    "fetchedAt": "2026-12-14T04:00:12.867Z",
+    "snippet": "Perioperative immune checkpoint blockade is reshaping the treatment of mismatch repair-deficient or microsatellite instability-high (dMMR/MSI-H) colon cancer. High pathological response rates after brief neoadjuvant treatment and randomized evidence of adjuvant disease-free survival benefit support its therapeutic potential, but genomic immunogenicity does....",
     "tags": [
       "research",
       "pubmed",
-      "Computational oncology",
-      "computational biology",
-      "oncology",
-      "spatial"
+      "Single-cell TME",
+      "single-cell",
+      "tumor microenvironment",
+      "spatial",
+      "immunotherapy",
+      "Spatial oncology",
+      "spatial transcriptomics",
+      "cancer"
     ],
     "topicBuckets": [
-      "computational biology",
+      "single-cell",
       "oncology",
+      "immunology",
       "ai",
-      "translational medicine"
+      "spatial",
+      "computational biology"
     ],
     "isNewToday": false,
-    "importanceScore": 68,
     "importanceSignals": [
-      "priority topic: computational biology, oncology",
+      "priority topic: oncology, ai",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
+    "importanceScore": 68,
+    "isFeatured": true
+  },
+  {
+    "id": "7377c1a85d05ea94",
+    "title": "Latest advances in adenosine-mediated tumor immune mechanisms in hepatocellular carcinoma.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43178860",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43178860",
+    "source": "pubmed",
+    "publicationName": "Frontiers in immunology",
+    "journalName": "Frontiers in immunology",
+    "publishedAt": "2026-01-01T00:00:00.000Z",
+    "fetchedAt": "2026-12-14T04:00:12.867Z",
+    "snippet": "Hepatocellular carcinoma (HCC) is a highly malignant tumor characterized by an immunosuppressive tumor microenvironment (TME) that significantly limits the efficacy of immunotherapy. Adenosine, a critical immunometabolic regulator, exerts potent immunosuppressive effects within the HCC TME primarily through the CD39/CD73-adenosine-A2A receptor (A2AR) signal...",
+    "tags": [
+      "research",
+      "pubmed",
+      "Single-cell TME",
+      "single-cell",
+      "tumor microenvironment"
+    ],
+    "topicBuckets": [
+      "single-cell",
+      "oncology",
+      "immunology"
+    ],
+    "isNewToday": false,
+    "importanceScore": 48,
+    "importanceSignals": [
+      "priority topic: oncology",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
+    "isFeatured": false
+  },
+  {
+    "id": "6441075c718b7614",
+    "title": "Heterogeneity of lung cancer CAFs and mechanisms of treatment resistance.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43178391",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43178391",
+    "source": "pubmed",
+    "publicationName": "Frontiers in immunology",
+    "journalName": "Frontiers in immunology",
+    "publishedAt": "2026-01-01T00:00:00.000Z",
+    "fetchedAt": "2026-12-14T04:00:12.867Z",
+    "snippet": "Resistance to immunotherapy, chemotherapy and targeted therapy remains the main obstacle to durable benefit in lung cancer, and the fibroblast-rich stroma is increasingly implicated. Cancer-associated fibroblasts (CAFs) are heterogeneous. Single-cell and spatial transcriptomics have resolved a few recurring states: myofibroblastic (myCAF), inflammatory (iCA...",
+    "tags": [
+      "research",
+      "pubmed",
+      "Single-cell TME",
+      "single-cell",
+      "tumor microenvironment",
+      "Spatial oncology",
+      "spatial transcriptomics",
+      "cancer"
+    ],
+    "topicBuckets": [
+      "single-cell",
+      "oncology",
+      "immunology",
+      "ai",
+      "computational biology",
+      "spatial"
+    ],
+    "isNewToday": false,
+    "importanceSignals": [
+      "priority topic: oncology, ai",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
+    "importanceScore": 68,
+    "isFeatured": true
+  },
+  {
+    "id": "ca795f09a56bea6c",
+    "title": "Hepatocyte-derived ambient RNA is reproducibly observed across independent liver single-cell RNA sequencing datasets and persists despite computational correction.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43178198",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43178198",
+    "source": "pubmed",
+    "publicationName": "Frontiers in oncology",
+    "journalName": "Frontiers in oncology",
+    "publishedAt": "2026-01-01T00:00:00.000Z",
+    "fetchedAt": "2026-12-14T04:00:12.867Z",
+    "snippet": "Ambient RNA contamination is a recognized limitation of droplet-based single-cell and single-nucleus RNA sequencing, yet its downstream biological consequences remain incompletely understood and are likely to depend on tissue-specific sources of abundant transcripts. In the liver, highly expressed hepatocyte genes may contaminate neighboring immune and stro...",
+    "tags": [
+      "research",
+      "pubmed",
+      "Single-cell TME",
+      "single-cell",
+      "tumor microenvironment"
+    ],
+    "topicBuckets": [
+      "single-cell",
+      "oncology",
+      "immunology",
+      "ai"
+    ],
+    "isNewToday": false,
+    "importanceScore": 58,
+    "importanceSignals": [
+      "priority topic: oncology, ai",
       "high-signal source",
       "rich summary",
       "rich metadata"
@@ -68,33 +179,33 @@
     "isFeatured": true
   },
   {
-    "id": "1491d956835362ce",
-    "title": "A machine learning-based subtyping method of pancreatic ductal adenocarcinoma by tumor microbiome and transcriptional expression.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43162618",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43162618",
+    "id": "369dc899c05f9beb",
+    "title": "Habitat Imaging in Hepatocellular Carcinoma: Current Evidence, Methodological Challenges, and a Roadmap for Clinical Translation.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43180767",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43180767",
     "source": "pubmed",
-    "publicationName": "Frontiers in oncology",
-    "journalName": "Frontiers in oncology",
+    "publicationName": "Journal of hepatocellular carcinoma",
+    "journalName": "Journal of hepatocellular carcinoma",
     "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-13T04:56:43.135Z",
-    "snippet": "Pancreatic ductal adenocarcinoma (PDAC) is a highly lethal cancer, characterized by distinct molecular subtypes with varying prognoses. Recent advances have highlighted the role of the microbiome in modulating the tumor microenvironment and influencing cancer progression. Microbial abundance is associated with the malignancy of PDAC and can influence the in...",
+    "fetchedAt": "2026-12-14T04:00:12.867Z",
+    "snippet": "Habitat imaging aims to capture intratumoral spatial heterogeneity by partitioning tumors into imaging-defined subregions, but its clinical value in hepatocellular carcinoma (HCC) remains to be established. We conducted a scoping review and critical appraisal of habitat-imaging models for treatment response, recurrence, survival, or pathology-defined progno...",
     "tags": [
       "research",
       "pubmed",
-      "Computational oncology",
-      "computational biology",
-      "oncology",
-      "machine learning"
+      "Biomarkers in oncology",
+      "biomarker",
+      "patient stratification",
+      "oncology"
     ],
     "topicBuckets": [
-      "computational biology",
+      "translational medicine",
       "oncology",
       "ai"
     ],
     "isNewToday": false,
     "importanceScore": 68,
     "importanceSignals": [
-      "priority topic: computational biology, oncology",
+      "priority topic: translational medicine, oncology",
       "high-signal source",
       "rich summary",
       "rich metadata"
@@ -102,75 +213,37 @@
     "isFeatured": true
   },
   {
-    "id": "5cc3bf9926e716e1",
-    "title": "A paradigm shift and emerging challenges in precision oncology for liver cancer: a narrative review.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43169032",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43169032",
+    "id": "e125e0fb5316d46c",
+    "title": "Mechanisms and improvement strategies for T-cell exhaustion in bispecific T-cell engager therapy: a review.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43178880",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43178880",
     "source": "pubmed",
-    "publicationName": "Frontiers in medicine",
-    "journalName": "Frontiers in medicine",
+    "publicationName": "Frontiers in immunology",
+    "journalName": "Frontiers in immunology",
     "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-13T04:56:43.135Z",
-    "snippet": "Hepatocellular carcinoma (HCC) represents a significant global health challenge, characterized by high genomic, epigenomic, and metabolic heterogeneity. Conventional systemic therapies, including tyrosine kinase inhibitors (TKIs) and immune checkpoint inhibitors (ICIs), often encounter efficacy ceilings due to complex resistance networks within the tumor mi...",
+    "fetchedAt": "2026-12-14T04:00:12.867Z",
+    "snippet": "Bispecific T-cell engagers (TCEs), which redirect endogenous T cells to eliminate tumor cells through dual targeting of CD3 and tumor-associated antigens (TAAs), have achieved remarkable success in hematological malignancies. However, T-cell exhaustion driven by persistent antigen stimulation has increasingly become a major mechanism underlying treatment re...",
     "tags": [
       "research",
       "pubmed",
-      "Spatial oncology",
-      "spatial transcriptomics",
-      "cancer"
+      "Biomarkers in oncology",
+      "biomarker",
+      "patient stratification",
+      "oncology"
     ],
     "topicBuckets": [
-      "spatial",
+      "translational medicine",
       "oncology",
-      "computational biology",
       "immunology"
     ],
     "isNewToday": false,
     "importanceScore": 58,
     "importanceSignals": [
-      "priority topic: oncology, computational biology",
+      "priority topic: translational medicine, oncology",
       "high-signal source",
       "rich summary",
       "rich metadata"
     ],
-    "isFeatured": true
-  },
-  {
-    "id": "249f9e0661cf892d",
-    "title": "Integrated single-cell and spatial transcriptomics identifies a PLAUR-associated MMP7+epithelial-POSTN+fibroblast ecosystem in gastric cancer.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43168957",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43168957",
-    "source": "pubmed",
-    "publicationName": "Frontiers in immunology",
-    "journalName": "Frontiers in immunology",
-    "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-13T04:56:43.135Z",
-    "snippet": "Gastric cancer (GC) remains a major global health burden, and long-term survival remains poor despite advances in treatment. The varied responses to therapy reflect the complexity of GC and highlight the need to understand how tumor, stromal, and immune cells, including those involved in innate immunity, contribute to disease progression and patient outcome...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Spatial oncology",
-      "spatial transcriptomics",
-      "cancer",
-      "single-cell",
-      "spatial"
-    ],
-    "topicBuckets": [
-      "spatial",
-      "oncology",
-      "computational biology",
-      "ai",
-      "single-cell",
-      "immunology"
-    ],
-    "isNewToday": false,
-    "importanceScore": 68,
-    "importanceSignals": [
-      "priority topic: oncology, computational biology",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
+    "isFeatured": false
   }
 ]
