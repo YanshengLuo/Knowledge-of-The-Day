@@ -1,71 +1,31 @@
 [
   {
-    "id": "58919a3c470fd186",
-    "title": "Conservation of the transition of breast stroma into CAFs.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43116110",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43116110",
+    "id": "999a852fa692d241",
+    "title": "Fusion-pM: Cross-attention transformer with padding-aware positional analysis for robust peptide-MHC class I binding prediction.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43182311",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43182311",
     "source": "pubmed",
     "publicationName": "iScience",
     "journalName": "iScience",
     "publishedAt": "2026-12-22T00:00:00.000Z",
-    "fetchedAt": "2026-12-02T11:22:09.886Z",
-    "snippet": "To understand the development of cancer-associated fibroblasts (CAFs), we performed scRNA sequencing on normal and tumor breast tissue from mice and humans. We identified three conserved CAF subtypes: Matrix, Chemokine, and Contractile. These were reproducible across breast cancer molecular subtypes (Luminal, HER2+, and TNBC), in METABRIC and TCGA cohorts,....",
+    "fetchedAt": "2026-12-15T10:21:38.621Z",
+    "snippet": "Accurate prediction of peptide-major histocompatibility complex class I binding across extreme human leukocyte antigen (HLA) diversity underpins neoantigen discovery and vaccine design. We present \"Fusion-pM,\" a Transformer that couples dual-sequence cross-attention with a padding-aware positional encoder to capture anchor positions in both the peptide and....",
     "tags": [
       "research",
       "pubmed",
-      "Single-cell TME",
-      "single-cell",
-      "tumor microenvironment"
-    ],
-    "topicBuckets": [
-      "single-cell",
-      "oncology",
-      "immunology"
-    ],
-    "isNewToday": false,
-    "importanceScore": 72,
-    "importanceSignals": [
-      "very recent",
-      "priority topic: oncology",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
-  },
-  {
-    "id": "fa7d829855e07746",
-    "title": "Integrating spatial and single-cell multi-omics analysis of induced pluripotent stem cell-derived cervical adenocarcinoma model.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43106762",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43106762",
-    "source": "pubmed",
-    "publicationName": "iScience",
-    "journalName": "iScience",
-    "publishedAt": "2026-12-22T00:00:00.000Z",
-    "fetchedAt": "2026-12-02T11:22:09.886Z",
-    "snippet": "Human papillomavirus 18 (HPV18) preferentially infects cervical stem cell-like cells and is strongly associated with adenocarcinoma. However, the mechanisms underlying differentiation into cervical adenocarcinoma remain unclear due to the lack of appropriate experimental models. We aimed to establish an iRC-based model and characterize molecular and cellula...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Spatial oncology",
-      "spatial transcriptomics",
-      "cancer",
-      "single-cell",
-      "spatial"
-    ],
-    "topicBuckets": [
-      "spatial",
-      "oncology",
+      "Computational oncology",
       "computational biology",
-      "ai",
-      "single-cell",
-      "funding"
+      "oncology"
+    ],
+    "topicBuckets": [
+      "computational biology",
+      "oncology"
     ],
     "isNewToday": false,
-    "importanceScore": 92,
+    "importanceScore": 82,
     "importanceSignals": [
       "very recent",
-      "priority topic: oncology, computational biology",
+      "priority topic: computational biology, oncology",
       "high-signal source",
       "rich summary",
       "rich metadata"

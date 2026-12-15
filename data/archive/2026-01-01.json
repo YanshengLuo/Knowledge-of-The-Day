@@ -8,7 +8,7 @@
     "publicationName": "Frontiers in oncology",
     "journalName": "Frontiers in oncology",
     "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-14T04:00:12.867Z",
+    "fetchedAt": "2026-12-15T10:21:38.621Z",
     "snippet": "Conventional radiotherapy (RT) planning targets tumors assuming uniform treatment effectiveness, a fundamental limitation when treating high-grade gliomas, which are biologically heterogeneous tumors. To better understand the effects of intratumoral heterogeneity on predicted outcomes, we retrospectively evaluated the impact of model assumptions on the pred...",
     "tags": [
       "research",
@@ -32,23 +32,23 @@
     "isFeatured": true
   },
   {
-    "id": "07caace8dc60616c",
-    "title": "Perioperative immunotherapy in mismatch repair-deficient colon cancer: spatial immunity, metabolic escape and residual disease.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43178878",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43178878",
+    "id": "f0af24e1e2f46f3e",
+    "title": "Evolving tumor-immune genomic interfaces in primary and metastatic spinal tumors: biomarkers of immunotherapy response, resistance, and therapeutic opportunities.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43182500",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43182500",
     "source": "pubmed",
-    "publicationName": "Frontiers in immunology",
-    "journalName": "Frontiers in immunology",
+    "publicationName": "Frontiers in genetics",
+    "journalName": "Frontiers in genetics",
     "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-14T04:00:12.867Z",
-    "snippet": "Perioperative immune checkpoint blockade is reshaping the treatment of mismatch repair-deficient or microsatellite instability-high (dMMR/MSI-H) colon cancer. High pathological response rates after brief neoadjuvant treatment and randomized evidence of adjuvant disease-free survival benefit support its therapeutic potential, but genomic immunogenicity does....",
+    "fetchedAt": "2026-12-15T10:21:38.621Z",
+    "snippet": "Spinal malignancies comprise biologically diverse primary tumors, including chordoma and chondrosarcoma, and vertebral metastases arising from systemic cancers. Their response to immune checkpoint inhibitors is shaped not only by tumor-intrinsic mutations but also by a distinctive bone-marrow, stromal, vascular, and neural microenvironment. Here, we integra...",
     "tags": [
       "research",
       "pubmed",
       "Single-cell TME",
       "single-cell",
       "tumor microenvironment",
-      "spatial",
+      "biomarker",
       "immunotherapy",
       "Spatial oncology",
       "spatial transcriptomics",
@@ -58,13 +58,13 @@
       "single-cell",
       "oncology",
       "immunology",
-      "ai",
+      "translational medicine",
       "spatial",
       "computational biology"
     ],
     "isNewToday": false,
     "importanceSignals": [
-      "priority topic: oncology, ai",
+      "priority topic: oncology, translational medicine",
       "high-signal source",
       "rich summary",
       "rich metadata"
@@ -73,37 +73,80 @@
     "isFeatured": true
   },
   {
-    "id": "7377c1a85d05ea94",
-    "title": "Latest advances in adenosine-mediated tumor immune mechanisms in hepatocellular carcinoma.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43178860",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43178860",
+    "id": "7c1051104106d6fb",
+    "title": "Tumor Margin-Enriched DAB2 Promotes Breast Tumor Growth and Remodeling of Intratumoral Innate Immunity.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43182431",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43182431",
     "source": "pubmed",
-    "publicationName": "Frontiers in immunology",
-    "journalName": "Frontiers in immunology",
+    "publicationName": "Breast cancer (Dove Medical Press)",
+    "journalName": "Breast cancer (Dove Medical Press)",
     "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-14T04:00:12.867Z",
-    "snippet": "Hepatocellular carcinoma (HCC) is a highly malignant tumor characterized by an immunosuppressive tumor microenvironment (TME) that significantly limits the efficacy of immunotherapy. Adenosine, a critical immunometabolic regulator, exerts potent immunosuppressive effects within the HCC TME primarily through the CD39/CD73-adenosine-A2A receptor (A2AR) signal...",
+    "fetchedAt": "2026-12-15T10:21:38.621Z",
+    "snippet": "Triple Negative Breast Cancer (TNBC) is the most aggressive subtype of breast cancer. Although immune checkpoint blockade (ICB) therapy has demonstrated remarkable therapeutic potential in TNBC, a significant proportion of patients still show a limited response to immunotherapy. Because the tumor-stromal boundary represents the entry point for tumor-infiltr...",
     "tags": [
       "research",
       "pubmed",
-      "Single-cell TME",
-      "single-cell",
-      "tumor microenvironment"
+      "Gene therapy inflammation",
+      "gene therapy",
+      "mRNA delivery",
+      "inflammation",
+      "Spatial oncology",
+      "spatial transcriptomics",
+      "cancer"
     ],
     "topicBuckets": [
-      "single-cell",
+      "gene therapy",
+      "immunology",
+      "computational biology",
       "oncology",
-      "immunology"
+      "spatial"
     ],
     "isNewToday": false,
-    "importanceScore": 48,
     "importanceSignals": [
-      "priority topic: oncology",
+      "priority topic: gene therapy, computational biology",
       "high-signal source",
       "rich summary",
       "rich metadata"
     ],
-    "isFeatured": false
+    "importanceScore": 68,
+    "isFeatured": true
+  },
+  {
+    "id": "07caace8dc60616c",
+    "title": "Perioperative immunotherapy in mismatch repair-deficient colon cancer: spatial immunity, metabolic escape and residual disease.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43178878",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43178878",
+    "source": "pubmed",
+    "publicationName": "Frontiers in immunology",
+    "journalName": "Frontiers in immunology",
+    "publishedAt": "2026-01-01T00:00:00.000Z",
+    "fetchedAt": "2026-12-15T10:21:38.621Z",
+    "snippet": "Perioperative immune checkpoint blockade is reshaping the treatment of mismatch repair-deficient or microsatellite instability-high (dMMR/MSI-H) colon cancer. High pathological response rates after brief neoadjuvant treatment and randomized evidence of adjuvant disease-free survival benefit support its therapeutic potential, but genomic immunogenicity does....",
+    "tags": [
+      "research",
+      "pubmed",
+      "Spatial oncology",
+      "spatial transcriptomics",
+      "cancer",
+      "spatial",
+      "immunotherapy"
+    ],
+    "topicBuckets": [
+      "spatial",
+      "oncology",
+      "computational biology",
+      "ai",
+      "immunology"
+    ],
+    "isNewToday": false,
+    "importanceScore": 68,
+    "importanceSignals": [
+      "priority topic: oncology, computational biology",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
+    "isFeatured": true
   },
   {
     "id": "6441075c718b7614",
@@ -114,136 +157,30 @@
     "publicationName": "Frontiers in immunology",
     "journalName": "Frontiers in immunology",
     "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-14T04:00:12.867Z",
+    "fetchedAt": "2026-12-15T10:21:38.621Z",
     "snippet": "Resistance to immunotherapy, chemotherapy and targeted therapy remains the main obstacle to durable benefit in lung cancer, and the fibroblast-rich stroma is increasingly implicated. Cancer-associated fibroblasts (CAFs) are heterogeneous. Single-cell and spatial transcriptomics have resolved a few recurring states: myofibroblastic (myCAF), inflammatory (iCA...",
     "tags": [
       "research",
       "pubmed",
-      "Single-cell TME",
-      "single-cell",
-      "tumor microenvironment",
       "Spatial oncology",
       "spatial transcriptomics",
       "cancer"
     ],
     "topicBuckets": [
-      "single-cell",
+      "spatial",
       "oncology",
-      "immunology",
-      "ai",
       "computational biology",
-      "spatial"
-    ],
-    "isNewToday": false,
-    "importanceSignals": [
-      "priority topic: oncology, ai",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "importanceScore": 68,
-    "isFeatured": true
-  },
-  {
-    "id": "ca795f09a56bea6c",
-    "title": "Hepatocyte-derived ambient RNA is reproducibly observed across independent liver single-cell RNA sequencing datasets and persists despite computational correction.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43178198",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43178198",
-    "source": "pubmed",
-    "publicationName": "Frontiers in oncology",
-    "journalName": "Frontiers in oncology",
-    "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-14T04:00:12.867Z",
-    "snippet": "Ambient RNA contamination is a recognized limitation of droplet-based single-cell and single-nucleus RNA sequencing, yet its downstream biological consequences remain incompletely understood and are likely to depend on tissue-specific sources of abundant transcripts. In the liver, highly expressed hepatocyte genes may contaminate neighboring immune and stro...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Single-cell TME",
-      "single-cell",
-      "tumor microenvironment"
-    ],
-    "topicBuckets": [
-      "single-cell",
-      "oncology",
-      "immunology",
-      "ai"
-    ],
-    "isNewToday": false,
-    "importanceScore": 58,
-    "importanceSignals": [
-      "priority topic: oncology, ai",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
-  },
-  {
-    "id": "369dc899c05f9beb",
-    "title": "Habitat Imaging in Hepatocellular Carcinoma: Current Evidence, Methodological Challenges, and a Roadmap for Clinical Translation.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43180767",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43180767",
-    "source": "pubmed",
-    "publicationName": "Journal of hepatocellular carcinoma",
-    "journalName": "Journal of hepatocellular carcinoma",
-    "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-14T04:00:12.867Z",
-    "snippet": "Habitat imaging aims to capture intratumoral spatial heterogeneity by partitioning tumors into imaging-defined subregions, but its clinical value in hepatocellular carcinoma (HCC) remains to be established. We conducted a scoping review and critical appraisal of habitat-imaging models for treatment response, recurrence, survival, or pathology-defined progno...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Biomarkers in oncology",
-      "biomarker",
-      "patient stratification",
-      "oncology"
-    ],
-    "topicBuckets": [
-      "translational medicine",
-      "oncology",
-      "ai"
+      "ai",
+      "single-cell"
     ],
     "isNewToday": false,
     "importanceScore": 68,
     "importanceSignals": [
-      "priority topic: translational medicine, oncology",
+      "priority topic: oncology, computational biology",
       "high-signal source",
       "rich summary",
       "rich metadata"
     ],
     "isFeatured": true
-  },
-  {
-    "id": "e125e0fb5316d46c",
-    "title": "Mechanisms and improvement strategies for T-cell exhaustion in bispecific T-cell engager therapy: a review.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43178880",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43178880",
-    "source": "pubmed",
-    "publicationName": "Frontiers in immunology",
-    "journalName": "Frontiers in immunology",
-    "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-14T04:00:12.867Z",
-    "snippet": "Bispecific T-cell engagers (TCEs), which redirect endogenous T cells to eliminate tumor cells through dual targeting of CD3 and tumor-associated antigens (TAAs), have achieved remarkable success in hematological malignancies. However, T-cell exhaustion driven by persistent antigen stimulation has increasingly become a major mechanism underlying treatment re...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Biomarkers in oncology",
-      "biomarker",
-      "patient stratification",
-      "oncology"
-    ],
-    "topicBuckets": [
-      "translational medicine",
-      "oncology",
-      "immunology"
-    ],
-    "isNewToday": false,
-    "importanceScore": 58,
-    "importanceSignals": [
-      "priority topic: translational medicine, oncology",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": false
   }
 ]
