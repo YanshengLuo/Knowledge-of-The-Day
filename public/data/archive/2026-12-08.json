@@ -1,108 +1,43 @@
 [
   {
-    "id": "8852391a2a16e0dd",
-    "title": "Concurrent KRAS and BRAF Driver Mutations in Colorectal Carcinogenesis: Evidence for Spatially Segregated Subclones.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43154340",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43154340",
+    "id": "53da9d01db18b562",
+    "title": "Integrated pan-cancer and spatial transcriptomic analyses suggest context-dependent roles of the ESCRT-associated protein CHMP2A in cancer.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43188214",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43188214",
     "source": "pubmed",
-    "publicationName": "Human pathology",
-    "journalName": "Human pathology",
+    "publicationName": "BMC medical genomics",
+    "journalName": "BMC medical genomics",
     "publishedAt": "2026-12-08T00:00:00.000Z",
-    "fetchedAt": "2026-12-11T06:13:14.240Z",
-    "snippet": "Colorectal tumors harbor recurrent activation of the MAPK pathway through mutually exclusive RAS/RAF alterations. We encountered a well differentiated invasive adenocarcinoma arising focally within a large (5.7 cm) tubulovillous adenoma with concurrent KRAS G12D, KRAS G12C, BRAF V600E, and PIK3CA mutations detected by bulk DNA next generation sequencing. Re...",
+    "fetchedAt": "2026-12-16T06:09:06.390Z",
+    "snippet": "Charged multivesicular body protein 2&#xa0;A (CHMP2A), a component of the endosomal sorting complex required for transport III (ESCRT-III), participates in membrane remodeling and vesicle trafficking. However, its pan-cancer relevance and association with the tumor immune microenvironment remain incompletely understood. We examined CHMP2A expression, surviv...",
     "tags": [
       "research",
       "pubmed",
-      "Spatial oncology",
-      "spatial transcriptomics",
-      "cancer",
-      "spatial"
-    ],
-    "topicBuckets": [
+      "Single-cell TME",
+      "single-cell",
+      "tumor microenvironment",
       "spatial",
-      "oncology",
-      "computational biology"
-    ],
-    "isNewToday": false,
-    "importanceScore": 72,
-    "importanceSignals": [
-      "recent",
-      "priority topic: oncology, computational biology",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
-  },
-  {
-    "id": "66e8d8690560d4da",
-    "title": "Integrated Spatial Analysis of Atomic Force Microscopy and Transcriptomics Dissects Biophysical Properties of Tumor Ecosystems.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43152757",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43152757",
-    "source": "pubmed",
-    "publicationName": "Cancer research",
-    "journalName": "Cancer research",
-    "publishedAt": "2026-12-08T00:00:00.000Z",
-    "fetchedAt": "2026-12-11T06:13:14.240Z",
-    "snippet": "Tumor mechanics play a critical role in cancer progression. However, further investigation is needed to elucidate how these mechanics shape cellular states in the architecturally complex patient tumor context. Here, we present SAM-T (spatial analysis of atomic force microscopy and transcriptomics) to couple local stiffness measurements with cellular states....",
-    "tags": [
-      "research",
-      "pubmed",
-      "Spatial oncology",
-      "spatial transcriptomics",
-      "cancer",
-      "spatial"
-    ],
-    "topicBuckets": [
-      "spatial",
-      "oncology",
-      "computational biology"
-    ],
-    "isNewToday": false,
-    "importanceScore": 72,
-    "importanceSignals": [
-      "recent",
-      "priority topic: oncology, computational biology",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
-  },
-  {
-    "id": "74b8c9bd30a78e77",
-    "title": "ACBP Drives Residual Atherosclerotic Risk by Senescence and Inflammation.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43152214",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43152214",
-    "source": "pubmed",
-    "publicationName": "Circulation",
-    "journalName": "Circulation",
-    "publishedAt": "2026-12-08T00:00:00.000Z",
-    "fetchedAt": "2026-12-11T06:13:14.240Z",
-    "snippet": "Residual cardiovascular risk in patients with atherosclerosis remains unacceptably high despite optimal lipid control, underscoring the need for novel therapeutic targets beyond dyslipidemia. Here, we identify ACBP (acyl-coenzyme A-binding protein) as a previously unrecognized mediator of atherosclerosis that couples vascular inflammation to cellular senesc...",
-    "tags": [
-      "research",
-      "pubmed",
       "Spatial oncology",
       "spatial transcriptomics",
       "cancer"
     ],
     "topicBuckets": [
-      "spatial",
+      "single-cell",
       "oncology",
-      "computational biology",
+      "immunology",
       "ai",
-      "immunology"
+      "computational biology",
+      "spatial"
     ],
     "isNewToday": false,
-    "importanceScore": 82,
     "importanceSignals": [
-      "recent",
-      "priority topic: oncology, computational biology",
+      "published this month",
+      "priority topic: oncology, ai",
       "high-signal source",
       "rich summary",
       "rich metadata"
     ],
+    "importanceScore": 75,
     "isFeatured": true
   }
 ]
