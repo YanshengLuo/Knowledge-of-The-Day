@@ -1,15 +1,51 @@
 [
   {
-    "id": "999a852fa692d241",
-    "title": "Fusion-pM: Cross-attention transformer with padding-aware positional analysis for robust peptide-MHC class I binding prediction.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43182311",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43182311",
+    "id": "9b59cf41039321f8",
+    "title": "Association analysis of HELQ expression with immune infiltration and clinicopathological features in liver cancer.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43209148",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43209148",
     "source": "pubmed",
-    "publicationName": "iScience",
-    "journalName": "iScience",
-    "publishedAt": "2026-12-22T00:00:00.000Z",
-    "fetchedAt": "2026-12-17T18:05:59.575Z",
-    "snippet": "Accurate prediction of peptide-major histocompatibility complex class I binding across extreme human leukocyte antigen (HLA) diversity underpins neoantigen discovery and vaccine design. We present \"Fusion-pM,\" a Transformer that couples dual-sequence cross-attention with a padding-aware positional encoder to capture anchor positions in both the peptide and....",
+    "publicationName": "Oncology reports",
+    "journalName": "Oncology reports",
+    "publishedAt": "2027-02-01T00:00:00.000Z",
+    "fetchedAt": "2026-12-18T17:54:48.395Z",
+    "snippet": "Liver cancer is a leading contributor to cancer&#x2011;related deaths worldwide. Helicase Q (HELQ) is a DNA helicase that participates in replication&#x2011;associated repair and the maintenance of genome stability, and its aberrant expression is associated with tumor progression in several cancer types. Nevertheless, the clinical relevance and biological r...",
+    "tags": [
+      "research",
+      "pubmed",
+      "Biomarkers in oncology",
+      "biomarker",
+      "patient stratification",
+      "oncology"
+    ],
+    "topicBuckets": [
+      "translational medicine",
+      "oncology",
+      "ai",
+      "immunology"
+    ],
+    "isNewToday": false,
+    "importanceScore": 92,
+    "importanceSignals": [
+      "very recent",
+      "priority topic: translational medicine, oncology",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
+    "isFeatured": true
+  },
+  {
+    "id": "0c735b8f40e05c4e",
+    "title": "Artificial Intelligence in Cancer and Infectious Diseases Therapeutics: Current State-of-the-Art, Challenges, and Perspectives.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43208129",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43208129",
+    "source": "pubmed",
+    "publicationName": "MedComm",
+    "journalName": "MedComm",
+    "publishedAt": "2027-01-01T00:00:00.000Z",
+    "fetchedAt": "2026-12-18T17:54:48.395Z",
+    "snippet": "Cancer and infectious diseases continue to be major global health challenges, causing significant morbidity and mortality across diverse populations. Recent breakthroughs in artificial intelligence (AI) are transforming biomedical research by enabling data-driven approaches to diagnosis, treatment selection, disease monitoring, and outcome prediction. In on...",
     "tags": [
       "research",
       "pubmed",
@@ -19,10 +55,12 @@
     ],
     "topicBuckets": [
       "computational biology",
-      "oncology"
+      "oncology",
+      "ai",
+      "biotech"
     ],
     "isNewToday": false,
-    "importanceScore": 82,
+    "importanceScore": 92,
     "importanceSignals": [
       "very recent",
       "priority topic: computational biology, oncology",
@@ -41,8 +79,8 @@
     "imageSource": "twitter",
     "source": "crunchbase",
     "publicationName": "Crunchbase News",
-    "publishedAt": "2026-12-17T18:10:10.199Z",
-    "fetchedAt": "2026-12-17T18:10:10.199Z",
+    "publishedAt": "2026-12-18T17:58:56.768Z",
+    "fetchedAt": "2026-12-18T17:58:56.768Z",
     "snippet": "",
     "tags": [
       "funding",
@@ -71,8 +109,8 @@
     "imageSource": "twitter",
     "source": "crunchbase",
     "publicationName": "Crunchbase News",
-    "publishedAt": "2026-12-17T18:10:10.199Z",
-    "fetchedAt": "2026-12-17T18:10:10.199Z",
+    "publishedAt": "2026-12-18T17:58:56.768Z",
+    "fetchedAt": "2026-12-18T17:58:56.768Z",
     "snippet": "",
     "tags": [
       "funding",
@@ -98,8 +136,8 @@
     "imageSource": "twitter",
     "source": "crunchbase",
     "publicationName": "Crunchbase News",
-    "publishedAt": "2026-12-17T18:10:10.199Z",
-    "fetchedAt": "2026-12-17T18:10:10.199Z",
+    "publishedAt": "2026-12-18T17:58:56.768Z",
+    "fetchedAt": "2026-12-18T17:58:56.768Z",
     "snippet": "",
     "tags": [
       "funding",
@@ -127,8 +165,8 @@
     "imageSource": "twitter",
     "source": "crunchbase",
     "publicationName": "Crunchbase News",
-    "publishedAt": "2026-12-17T18:10:10.199Z",
-    "fetchedAt": "2026-12-17T18:10:10.199Z",
+    "publishedAt": "2026-12-18T17:58:56.768Z",
+    "fetchedAt": "2026-12-18T17:58:56.768Z",
     "snippet": "",
     "tags": [
       "funding",
@@ -154,8 +192,8 @@
     "imageSource": "twitter",
     "source": "crunchbase",
     "publicationName": "Crunchbase News",
-    "publishedAt": "2026-12-17T18:10:10.199Z",
-    "fetchedAt": "2026-12-17T18:10:10.199Z",
+    "publishedAt": "2026-12-18T17:58:56.768Z",
+    "fetchedAt": "2026-12-18T17:58:56.768Z",
     "snippet": "",
     "tags": [
       "funding",
@@ -183,8 +221,8 @@
     "imageSource": "twitter",
     "source": "crunchbase",
     "publicationName": "Crunchbase News",
-    "publishedAt": "2026-12-17T18:10:10.199Z",
-    "fetchedAt": "2026-12-17T18:10:10.199Z",
+    "publishedAt": "2026-12-18T17:58:56.768Z",
+    "fetchedAt": "2026-12-18T17:58:56.768Z",
     "snippet": "",
     "tags": [
       "funding",
@@ -204,16 +242,43 @@
     "isFeatured": false
   },
   {
+    "id": "cdfc09fa378d37b1",
+    "title": "Why This VC Plans His Exit Before He Even Invests",
+    "url": "https://news.crunchbase.com/venture/navigate-ventures-ivan-nikkhoo-strategy-growth-rounds-interview",
+    "canonicalUrl": "https://news.crunchbase.com/venture/navigate-ventures-ivan-nikkhoo-strategy-growth-rounds-interview",
+    "imageUrl": "https://news.crunchbase.com/wp-content/uploads/piggybank-seesaw.jpg",
+    "imageSource": "twitter",
+    "source": "crunchbase",
+    "publicationName": "Crunchbase News",
+    "publishedAt": "2026-12-18T17:58:56.768Z",
+    "fetchedAt": "2026-12-18T17:58:56.768Z",
+    "snippet": "",
+    "tags": [
+      "funding",
+      "startups"
+    ],
+    "topicBuckets": [
+      "funding"
+    ],
+    "isNewToday": true,
+    "importanceScore": 52,
+    "importanceSignals": [
+      "very recent",
+      "rich metadata"
+    ],
+    "isFeatured": false
+  },
+  {
     "id": "1515add627d676b9",
     "title": "Crunchbase Predicts: Frontier Labs And The Race For More Efficient AI Will Draw VC Dollars In 2027",
     "url": "https://news.crunchbase.com/venture/vc-startup-funding-predictions-ai-2027",
     "canonicalUrl": "https://news.crunchbase.com/venture/vc-startup-funding-predictions-ai-2027",
-    "imageUrl": "https://news.crunchbase.com/wp-content/uploads/Money_Plane.jpg",
+    "imageUrl": "https://news.crunchbase.com/wp-content/uploads/piggybank-seesaw.jpg",
     "imageSource": "twitter",
     "source": "crunchbase",
     "publicationName": "Crunchbase News",
-    "publishedAt": "2026-12-17T18:10:10.199Z",
-    "fetchedAt": "2026-12-17T18:10:10.199Z",
+    "publishedAt": "2026-12-18T17:58:56.768Z",
+    "fetchedAt": "2026-12-18T17:58:56.768Z",
     "snippet": "",
     "tags": [
       "funding",
@@ -237,12 +302,12 @@
     "title": "The Week’s 10 Biggest Funding Rounds: AI, Space And Defense Tech Lead The Lineup",
     "url": "https://news.crunchbase.com/venture/biggest-funding-rounds-ai-space-defense-blue-origin-amca",
     "canonicalUrl": "https://news.crunchbase.com/venture/biggest-funding-rounds-ai-space-defense-blue-origin-amca",
-    "imageUrl": "https://news.crunchbase.com/wp-content/uploads/Money_Plane.jpg",
+    "imageUrl": "https://news.crunchbase.com/wp-content/uploads/piggybank-seesaw.jpg",
     "imageSource": "twitter",
     "source": "crunchbase",
     "publicationName": "Crunchbase News",
-    "publishedAt": "2026-12-17T18:10:10.199Z",
-    "fetchedAt": "2026-12-17T18:10:10.199Z",
+    "publishedAt": "2026-12-18T17:58:56.768Z",
+    "fetchedAt": "2026-12-18T17:58:56.768Z",
     "snippet": "",
     "tags": [
       "funding",
@@ -266,12 +331,12 @@
     "title": "The Single Point Of Failure: 3 Venture Predictions For 2027",
     "url": "https://news.crunchbase.com/venture/funding-concentration-liquidity-bigger-deals-bets-2027-forecast",
     "canonicalUrl": "https://news.crunchbase.com/venture/funding-concentration-liquidity-bigger-deals-bets-2027-forecast",
-    "imageUrl": "https://news.crunchbase.com/wp-content/uploads/Money_Plane.jpg",
+    "imageUrl": "https://news.crunchbase.com/wp-content/uploads/piggybank-seesaw.jpg",
     "imageSource": "twitter",
     "source": "crunchbase",
     "publicationName": "Crunchbase News",
-    "publishedAt": "2026-12-17T18:10:10.199Z",
-    "fetchedAt": "2026-12-17T18:10:10.199Z",
+    "publishedAt": "2026-12-18T17:58:56.768Z",
+    "fetchedAt": "2026-12-18T17:58:56.768Z",
     "snippet": "",
     "tags": [
       "funding",
@@ -295,12 +360,12 @@
     "title": "Along With Frontier Labs, These Are The Other Leading Startup Sectors Where Funding More Than Doubled In 2026",
     "url": "https://news.crunchbase.com/venture/fastest-growing-startup-sectors-funding-frontier-labs-physical-ai-robotics-semiconductors-data",
     "canonicalUrl": "https://news.crunchbase.com/venture/fastest-growing-startup-sectors-funding-frontier-labs-physical-ai-robotics-semiconductors-data",
-    "imageUrl": "https://news.crunchbase.com/wp-content/uploads/Money_Plane.jpg",
+    "imageUrl": "https://news.crunchbase.com/wp-content/uploads/piggybank-seesaw.jpg",
     "imageSource": "twitter",
     "source": "crunchbase",
     "publicationName": "Crunchbase News",
-    "publishedAt": "2026-12-17T18:10:10.199Z",
-    "fetchedAt": "2026-12-17T18:10:10.199Z",
+    "publishedAt": "2026-12-18T17:58:56.768Z",
+    "fetchedAt": "2026-12-18T17:58:56.768Z",
     "snippet": "",
     "tags": [
       "funding",
@@ -326,8 +391,8 @@
     "imageSource": "og",
     "source": "a16z",
     "publicationName": "a16z",
-    "publishedAt": "2026-12-17T18:09:24.794Z",
-    "fetchedAt": "2026-12-17T18:09:24.794Z",
+    "publishedAt": "2026-12-18T17:58:11.343Z",
+    "fetchedAt": "2026-12-18T17:58:11.343Z",
     "snippet": "",
     "tags": [
       "venture",
@@ -353,8 +418,8 @@
     "imageSource": "og",
     "source": "a16z",
     "publicationName": "a16z",
-    "publishedAt": "2026-12-17T18:09:24.794Z",
-    "fetchedAt": "2026-12-17T18:09:24.794Z",
+    "publishedAt": "2026-12-18T17:58:11.343Z",
+    "fetchedAt": "2026-12-18T17:58:11.343Z",
     "snippet": "",
     "tags": [
       "venture",
@@ -380,8 +445,8 @@
     "imageSource": "og",
     "source": "a16z",
     "publicationName": "a16z",
-    "publishedAt": "2026-12-17T18:09:24.794Z",
-    "fetchedAt": "2026-12-17T18:09:24.794Z",
+    "publishedAt": "2026-12-18T17:58:11.343Z",
+    "fetchedAt": "2026-12-18T17:58:11.343Z",
     "snippet": "",
     "tags": [
       "venture",
@@ -410,8 +475,8 @@
     "imageSource": "og",
     "source": "a16z",
     "publicationName": "a16z",
-    "publishedAt": "2026-12-17T18:09:24.794Z",
-    "fetchedAt": "2026-12-17T18:09:24.794Z",
+    "publishedAt": "2026-12-18T17:58:11.343Z",
+    "fetchedAt": "2026-12-18T17:58:11.343Z",
     "snippet": "",
     "tags": [
       "venture",
@@ -437,8 +502,8 @@
     "imageSource": "og",
     "source": "a16z",
     "publicationName": "a16z",
-    "publishedAt": "2026-12-17T18:09:24.794Z",
-    "fetchedAt": "2026-12-17T18:09:24.794Z",
+    "publishedAt": "2026-12-18T17:58:11.343Z",
+    "fetchedAt": "2026-12-18T17:58:11.343Z",
     "snippet": "",
     "tags": [
       "venture",
@@ -464,8 +529,8 @@
     "imageSource": "og",
     "source": "a16z",
     "publicationName": "a16z",
-    "publishedAt": "2026-12-17T18:09:24.794Z",
-    "fetchedAt": "2026-12-17T18:09:24.794Z",
+    "publishedAt": "2026-12-18T17:58:11.343Z",
+    "fetchedAt": "2026-12-18T17:58:11.343Z",
     "snippet": "",
     "tags": [
       "venture",
@@ -491,8 +556,8 @@
     "imageSource": "og",
     "source": "a16z",
     "publicationName": "a16z",
-    "publishedAt": "2026-12-17T18:09:24.794Z",
-    "fetchedAt": "2026-12-17T18:09:24.794Z",
+    "publishedAt": "2026-12-18T17:58:11.343Z",
+    "fetchedAt": "2026-12-18T17:58:11.343Z",
     "snippet": "",
     "tags": [
       "venture",
@@ -518,8 +583,8 @@
     "imageSource": "og",
     "source": "a16z",
     "publicationName": "a16z",
-    "publishedAt": "2026-12-17T18:09:24.794Z",
-    "fetchedAt": "2026-12-17T18:09:24.794Z",
+    "publishedAt": "2026-12-18T17:58:11.343Z",
+    "fetchedAt": "2026-12-18T17:58:11.343Z",
     "snippet": "",
     "tags": [
       "venture",
@@ -547,8 +612,8 @@
     "imageSource": "og",
     "source": "a16z",
     "publicationName": "a16z",
-    "publishedAt": "2026-12-17T18:09:24.794Z",
-    "fetchedAt": "2026-12-17T18:09:24.794Z",
+    "publishedAt": "2026-12-18T17:58:11.343Z",
+    "fetchedAt": "2026-12-18T17:58:11.343Z",
     "snippet": "",
     "tags": [
       "venture",
@@ -576,8 +641,8 @@
     "imageSource": "og",
     "source": "a16z",
     "publicationName": "a16z",
-    "publishedAt": "2026-12-17T18:09:24.794Z",
-    "fetchedAt": "2026-12-17T18:09:24.794Z",
+    "publishedAt": "2026-12-18T17:58:11.343Z",
+    "fetchedAt": "2026-12-18T17:58:11.343Z",
     "snippet": "",
     "tags": [
       "venture",
@@ -605,8 +670,8 @@
     "imageSource": "og",
     "source": "a16z",
     "publicationName": "a16z",
-    "publishedAt": "2026-12-17T18:09:24.794Z",
-    "fetchedAt": "2026-12-17T18:09:24.794Z",
+    "publishedAt": "2026-12-18T17:58:11.343Z",
+    "fetchedAt": "2026-12-18T17:58:11.343Z",
     "snippet": "",
     "tags": [
       "venture",
@@ -632,8 +697,8 @@
     "imageSource": "og",
     "source": "a16z",
     "publicationName": "a16z",
-    "publishedAt": "2026-12-17T18:09:24.794Z",
-    "fetchedAt": "2026-12-17T18:09:24.794Z",
+    "publishedAt": "2026-12-18T17:58:11.343Z",
+    "fetchedAt": "2026-12-18T17:58:11.343Z",
     "snippet": "",
     "tags": [
       "venture",
@@ -659,8 +724,8 @@
     "imageSource": "og",
     "source": "a16z",
     "publicationName": "a16z",
-    "publishedAt": "2026-12-17T18:09:24.794Z",
-    "fetchedAt": "2026-12-17T18:09:24.794Z",
+    "publishedAt": "2026-12-18T17:58:11.343Z",
+    "fetchedAt": "2026-12-18T17:58:11.343Z",
     "snippet": "",
     "tags": [
       "venture",
@@ -686,8 +751,8 @@
     "imageSource": "og",
     "source": "a16z",
     "publicationName": "a16z",
-    "publishedAt": "2026-12-17T18:09:24.794Z",
-    "fetchedAt": "2026-12-17T18:09:24.794Z",
+    "publishedAt": "2026-12-18T17:58:11.343Z",
+    "fetchedAt": "2026-12-18T17:58:11.343Z",
     "snippet": "",
     "tags": [
       "venture",
@@ -715,8 +780,8 @@
     "imageSource": "og",
     "source": "a16z",
     "publicationName": "a16z",
-    "publishedAt": "2026-12-17T18:09:24.794Z",
-    "fetchedAt": "2026-12-17T18:09:24.794Z",
+    "publishedAt": "2026-12-18T17:58:11.343Z",
+    "fetchedAt": "2026-12-18T17:58:11.343Z",
     "snippet": "",
     "tags": [
       "venture",
@@ -744,8 +809,8 @@
     "imageSource": "og",
     "source": "a16z",
     "publicationName": "a16z",
-    "publishedAt": "2026-12-17T18:09:24.794Z",
-    "fetchedAt": "2026-12-17T18:09:24.794Z",
+    "publishedAt": "2026-12-18T17:58:11.343Z",
+    "fetchedAt": "2026-12-18T17:58:11.343Z",
     "snippet": "",
     "tags": [
       "venture",
@@ -773,8 +838,8 @@
     "imageSource": "og",
     "source": "a16z",
     "publicationName": "a16z",
-    "publishedAt": "2026-12-17T18:09:24.794Z",
-    "fetchedAt": "2026-12-17T18:09:24.794Z",
+    "publishedAt": "2026-12-18T17:58:11.343Z",
+    "fetchedAt": "2026-12-18T17:58:11.343Z",
     "snippet": "",
     "tags": [
       "venture",
@@ -802,8 +867,8 @@
     "imageSource": "og",
     "source": "a16z",
     "publicationName": "a16z",
-    "publishedAt": "2026-12-17T18:09:24.794Z",
-    "fetchedAt": "2026-12-17T18:09:24.794Z",
+    "publishedAt": "2026-12-18T17:58:11.343Z",
+    "fetchedAt": "2026-12-18T17:58:11.343Z",
     "snippet": "",
     "tags": [
       "venture",
@@ -831,8 +896,8 @@
     "imageSource": "publisher",
     "source": "a16z",
     "publicationName": "a16z",
-    "publishedAt": "2026-12-17T18:09:24.794Z",
-    "fetchedAt": "2026-12-17T18:09:24.794Z",
+    "publishedAt": "2026-12-18T17:58:11.343Z",
+    "fetchedAt": "2026-12-18T17:58:11.343Z",
     "snippet": "",
     "tags": [
       "venture",
@@ -860,8 +925,8 @@
     "imageSource": "og",
     "source": "a16z",
     "publicationName": "a16z",
-    "publishedAt": "2026-12-17T18:09:24.794Z",
-    "fetchedAt": "2026-12-17T18:09:24.794Z",
+    "publishedAt": "2026-12-18T17:58:11.343Z",
+    "fetchedAt": "2026-12-18T17:58:11.343Z",
     "snippet": "",
     "tags": [
       "venture",
@@ -889,8 +954,8 @@
     "imageSource": "og",
     "source": "a16z",
     "publicationName": "a16z",
-    "publishedAt": "2026-12-17T18:09:24.794Z",
-    "fetchedAt": "2026-12-17T18:09:24.794Z",
+    "publishedAt": "2026-12-18T17:58:11.343Z",
+    "fetchedAt": "2026-12-18T17:58:11.343Z",
     "snippet": "",
     "tags": [
       "venture",
@@ -918,8 +983,8 @@
     "imageSource": "og",
     "source": "a16z",
     "publicationName": "a16z",
-    "publishedAt": "2026-12-17T18:09:24.794Z",
-    "fetchedAt": "2026-12-17T18:09:24.794Z",
+    "publishedAt": "2026-12-18T17:58:11.343Z",
+    "fetchedAt": "2026-12-18T17:58:11.343Z",
     "snippet": "",
     "tags": [
       "venture",
@@ -947,8 +1012,8 @@
     "imageSource": "og",
     "source": "a16z",
     "publicationName": "a16z",
-    "publishedAt": "2026-12-17T18:09:24.794Z",
-    "fetchedAt": "2026-12-17T18:09:24.794Z",
+    "publishedAt": "2026-12-18T17:58:11.343Z",
+    "fetchedAt": "2026-12-18T17:58:11.343Z",
     "snippet": "",
     "tags": [
       "venture",
@@ -976,8 +1041,8 @@
     "imageSource": "og",
     "source": "a16z",
     "publicationName": "a16z",
-    "publishedAt": "2026-12-17T18:09:24.794Z",
-    "fetchedAt": "2026-12-17T18:09:24.794Z",
+    "publishedAt": "2026-12-18T17:58:11.343Z",
+    "fetchedAt": "2026-12-18T17:58:11.343Z",
     "snippet": "",
     "tags": [
       "venture",
@@ -1003,8 +1068,8 @@
     "imageSource": "og",
     "source": "a16z",
     "publicationName": "a16z",
-    "publishedAt": "2026-12-17T18:09:24.794Z",
-    "fetchedAt": "2026-12-17T18:09:24.794Z",
+    "publishedAt": "2026-12-18T17:58:11.343Z",
+    "fetchedAt": "2026-12-18T17:58:11.343Z",
     "snippet": "",
     "tags": [
       "venture",
@@ -1032,8 +1097,8 @@
     "imageSource": "og",
     "source": "a16z",
     "publicationName": "a16z",
-    "publishedAt": "2026-12-17T18:09:24.794Z",
-    "fetchedAt": "2026-12-17T18:09:24.794Z",
+    "publishedAt": "2026-12-18T17:58:11.343Z",
+    "fetchedAt": "2026-12-18T17:58:11.343Z",
     "snippet": "",
     "tags": [
       "venture",
@@ -1061,8 +1126,8 @@
     "imageSource": "og",
     "source": "a16z",
     "publicationName": "a16z",
-    "publishedAt": "2026-12-17T18:09:24.794Z",
-    "fetchedAt": "2026-12-17T18:09:24.794Z",
+    "publishedAt": "2026-12-18T17:58:11.343Z",
+    "fetchedAt": "2026-12-18T17:58:11.343Z",
     "snippet": "",
     "tags": [
       "venture",
@@ -1090,8 +1155,8 @@
     "imageSource": "og",
     "source": "a16z",
     "publicationName": "a16z",
-    "publishedAt": "2026-12-17T18:09:24.794Z",
-    "fetchedAt": "2026-12-17T18:09:24.794Z",
+    "publishedAt": "2026-12-18T17:58:11.343Z",
+    "fetchedAt": "2026-12-18T17:58:11.343Z",
     "snippet": "",
     "tags": [
       "venture",
@@ -1119,8 +1184,8 @@
     "imageSource": "og",
     "source": "a16z",
     "publicationName": "a16z",
-    "publishedAt": "2026-12-17T18:09:24.794Z",
-    "fetchedAt": "2026-12-17T18:09:24.794Z",
+    "publishedAt": "2026-12-18T17:58:11.343Z",
+    "fetchedAt": "2026-12-18T17:58:11.343Z",
     "snippet": "",
     "tags": [
       "venture",
@@ -1148,8 +1213,8 @@
     "imageSource": "og",
     "source": "a16z",
     "publicationName": "a16z",
-    "publishedAt": "2026-12-17T18:09:24.794Z",
-    "fetchedAt": "2026-12-17T18:09:24.794Z",
+    "publishedAt": "2026-12-18T17:58:11.343Z",
+    "fetchedAt": "2026-12-18T17:58:11.343Z",
     "snippet": "",
     "tags": [
       "venture",
@@ -1177,8 +1242,8 @@
     "imageSource": "og",
     "source": "a16z",
     "publicationName": "a16z",
-    "publishedAt": "2026-12-17T18:09:24.794Z",
-    "fetchedAt": "2026-12-17T18:09:24.794Z",
+    "publishedAt": "2026-12-18T17:58:11.343Z",
+    "fetchedAt": "2026-12-18T17:58:11.343Z",
     "snippet": "",
     "tags": [
       "venture",
@@ -1204,8 +1269,8 @@
     "imageSource": "og",
     "source": "a16z",
     "publicationName": "a16z",
-    "publishedAt": "2026-12-17T18:09:24.794Z",
-    "fetchedAt": "2026-12-17T18:09:24.794Z",
+    "publishedAt": "2026-12-18T17:58:11.343Z",
+    "fetchedAt": "2026-12-18T17:58:11.343Z",
     "snippet": "",
     "tags": [
       "venture",
@@ -1233,8 +1298,8 @@
     "imageSource": "og",
     "source": "a16z",
     "publicationName": "a16z",
-    "publishedAt": "2026-12-17T18:09:24.794Z",
-    "fetchedAt": "2026-12-17T18:09:24.794Z",
+    "publishedAt": "2026-12-18T17:58:11.343Z",
+    "fetchedAt": "2026-12-18T17:58:11.343Z",
     "snippet": "",
     "tags": [
       "venture",
@@ -1262,8 +1327,8 @@
     "imageSource": "og",
     "source": "a16z",
     "publicationName": "a16z",
-    "publishedAt": "2026-12-17T18:09:24.794Z",
-    "fetchedAt": "2026-12-17T18:09:24.794Z",
+    "publishedAt": "2026-12-18T17:58:11.343Z",
+    "fetchedAt": "2026-12-18T17:58:11.343Z",
     "snippet": "",
     "tags": [
       "venture",
@@ -1291,8 +1356,8 @@
     "imageSource": "og",
     "source": "a16z",
     "publicationName": "a16z",
-    "publishedAt": "2026-12-17T18:09:24.794Z",
-    "fetchedAt": "2026-12-17T18:09:24.794Z",
+    "publishedAt": "2026-12-18T17:58:11.343Z",
+    "fetchedAt": "2026-12-18T17:58:11.343Z",
     "snippet": "",
     "tags": [
       "venture",
@@ -1320,8 +1385,8 @@
     "imageSource": "og",
     "source": "a16z",
     "publicationName": "a16z",
-    "publishedAt": "2026-12-17T18:09:24.794Z",
-    "fetchedAt": "2026-12-17T18:09:24.794Z",
+    "publishedAt": "2026-12-18T17:58:11.343Z",
+    "fetchedAt": "2026-12-18T17:58:11.343Z",
     "snippet": "",
     "tags": [
       "venture",
@@ -1349,8 +1414,8 @@
     "imageSource": "og",
     "source": "a16z",
     "publicationName": "a16z",
-    "publishedAt": "2026-12-17T18:09:24.794Z",
-    "fetchedAt": "2026-12-17T18:09:24.794Z",
+    "publishedAt": "2026-12-18T17:58:11.343Z",
+    "fetchedAt": "2026-12-18T17:58:11.343Z",
     "snippet": "",
     "tags": [
       "venture",
@@ -1378,8 +1443,8 @@
     "imageSource": "og",
     "source": "a16z",
     "publicationName": "a16z",
-    "publishedAt": "2026-12-17T18:09:24.794Z",
-    "fetchedAt": "2026-12-17T18:09:24.794Z",
+    "publishedAt": "2026-12-18T17:58:11.343Z",
+    "fetchedAt": "2026-12-18T17:58:11.343Z",
     "snippet": "",
     "tags": [
       "venture",
@@ -1405,8 +1470,8 @@
     "imageSource": "og",
     "source": "a16z",
     "publicationName": "a16z",
-    "publishedAt": "2026-12-17T18:09:24.794Z",
-    "fetchedAt": "2026-12-17T18:09:24.794Z",
+    "publishedAt": "2026-12-18T17:58:11.343Z",
+    "fetchedAt": "2026-12-18T17:58:11.343Z",
     "snippet": "",
     "tags": [
       "venture",
@@ -1426,15 +1491,95 @@
     "isFeatured": false
   },
   {
-    "id": "336ec63e3d1e92c9",
-    "title": "EyePoint restructures again, cutting nearly 60% of workforce",
-    "url": "https://www.biospace.com/job-trends/eyepoint-restructures-again-cutting-nearly-60-of-workforce",
-    "canonicalUrl": "https://www.biospace.com/job-trends/eyepoint-restructures-again-cutting-nearly-60-of-workforce",
+    "id": "fd36b3ed247163bf",
+    "title": "Now what? Recovery, competition and the biotech roadmap for 2027",
+    "url": "https://www.biospace.com/drug-development/now-what-recovery-competition-and-the-biotech-roadmap-for-2027",
+    "canonicalUrl": "https://www.biospace.com/drug-development/now-what-recovery-competition-and-the-biotech-roadmap-for-2027",
     "source": "biospace",
     "publicationName": "BioSpace",
-    "publishedAt": "2026-12-17T15:54:10.000Z",
-    "fetchedAt": "2026-12-17T18:05:59.030Z",
-    "snippet": "EyePoint is focusing resources on advancing its lead asset, which the company is studying in a Phase 3 trial in diabetic macular edema. The biotech projects its latest workforce reduction will generate about $45 million in annualized savings.",
+    "publishedAt": "2026-12-18T17:08:10.000Z",
+    "fetchedAt": "2026-12-18T17:54:47.798Z",
+    "snippet": "A rebound in capital markets offers renewed optimism, but competition from China, evolving U.S. pricing policies and AI are changing the rules for drug developers.",
+    "tags": [
+      "biotech",
+      "industry"
+    ],
+    "topicBuckets": [
+      "ai",
+      "biotech"
+    ],
+    "isNewToday": true,
+    "importanceScore": 64,
+    "importanceSignals": [
+      "very recent",
+      "priority topic: ai",
+      "rich metadata"
+    ],
+    "isFeatured": false
+  },
+  {
+    "id": "ee2a83a64e396639",
+    "title": "5 biopharma stocks to watch in 2027",
+    "url": "https://www.biospace.com/business/5-biopharma-stocks-to-watch-in-2027",
+    "canonicalUrl": "https://www.biospace.com/business/5-biopharma-stocks-to-watch-in-2027",
+    "source": "biospace",
+    "publicationName": "BioSpace",
+    "publishedAt": "2026-12-18T14:54:16.000Z",
+    "fetchedAt": "2026-12-18T17:54:47.798Z",
+    "snippet": "After a strong year in biotech, investors are hungry for more. Analysts take a look at the stocks to watch, from Eli Lilly to Ultragenyx.",
+    "tags": [
+      "biotech",
+      "industry"
+    ],
+    "topicBuckets": [
+      "biotech"
+    ],
+    "isNewToday": true,
+    "importanceScore": 54,
+    "importanceSignals": [
+      "very recent",
+      "rich metadata"
+    ],
+    "isFeatured": false
+  },
+  {
+    "id": "7695752478222d43",
+    "title": "Zealand suspends long-acting GIP trial for ‘strategic reasons’",
+    "url": "https://www.biospace.com/drug-development/zealand-suspends-long-acting-gip-trial-for-strategic-reasons",
+    "canonicalUrl": "https://www.biospace.com/drug-development/zealand-suspends-long-acting-gip-trial-for-strategic-reasons",
+    "source": "biospace",
+    "publicationName": "BioSpace",
+    "publishedAt": "2026-12-18T14:39:06.000Z",
+    "fetchedAt": "2026-12-18T17:54:47.798Z",
+    "snippet": "Zealand Pharma has paused a Phase 1 study of ZP6590, a GIP agonist designed to pair with other peptides, according to a federal database. The suspension follows a string of lukewarm obesity readouts for the biotech’s other assets.",
+    "tags": [
+      "biotech",
+      "industry"
+    ],
+    "topicBuckets": [
+      "ai",
+      "biotech"
+    ],
+    "isNewToday": true,
+    "importanceScore": 70,
+    "importanceSignals": [
+      "very recent",
+      "priority topic: ai",
+      "rich summary",
+      "rich metadata"
+    ],
+    "isFeatured": true
+  },
+  {
+    "id": "794d5b6c9bc323c8",
+    "title": "EyePoint reorganizes again, slashing 59% of workforce",
+    "url": "https://www.biospace.com/biospace-layoff-tracker",
+    "canonicalUrl": "https://www.biospace.com/biospace-layoff-tracker",
+    "source": "biospace",
+    "publicationName": "BioSpace",
+    "publishedAt": "2026-12-18T12:45:00.000Z",
+    "fetchedAt": "2026-12-18T17:54:47.798Z",
+    "snippet": "Follow along as BioSpace tracks job cuts and restructuring initiatives.",
     "tags": [
       "biotech",
       "industry"
@@ -1445,6 +1590,158 @@
       "hiring"
     ],
     "isNewToday": true,
+    "importanceScore": 64,
+    "importanceSignals": [
+      "very recent",
+      "priority topic: ai",
+      "rich metadata"
+    ],
+    "isFeatured": false
+  },
+  {
+    "id": "b1b4e5c22557c6a9",
+    "title": "Novo gains FDA clearance for Glemway, the first amylin combo for weight loss",
+    "url": "https://www.biospace.com/fda/novo-gains-fda-clearance-for-glemway-the-first-amylin-combo-for-weight-loss",
+    "canonicalUrl": "https://www.biospace.com/fda/novo-gains-fda-clearance-for-glemway-the-first-amylin-combo-for-weight-loss",
+    "source": "biospace",
+    "publicationName": "BioSpace",
+    "publishedAt": "2026-12-18T12:24:46.000Z",
+    "fetchedAt": "2026-12-18T17:54:47.798Z",
+    "snippet": "Novo plans to make Glemway, formerly known as CagriSema, available in the U.S. in January, with an initial dose costing $149, then $299 thereafter.",
+    "tags": [
+      "biotech",
+      "industry"
+    ],
+    "topicBuckets": [
+      "ai",
+      "biotech"
+    ],
+    "isNewToday": true,
+    "importanceScore": 64,
+    "importanceSignals": [
+      "very recent",
+      "priority topic: ai",
+      "rich metadata"
+    ],
+    "isFeatured": false
+  },
+  {
+    "id": "684022125f4e0315",
+    "title": "GSK buys Clement for up to $1.4B to bolster respiratory pipeline",
+    "url": "https://www.biospace.com/business/gsk-buys-clement-for-up-to-1-4b-to-bolster-respiratory-pipeline",
+    "canonicalUrl": "https://www.biospace.com/business/gsk-buys-clement-for-up-to-1-4b-to-bolster-respiratory-pipeline",
+    "source": "biospace",
+    "publicationName": "BioSpace",
+    "publishedAt": "2026-12-18T12:07:44.000Z",
+    "fetchedAt": "2026-12-18T17:54:47.798Z",
+    "snippet": "In acquiring Clement Therapeutics, GSK will get the bispecific antibody CMT-133, which targets underlying inflammation in respiratory conditions like asthma and chronic obstructive pulmonary disease.",
+    "tags": [
+      "biotech",
+      "industry"
+    ],
+    "topicBuckets": [
+      "biotech",
+      "immunology"
+    ],
+    "isNewToday": true,
+    "importanceScore": 60,
+    "importanceSignals": [
+      "very recent",
+      "rich summary",
+      "rich metadata"
+    ],
+    "isFeatured": false
+  },
+  {
+    "id": "cc2c3ff2a6ec220c",
+    "title": "Identifying Glycolysis-Lactylation-Related Prognostic Genes in Glioblastoma via Multi-Omics Study.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43209321",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43209321",
+    "source": "pubmed",
+    "publicationName": "Annals of clinical and translational neurology",
+    "journalName": "Annals of clinical and translational neurology",
+    "publishedAt": "2026-12-18T00:00:00.000Z",
+    "fetchedAt": "2026-12-18T17:54:48.395Z",
+    "snippet": "To investigate the roles of glycolysis- and lactylation-related genes in the prognosis and immune microenvironment regulation of glioblastoma (GBM) and to establish a multi-omics-based prognostic model for risk stratification and individualized treatment. Transcriptomic and single-cell RNA sequencing data from TCGA, GEO, and other public databases were inte...",
+    "tags": [
+      "research",
+      "pubmed",
+      "Single-cell TME",
+      "single-cell",
+      "tumor microenvironment"
+    ],
+    "topicBuckets": [
+      "single-cell",
+      "oncology",
+      "immunology",
+      "computational biology"
+    ],
+    "isNewToday": true,
+    "importanceScore": 82,
+    "importanceSignals": [
+      "very recent",
+      "priority topic: oncology, computational biology",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
+    "isFeatured": true
+  },
+  {
+    "id": "f1b7a49778ede79d",
+    "title": "Hemoglobin, Serum Ferritin, and Vitamin B12 Status in Newly Diagnosed Gastric Carcinoma: A Matched Cross-sectional Study from Eastern India.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43208853",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43208853",
+    "source": "pubmed",
+    "publicationName": "Annals of African medicine",
+    "journalName": "Annals of African medicine",
+    "publishedAt": "2026-12-18T00:00:00.000Z",
+    "fetchedAt": "2026-12-18T17:54:48.395Z",
+    "snippet": "Anemia, iron deficiency, and Vitamin B12 deficiency are common in gastric carcinoma, but their pretreatment status remains inadequately characterized. Our study compared hemoglobin, serum ferritin, and Vitamin B12 levels in newly diagnosed gastric carcinoma patients with age- and sex-matched healthy controls and evaluated the association of serum ferritin a...",
+    "tags": [
+      "research",
+      "pubmed",
+      "Biomarkers in oncology",
+      "biomarker",
+      "patient stratification",
+      "oncology"
+    ],
+    "topicBuckets": [
+      "translational medicine",
+      "oncology",
+      "ai"
+    ],
+    "isNewToday": true,
+    "importanceScore": 92,
+    "importanceSignals": [
+      "very recent",
+      "priority topic: translational medicine, oncology",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
+    "isFeatured": true
+  },
+  {
+    "id": "336ec63e3d1e92c9",
+    "title": "EyePoint restructures again, cutting nearly 60% of workforce",
+    "url": "https://www.biospace.com/job-trends/eyepoint-restructures-again-cutting-nearly-60-of-workforce",
+    "canonicalUrl": "https://www.biospace.com/job-trends/eyepoint-restructures-again-cutting-nearly-60-of-workforce",
+    "source": "biospace",
+    "publicationName": "BioSpace",
+    "publishedAt": "2026-12-17T15:54:10.000Z",
+    "fetchedAt": "2026-12-18T17:54:47.798Z",
+    "snippet": "EyePoint is focusing resources on advancing its lead asset, which the company is studying in a Phase 3 trial in diabetic macular edema. The biotech projects its latest workforce reduction will generate about $45 million in annualized savings.",
+    "tags": [
+      "biotech",
+      "industry"
+    ],
+    "topicBuckets": [
+      "ai",
+      "biotech",
+      "hiring"
+    ],
+    "isNewToday": false,
     "importanceScore": 70,
     "importanceSignals": [
       "very recent",
@@ -1462,7 +1759,7 @@
     "source": "biospace",
     "publicationName": "BioSpace",
     "publishedAt": "2026-12-17T15:22:22.000Z",
-    "fetchedAt": "2026-12-17T18:05:59.030Z",
+    "fetchedAt": "2026-12-18T17:54:47.798Z",
     "snippet": "While Merck and Moderna’s mRNA-based cancer vaccine met the threshold for advancing to a final readout in bladder cancer, RBC Capital Markets analysts are looking to an imminent readout in renal cell carcinoma for evidence that the personalized treatment works more broadly across solid tumors.",
     "tags": [
       "biotech",
@@ -1472,7 +1769,7 @@
       "biotech",
       "oncology"
     ],
-    "isNewToday": true,
+    "isNewToday": false,
     "importanceScore": 70,
     "importanceSignals": [
       "very recent",
@@ -1490,7 +1787,7 @@
     "source": "biospace",
     "publicationName": "BioSpace",
     "publishedAt": "2026-12-17T15:06:30.000Z",
-    "fetchedAt": "2026-12-17T18:05:59.030Z",
+    "fetchedAt": "2026-12-18T17:54:47.798Z",
     "snippet": "Airfield Bio has throttled up to deliver next-gen biologic therapies in immunology and inflammation—including a lead asset licensed from a Chinese biotech—with support from Johnson & Johnson’s venture capital firm in the wings.",
     "tags": [
       "biotech",
@@ -1502,7 +1799,7 @@
       "funding",
       "immunology"
     ],
-    "isNewToday": true,
+    "isNewToday": false,
     "importanceScore": 70,
     "importanceSignals": [
       "very recent",
@@ -1520,7 +1817,7 @@
     "source": "biospace",
     "publicationName": "BioSpace",
     "publishedAt": "2026-12-17T14:10:00.000Z",
-    "fetchedAt": "2026-12-17T18:05:59.030Z",
+    "fetchedAt": "2026-12-18T17:54:47.798Z",
     "snippet": "In this episode of Denatured, presented by Lytix Biopharma, Jennifer Smith-Parker speaks to Dr. Henrik Jespersen, consultant medical oncologist, clinical lead for melanoma and research group leader at the Department of Oncology, Oslo University Hospital, and principal investigator of the NeoLIPA study. In this podcast...",
     "tags": [
       "biotech",
@@ -1531,7 +1828,7 @@
       "oncology",
       "translational medicine"
     ],
-    "isNewToday": true,
+    "isNewToday": false,
     "importanceScore": 80,
     "importanceSignals": [
       "very recent",
@@ -1549,7 +1846,7 @@
     "source": "biospace",
     "publicationName": "BioSpace",
     "publishedAt": "2026-12-17T13:10:55.000Z",
-    "fetchedAt": "2026-12-17T18:05:59.030Z",
+    "fetchedAt": "2026-12-18T17:54:47.798Z",
     "snippet": "Terray Therapeutics’ EMMI platform, which the California biotech says can generate billions of data points on molecule-target interactions, has attracted partnerships with Bristol Myers Squibb, Gilead Sciences and more.",
     "tags": [
       "biotech",
@@ -1560,38 +1857,12 @@
       "biotech",
       "funding"
     ],
-    "isNewToday": true,
+    "isNewToday": false,
     "importanceScore": 70,
     "importanceSignals": [
       "very recent",
       "priority topic: ai",
       "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": false
-  },
-  {
-    "id": "794d5b6c9bc323c8",
-    "title": "Capricor will nearly halve workforce while pushing Duchenne therapy forward",
-    "url": "https://www.biospace.com/biospace-layoff-tracker",
-    "canonicalUrl": "https://www.biospace.com/biospace-layoff-tracker",
-    "source": "biospace",
-    "publicationName": "BioSpace",
-    "publishedAt": "2026-12-17T11:01:00.000Z",
-    "fetchedAt": "2026-12-17T18:05:59.030Z",
-    "snippet": "Follow along as BioSpace tracks job cuts and restructuring initiatives.",
-    "tags": [
-      "biotech",
-      "industry"
-    ],
-    "topicBuckets": [
-      "biotech",
-      "hiring"
-    ],
-    "isNewToday": true,
-    "importanceScore": 54,
-    "importanceSignals": [
-      "very recent",
       "rich metadata"
     ],
     "isFeatured": false
@@ -1604,7 +1875,7 @@
     "source": "biospace",
     "publicationName": "BioSpace",
     "publishedAt": "2026-12-17T05:00:00.000Z",
-    "fetchedAt": "2026-12-17T18:05:59.030Z",
+    "fetchedAt": "2026-12-18T17:54:47.798Z",
     "snippet": "Looking for a biopharma role in Massachusetts? There are over 500 jobs in the state posted on the BioSpace website now. Check out the open positions available for life sciences professionals like you.",
     "tags": [
       "biotech",
@@ -1615,7 +1886,7 @@
       "biotech",
       "hiring"
     ],
-    "isNewToday": true,
+    "isNewToday": false,
     "importanceScore": 70,
     "importanceSignals": [
       "very recent",
@@ -1633,7 +1904,7 @@
     "source": "biospace",
     "publicationName": "BioSpace",
     "publishedAt": "2026-12-17T05:00:00.000Z",
-    "fetchedAt": "2026-12-17T18:05:59.030Z",
+    "fetchedAt": "2026-12-18T17:54:47.798Z",
     "snippet": "Dozens of biotech and pharma companies, including Bristol Myers Squibb, Capricor Therapeutics, Nektar Therapeutics and Ultragenyx, have revealed big changes to their executive rosters in recent weeks. Two recruiting experts discuss what’s driving the changes and why they’re not necessarily a bad thing.",
     "tags": [
       "biotech",
@@ -1642,7 +1913,7 @@
     "topicBuckets": [
       "biotech"
     ],
-    "isNewToday": true,
+    "isNewToday": false,
     "importanceScore": 60,
     "importanceSignals": [
       "very recent",
@@ -1659,7 +1930,7 @@
     "source": "biospace",
     "publicationName": "BioSpace",
     "publishedAt": "2026-12-17T05:00:00.000Z",
-    "fetchedAt": "2026-12-17T18:05:59.030Z",
+    "fetchedAt": "2026-12-18T17:54:47.798Z",
     "snippet": "Whether someone sees a layoff coming, the result is the same: job loss. One biopharma professional who suspected they would be let go and another who was caught off guard by the news share their experiences and what they’re doing now.",
     "tags": [
       "biotech",
@@ -1669,7 +1940,7 @@
       "biotech",
       "hiring"
     ],
-    "isNewToday": true,
+    "isNewToday": false,
     "importanceScore": 60,
     "importanceSignals": [
       "very recent",
@@ -1679,31 +1950,142 @@
     "isFeatured": false
   },
   {
-    "id": "cdfc09fa378d37b1",
-    "title": "Why This VC Plans His Exit Before He Even Invests",
-    "url": "https://news.crunchbase.com/venture/navigate-ventures-ivan-nikkhoo-strategy-growth-rounds-interview",
-    "canonicalUrl": "https://news.crunchbase.com/venture/navigate-ventures-ivan-nikkhoo-strategy-growth-rounds-interview",
-    "imageUrl": "https://news.crunchbase.com/wp-content/uploads/Money_Plane.jpg",
-    "imageSource": "publisher",
-    "source": "crunchbase",
-    "publicationName": "Crunchbase News",
+    "id": "ef5ee0c518dcf421",
+    "title": "Extracellular matrix regulates lineage plasticity in prostate cancer through YAP/TEAD.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43204699",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43204699",
+    "source": "pubmed",
+    "publicationName": "Science (New York, N.Y.)",
+    "journalName": "Science (New York, N.Y.)",
     "publishedAt": "2026-12-17T00:00:00.000Z",
-    "fetchedAt": "2026-12-17T18:10:10.199Z",
-    "snippet": "",
+    "fetchedAt": "2026-12-18T17:54:48.395Z",
+    "snippet": "Treatment-related neuroendocrine prostate cancer (NEPC) is an increasingly frequent mechanism of resistance to androgen receptor (AR) pathway inhibition in prostate adenocarcinoma (PRAD). We identify extracellular matrix-integrin-YAP1/TEAD signaling as a critical brake on this lineage transition. Loss of integrin signaling activates LATS1/2, suppresses YAP1...",
     "tags": [
-      "funding",
-      "startups"
+      "research",
+      "pubmed",
+      "Computational oncology",
+      "computational biology",
+      "oncology"
     ],
     "topicBuckets": [
-      "funding"
+      "computational biology",
+      "oncology"
     ],
-    "isNewToday": true,
-    "importanceScore": 52,
+    "isNewToday": false,
+    "importanceScore": 82,
     "importanceSignals": [
       "very recent",
+      "priority topic: computational biology, oncology",
+      "high-signal source",
+      "rich summary",
       "rich metadata"
     ],
-    "isFeatured": false
+    "isFeatured": true
+  },
+  {
+    "id": "b0a6324b48019259",
+    "title": "PETIL: Predicting Expansion of Tumor Infiltrating Lymphocytes for the adoptive cell immunotherapy in bladder cancers.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43204631",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43204631",
+    "source": "pubmed",
+    "publicationName": "PLoS computational biology",
+    "journalName": "PLoS computational biology",
+    "publishedAt": "2026-12-17T00:00:00.000Z",
+    "fetchedAt": "2026-12-18T17:54:48.395Z",
+    "snippet": "Adoptive cell therapy (ACT) with tumor-infiltrating lymphocytes (TIL) is a form of personalized immunotherapy that requires ex vivo expansion of autologous TILs and their reinfusion back into the patient. Predicting TIL expansion at the time of diagnosis may improve selection of patients that can benefit from ACT-TIL. It can also prevent high treatment-rela...",
+    "tags": [
+      "research",
+      "pubmed",
+      "Computational oncology",
+      "computational biology",
+      "oncology",
+      "immunotherapy"
+    ],
+    "topicBuckets": [
+      "computational biology",
+      "oncology",
+      "gene therapy"
+    ],
+    "isNewToday": false,
+    "importanceScore": 92,
+    "importanceSignals": [
+      "very recent",
+      "priority topic: computational biology, oncology",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
+    "isFeatured": true
+  },
+  {
+    "id": "b02ee5645b72fc8f",
+    "title": "Akkermansia muciniphila extracellular vesicles suppress immune exclusion by disrupting the extracellular matrix via the glycolysis-Piezo1 axis.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43205815",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43205815",
+    "source": "pubmed",
+    "publicationName": "Cancer letters",
+    "journalName": "Cancer letters",
+    "publishedAt": "2026-12-17T00:00:00.000Z",
+    "fetchedAt": "2026-12-18T17:54:48.395Z",
+    "snippet": "Cancer-associated fibroblasts (CAFs) orchestrate the tumoral extracellular matrix and immunosuppression. However, the role of Akkermansia muciniphila (Akk) in targeting CAFs to boost anti-tumor immunity remains undefined. Here, we assessed the potential of Akk-derived extracellular vesicles (Akk EVs) in overcoming CAF-driven immune evasion. Through single-c...",
+    "tags": [
+      "research",
+      "pubmed",
+      "Single-cell TME",
+      "single-cell",
+      "tumor microenvironment"
+    ],
+    "topicBuckets": [
+      "single-cell",
+      "oncology",
+      "immunology",
+      "ai"
+    ],
+    "isNewToday": false,
+    "importanceScore": 82,
+    "importanceSignals": [
+      "very recent",
+      "priority topic: oncology, ai",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
+    "isFeatured": true
+  },
+  {
+    "id": "202f41a9eee683f7",
+    "title": "CD56 identifies a cytotoxic MAIT cell state with enhanced metabolic fitness and antitumor activity against liver cancer.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43203842",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43203842",
+    "source": "pubmed",
+    "publicationName": "Cancer immunology research",
+    "journalName": "Cancer immunology research",
+    "publishedAt": "2026-12-17T00:00:00.000Z",
+    "fetchedAt": "2026-12-18T17:54:48.395Z",
+    "snippet": "Liver cancer progression is driven in part by immune dysfunction within the tumor microenvironment (TME). Mucosal-associated invariant T (MAIT) cells are abundant innate-like T cells enriched in the liver, yet their functional states in tumors remain poorly defined. Here, we identify CD56 as a marker that delineates a cytotoxic MAIT cell state with enhanced...",
+    "tags": [
+      "research",
+      "pubmed",
+      "Single-cell TME",
+      "single-cell",
+      "tumor microenvironment"
+    ],
+    "topicBuckets": [
+      "single-cell",
+      "oncology",
+      "immunology",
+      "ai"
+    ],
+    "isNewToday": false,
+    "importanceScore": 82,
+    "importanceSignals": [
+      "very recent",
+      "priority topic: oncology, ai",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
+    "isFeatured": true
   },
   {
     "id": "63407ec99a345942",
@@ -1714,7 +2096,7 @@
     "publicationName": "Molecular therapy. Oncology",
     "journalName": "Molecular therapy. Oncology",
     "publishedAt": "2026-12-17T00:00:00.000Z",
-    "fetchedAt": "2026-12-17T18:05:59.575Z",
+    "fetchedAt": "2026-12-18T17:54:48.395Z",
     "snippet": "Complete surgical resection remains central to curative treatment of colorectal liver metastases (CRLM); however, up to 50%-60% of patients undergoing liver resection subsequently recur within 5 years. Moreover, whether ischemia/reperfusion (I/R)-induced alterations in regulatory T cells (Tregs) contribute to subsequent tumor metastatic growth has not yet b...",
     "tags": [
       "research",
@@ -1729,7 +2111,7 @@
       "immunology",
       "ai"
     ],
-    "isNewToday": true,
+    "isNewToday": false,
     "importanceScore": 82,
     "importanceSignals": [
       "very recent",
@@ -1741,34 +2123,34 @@
     "isFeatured": true
   },
   {
-    "id": "56f5f500606f7860",
-    "title": "Tumor-infiltrating regulatory T cells: heterogeneity, adaptation, and therapeutic resistance.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43199297",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43199297",
+    "id": "8236f610112e8dae",
+    "title": "Crohn's disease.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43206460",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43206460",
     "source": "pubmed",
-    "publicationName": "Trends in cancer",
-    "journalName": "Trends in cancer",
+    "publicationName": "Nature reviews. Disease primers",
+    "journalName": "Nature reviews. Disease primers",
     "publishedAt": "2026-12-17T00:00:00.000Z",
-    "fetchedAt": "2026-12-17T18:05:59.575Z",
-    "snippet": "Regulatory T cells (Tregs) maintain immune tolerance, but within tumors, they can become dominant suppressors that dampen antitumor immunity and therapeutic responses. Recent single-cell, spatial, and functional studies have reframed tumor-infiltrating Tregs (TI-Tregs) as diverse, adaptive populations rather than as a uniform forkhead box P3lineage. Here, w...",
+    "fetchedAt": "2026-12-18T17:54:48.395Z",
+    "snippet": "Crohn's disease is a chronic, relapsing-remitting inflammatory bowel disease characterized by segmental, transmural inflammation that can affect any part of the gastrointestinal tract and lead to progressive bowel damage, disability and impaired quality of life. Its global burden continues to increase, driven by rising incidence in newly industrialized regi...",
     "tags": [
       "research",
       "pubmed",
-      "Single-cell TME",
-      "single-cell",
-      "tumor microenvironment"
+      "Gene therapy inflammation",
+      "gene therapy",
+      "mRNA delivery",
+      "inflammation"
     ],
     "topicBuckets": [
-      "single-cell",
-      "oncology",
+      "gene therapy",
       "immunology",
       "ai"
     ],
-    "isNewToday": true,
+    "isNewToday": false,
     "importanceScore": 82,
     "importanceSignals": [
       "very recent",
-      "priority topic: oncology, ai",
+      "priority topic: gene therapy, ai",
       "high-signal source",
       "rich summary",
       "rich metadata"
@@ -1776,571 +2158,16 @@
     "isFeatured": true
   },
   {
-    "id": "81493fe52afd86d9",
-    "title": "Early Recurrence of Poorly Differentiated Primary Cardiac Synovial Sarcoma After Resection and Complete Chemotherapy Response.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43203181",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43203181",
+    "id": "84360da2155a472d",
+    "title": "Gingival fibroblast states and inflammatory programs in periodontitis: a cross-cohort single-cell study.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43205572",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43205572",
     "source": "pubmed",
-    "publicationName": "JACC. Case reports",
-    "journalName": "JACC. Case reports",
+    "publicationName": "Journal of dentistry",
+    "journalName": "Journal of dentistry",
     "publishedAt": "2026-12-17T00:00:00.000Z",
-    "fetchedAt": "2026-12-17T18:05:59.575Z",
-    "snippet": "Primary cardiac synovial sarcoma (PCSS) is exceptionally rare and aggressive, and the optimal postoperative treatment strategy remains unclear. A 40-year-old male with abdominal distension and lower-extremity edema had an intrapericardial mass with massive pericardial effusion. Complete resection with right heart reconstruction was performed, confirming poo...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Biomarkers in oncology",
-      "biomarker",
-      "patient stratification",
-      "oncology"
-    ],
-    "topicBuckets": [
-      "translational medicine",
-      "oncology",
-      "ai"
-    ],
-    "isNewToday": true,
-    "importanceScore": 92,
-    "importanceSignals": [
-      "very recent",
-      "priority topic: translational medicine, oncology",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
-  },
-  {
-    "id": "8be3fcfc0ea323e2",
-    "title": "Duration of Exposure to Intraoperative Temperature Nadir is Associated With Postoperative Complications After Gynecologic Oncology Surgery.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43203169",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43203169",
-    "source": "pubmed",
-    "publicationName": "Journal of perianesthesia nursing : official journal of the American Society of PeriAnesthesia Nurses",
-    "journalName": "Journal of perianesthesia nursing : official journal of the American Society of PeriAnesthesia Nurses",
-    "publishedAt": "2026-12-17T00:00:00.000Z",
-    "fetchedAt": "2026-12-17T18:05:59.575Z",
-    "snippet": "To investigate the relationship between intraoperative thermal exposure metrics and 30-day postoperative complications in patients undergoing gynecologic oncology surgery, with a focus on identifying the most predictive temperature parameter beyond the conventional hypothermia threshold. A single-center retrospective cohort study. We analyzed data from 336....",
-    "tags": [
-      "research",
-      "pubmed",
-      "Biomarkers in oncology",
-      "biomarker",
-      "patient stratification",
-      "oncology"
-    ],
-    "topicBuckets": [
-      "translational medicine",
-      "oncology"
-    ],
-    "isNewToday": true,
-    "importanceScore": 82,
-    "importanceSignals": [
-      "very recent",
-      "priority topic: translational medicine, oncology",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
-  },
-  {
-    "id": "5f97c530d03f3ee2",
-    "title": "Clinical management of individuals with low-grade, epilepsy-associated brain tumors: Expert opinions from a joint task force of the ILAE and the European Reference Network EpiCARE.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43203125",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43203125",
-    "source": "pubmed",
-    "publicationName": "Epilepsia",
-    "journalName": "Epilepsia",
-    "publishedAt": "2026-12-17T00:00:00.000Z",
-    "fetchedAt": "2026-12-17T18:05:59.575Z",
-    "snippet": "Low-grade epilepsy-associated brain tumors (LEAT) are the second most prevalent pathology in drug-resistant focal epilepsy in both pediatric and adult populations. Approximately 80% of LEAT are located in the temporal lobe, often involving mesial temporal structures such as the hippocampus. Approximately 80% of patients with LEAT are seizure-free at 1 year,...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Biomarkers in oncology",
-      "biomarker",
-      "patient stratification",
-      "oncology"
-    ],
-    "topicBuckets": [
-      "translational medicine",
-      "oncology",
-      "ai"
-    ],
-    "isNewToday": true,
-    "importanceScore": 92,
-    "importanceSignals": [
-      "very recent",
-      "priority topic: translational medicine, oncology",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
-  },
-  {
-    "id": "80617cc6fa5e00c1",
-    "title": "Dynamics of HPV and DNA methylation in urine for detection of cervical precancer and cancer.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43202939",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43202939",
-    "source": "pubmed",
-    "publicationName": "Journal of clinical microbiology",
-    "journalName": "Journal of clinical microbiology",
-    "publishedAt": "2026-12-17T00:00:00.000Z",
-    "fetchedAt": "2026-12-17T18:05:59.575Z",
-    "snippet": "Human papillomavirus (HPV) detection followed by methylation-based triage holds promise for cervical cancer screening, particularly in self-sampling, such as urine-based sampling. This study investigated reproducibility over time and variability of HPV and DNA methylation detection in at-home collected urine. Participants collected regular-void urine (RVU)....",
-    "tags": [
-      "research",
-      "pubmed",
-      "Biomarkers in oncology",
-      "biomarker",
-      "patient stratification",
-      "oncology"
-    ],
-    "topicBuckets": [
-      "translational medicine",
-      "oncology"
-    ],
-    "isNewToday": true,
-    "importanceScore": 82,
-    "importanceSignals": [
-      "very recent",
-      "priority topic: translational medicine, oncology",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
-  },
-  {
-    "id": "bc248ac2aed8553b",
-    "title": "Circulating tumor DNA in bladder cancer: current evidence, clinical utility, and future applications: an Italian Society of Urology perspective.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43202470",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43202470",
-    "source": "pubmed",
-    "publicationName": "Minerva urology and nephrology",
-    "journalName": "Minerva urology and nephrology",
-    "publishedAt": "2026-12-17T00:00:00.000Z",
-    "fetchedAt": "2026-12-17T18:05:59.575Z",
-    "snippet": "Circulating tumor DNA (ctDNA) can detect molecular residual disease after radical cystectomy and is among the strongest prognostic biomarkers in localized bladder cancer. However, ctDNA testing encompasses analytically distinct tumor-informed and tumor-uninformed approaches, and its clinical meaning depends on the assay, disease setting, sampling schedule,....",
-    "tags": [
-      "research",
-      "pubmed",
-      "Biomarkers in oncology",
-      "biomarker",
-      "patient stratification",
-      "oncology"
-    ],
-    "topicBuckets": [
-      "translational medicine",
-      "oncology"
-    ],
-    "isNewToday": true,
-    "importanceScore": 82,
-    "importanceSignals": [
-      "very recent",
-      "priority topic: translational medicine, oncology",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
-  },
-  {
-    "id": "4e7b924b11a86daf",
-    "title": "Limitations of p16 as a Surrogate Marker for HPV in Sinonasal Squamous Cell Carcinoma.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43202443",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43202443",
-    "source": "pubmed",
-    "publicationName": "International forum of allergy & rhinology",
-    "journalName": "International forum of allergy & rhinology",
-    "publishedAt": "2026-12-17T00:00:00.000Z",
-    "fetchedAt": "2026-12-17T18:05:59.575Z",
-    "snippet": "This study evaluated the concordance between p16 immunohistochemistry (IHC) and high-risk human papillomavirus E6/E7 mRNA in situ hybridization (HR HPV RNA ISH) in SNSCC and examined the prognostic implications of each biomarker. A single-institution retrospective cohort study of 75 patients with histologically confirmed SNSCC diagnosed between 2010 and 202...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Biomarkers in oncology",
-      "biomarker",
-      "patient stratification",
-      "oncology"
-    ],
-    "topicBuckets": [
-      "translational medicine",
-      "oncology"
-    ],
-    "isNewToday": true,
-    "importanceScore": 82,
-    "importanceSignals": [
-      "very recent",
-      "priority topic: translational medicine, oncology",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
-  },
-  {
-    "id": "a8d76322ee5eda59",
-    "title": "Xenon stock jumps 25% as lead asset wins in depression, despite high dropout rate",
-    "url": "https://www.biospace.com/drug-development/xenon-stock-jumps-25-as-lead-asset-wins-in-depression-despite-high-dropout-rate",
-    "canonicalUrl": "https://www.biospace.com/drug-development/xenon-stock-jumps-25-as-lead-asset-wins-in-depression-despite-high-dropout-rate",
-    "source": "biospace",
-    "publicationName": "BioSpace",
-    "publishedAt": "2026-12-16T16:23:35.000Z",
-    "fetchedAt": "2026-12-17T18:05:59.030Z",
-    "snippet": "As it awaits an approval decision for azetukalner in epilepsy, Xenon Pharmaceuticals has scored a late-stage trial victory for the drug candidate in major depressive disorder, though 20% of patients discontinued treatment.",
-    "tags": [
-      "biotech",
-      "industry"
-    ],
-    "topicBuckets": [
-      "ai",
-      "biotech"
-    ],
-    "isNewToday": false,
-    "importanceScore": 70,
-    "importanceSignals": [
-      "very recent",
-      "priority topic: ai",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": false
-  },
-  {
-    "id": "281165e234b72c31",
-    "title": "Kyverna’s CAR T gets quick FDA review, sparking hope for autoimmune cell therapy",
-    "url": "https://www.biospace.com/fda/kyvernas-car-t-gets-quick-fda-review-sparking-hope-for-autoimmune-cell-therapy",
-    "canonicalUrl": "https://www.biospace.com/fda/kyvernas-car-t-gets-quick-fda-review-sparking-hope-for-autoimmune-cell-therapy",
-    "source": "biospace",
-    "publicationName": "BioSpace",
-    "publishedAt": "2026-12-16T15:37:08.000Z",
-    "fetchedAt": "2026-12-17T18:05:59.030Z",
-    "snippet": "The CAR T cell therapy space has had a tough year, with Novartis, Bristol Myers Squibb and Cabaletta Bio reporting deaths in clinical trials for autoimmune disorders. But the FDA is now reviewing a similar treatment by Kyverna Therapeutics for stiff person syndrome.",
-    "tags": [
-      "biotech",
-      "industry"
-    ],
-    "topicBuckets": [
-      "biotech",
-      "gene therapy",
-      "translational medicine",
-      "immunology"
-    ],
-    "isNewToday": false,
-    "importanceScore": 80,
-    "importanceSignals": [
-      "very recent",
-      "priority topic: gene therapy, translational medicine",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
-  },
-  {
-    "id": "b0f96c3c5468c7c3",
-    "title": "FDA rejects Praxis’ epilepsy drug as analysts eye larger essential tremor opportunity",
-    "url": "https://www.biospace.com/fda/fda-rejects-praxis-epilepsy-drug-as-analysts-eye-larger-essential-tremor-opportunity",
-    "canonicalUrl": "https://www.biospace.com/fda/fda-rejects-praxis-epilepsy-drug-as-analysts-eye-larger-essential-tremor-opportunity",
-    "source": "biospace",
-    "publicationName": "BioSpace",
-    "publishedAt": "2026-12-16T14:46:26.000Z",
-    "fetchedAt": "2026-12-17T18:05:59.030Z",
-    "snippet": "In its complete response letter, the FDA indicated that the rejection of relutrigine was due to study design and analysis issues. Analysts largely shrugged off the setback, however, with an eye toward the January decision for another Praxis candidate in essential tremor.",
-    "tags": [
-      "biotech",
-      "industry"
-    ],
-    "topicBuckets": [
-      "biotech"
-    ],
-    "isNewToday": false,
-    "importanceScore": 60,
-    "importanceSignals": [
-      "very recent",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": false
-  },
-  {
-    "id": "cd641452752bda97",
-    "title": "Bayer pads cardio pipeline with China’s Ribo in $1B-plus deal after Sunharbo nod",
-    "url": "https://www.biospace.com/deals/bayer-pads-cardio-pipeline-with-chinas-ribo-in-1b-plus-deal-after-sunharbo-nod",
-    "canonicalUrl": "https://www.biospace.com/deals/bayer-pads-cardio-pipeline-with-chinas-ribo-in-1b-plus-deal-after-sunharbo-nod",
-    "source": "biospace",
-    "publicationName": "BioSpace",
-    "publishedAt": "2026-12-16T13:39:08.000Z",
-    "fetchedAt": "2026-12-17T18:05:59.030Z",
-    "snippet": "The deal is the second this month for Ribo, the Kunshan City, China-based biotech, after inking a licensing partnership with Sobi last week that could top $4.4 billion.",
-    "tags": [
-      "biotech",
-      "industry"
-    ],
-    "topicBuckets": [
-      "biotech"
-    ],
-    "isNewToday": false,
-    "importanceScore": 54,
-    "importanceSignals": [
-      "very recent",
-      "rich metadata"
-    ],
-    "isFeatured": false
-  },
-  {
-    "id": "d07845963e7edc6d",
-    "title": "2026 IPO stock tracker: How newly public biotechs are performing",
-    "url": "https://www.biospace.com/business/2026-ipo-stock-tracker-how-biotechs-new-to-public-markets-are-performing",
-    "canonicalUrl": "https://www.biospace.com/business/2026-ipo-stock-tracker-how-biotechs-new-to-public-markets-are-performing",
-    "source": "biospace",
-    "publicationName": "BioSpace",
-    "publishedAt": "2026-12-16T12:22:00.000Z",
-    "fetchedAt": "2026-12-17T18:05:59.030Z",
-    "snippet": "BioSpace is launching an IPO dashboard to help the industry keep tabs on U.S. biotechs that have taken the public plunge in 2026.",
-    "tags": [
-      "biotech",
-      "industry"
-    ],
-    "topicBuckets": [
-      "biotech",
-      "funding"
-    ],
-    "isNewToday": false,
-    "importanceScore": 54,
-    "importanceSignals": [
-      "very recent",
-      "rich metadata"
-    ],
-    "isFeatured": false
-  },
-  {
-    "id": "48210ed8c232674c",
-    "title": "AstraZeneca picks up Rhythm, BMS’ ‘stunning’ stroke failure, Marbán out at Capricor",
-    "url": "https://www.biospace.com/business/astrazeneca-picks-up-rhythm-bms-stunning-stroke-failure-marban-out-at-capricor",
-    "canonicalUrl": "https://www.biospace.com/business/astrazeneca-picks-up-rhythm-bms-stunning-stroke-failure-marban-out-at-capricor",
-    "source": "biospace",
-    "publicationName": "BioSpace",
-    "publishedAt": "2026-12-16T10:16:34.000Z",
-    "fetchedAt": "2026-12-17T18:05:59.030Z",
-    "snippet": "AstraZeneca is spending more than $10 billion to purchase Rhythm Pharmaceuticals; Bristol Myers Squibb’s next-gen blood thinner milvexian fails in stroke, challenging the pharma’s plan for weathering impending patent cliffs; the annual ASH conference brings news from Eli Lilly, Beam, J&J and more; and CEOs depart Capr...",
-    "tags": [
-      "biotech",
-      "industry"
-    ],
-    "topicBuckets": [
-      "ai",
-      "biotech"
-    ],
-    "isNewToday": false,
-    "importanceScore": 70,
-    "importanceSignals": [
-      "very recent",
-      "priority topic: ai",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": false
-  },
-  {
-    "id": "0e4f6e28bb4aa6b9",
-    "title": "5 China storylines that highlight biopharma’s shifting global landscape in 2026",
-    "url": "https://www.biospace.com/business/5-china-storylines-that-highlight-biopharmas-shifting-global-landscape-in-2026",
-    "canonicalUrl": "https://www.biospace.com/business/5-china-storylines-that-highlight-biopharmas-shifting-global-landscape-in-2026",
-    "source": "biospace",
-    "publicationName": "BioSpace",
-    "publishedAt": "2026-12-16T05:20:00.000Z",
-    "fetchedAt": "2026-12-17T18:05:59.030Z",
-    "snippet": "From the FDA rejection of a cancer drug from a Chinese biotech that could be the next backbone of oncology treatments to a surge in partnership deals in the region, China was a main driver of conversations across the drug development space this year.",
-    "tags": [
-      "biotech",
-      "industry"
-    ],
-    "topicBuckets": [
-      "ai",
-      "biotech",
-      "oncology"
-    ],
-    "isNewToday": false,
-    "importanceScore": 80,
-    "importanceSignals": [
-      "very recent",
-      "priority topic: ai, oncology",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": false
-  },
-  {
-    "id": "8d9832295e220f7f",
-    "title": "Novartis’ shares are up 8% after a brutal year. What gives?",
-    "url": "https://www.biospace.com/business/novartis-shares-are-up-8-after-a-brutal-year-what-gives",
-    "canonicalUrl": "https://www.biospace.com/business/novartis-shares-are-up-8-after-a-brutal-year-what-gives",
-    "source": "biospace",
-    "publicationName": "BioSpace",
-    "publishedAt": "2026-12-16T05:01:00.000Z",
-    "fetchedAt": "2026-12-17T18:05:59.030Z",
-    "snippet": "Multiple Phase 3 clinical trial failures and concerning safety flags for two complex therapies have rocked Novartis this year. And yet, the Swiss pharma, under Vas Narasimhan, is one of the industry’s best performing stocks of the year, analysts say.",
-    "tags": [
-      "biotech",
-      "industry"
-    ],
-    "topicBuckets": [
-      "ai",
-      "biotech",
-      "translational medicine"
-    ],
-    "isNewToday": false,
-    "importanceScore": 80,
-    "importanceSignals": [
-      "very recent",
-      "priority topic: ai, translational medicine",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": false
-  },
-  {
-    "id": "1bfc860858181a6f",
-    "title": "Opinion: What leadership doesn’t say still gets heard",
-    "url": "https://www.biospace.com/career-advice/opinion-what-leadership-doesnt-say-still-gets-heard",
-    "canonicalUrl": "https://www.biospace.com/career-advice/opinion-what-leadership-doesnt-say-still-gets-heard",
-    "source": "biospace",
-    "publicationName": "BioSpace",
-    "publishedAt": "2026-12-16T05:00:00.000Z",
-    "fetchedAt": "2026-12-17T18:05:59.030Z",
-    "snippet": "Employees make decisions based on what leaders leave unsaid. Executive coach Angela Justice explains how to evaluate the signals you’re picking up at work and what leaders can communicate when they can’t share everything.",
-    "tags": [
-      "biotech",
-      "industry"
-    ],
-    "topicBuckets": [
-      "ai",
-      "biotech"
-    ],
-    "isNewToday": false,
-    "importanceScore": 70,
-    "importanceSignals": [
-      "very recent",
-      "priority topic: ai",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": false
-  },
-  {
-    "id": "22ccad6efae44f45",
-    "title": "Ecological determinants of disease and immunity in myelodysplastic syndromes.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43199578",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43199578",
-    "source": "pubmed",
-    "publicationName": "Nature",
-    "journalName": "Nature",
-    "publishedAt": "2026-12-16T00:00:00.000Z",
-    "fetchedAt": "2026-12-17T18:05:59.575Z",
-    "snippet": "Myelodysplastic syndromes (MDS) are clonal haematopoietic malignancies characterized by ineffective haematopoiesis, dysplastic morphology and risk of progression to acute myeloid leukaemia. Genomic alterations intrinsic to malignant MDS disease-initiating cells have been well characterized. However, molecular assessments of the bone marrow in situ have been...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Computational oncology",
-      "computational biology",
-      "oncology"
-    ],
-    "topicBuckets": [
-      "computational biology",
-      "oncology"
-    ],
-    "isNewToday": false,
-    "importanceScore": 82,
-    "importanceSignals": [
-      "very recent",
-      "priority topic: computational biology, oncology",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
-  },
-  {
-    "id": "c6cae6f61788c84a",
-    "title": "Genomic and Transcriptomic Analyses Reveal Site-Specific and Shared Alterations in Extranodal Marginal Zone Lymphoma.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43194682",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43194682",
-    "source": "pubmed",
-    "publicationName": "American journal of hematology",
-    "journalName": "American journal of hematology",
-    "publishedAt": "2026-12-16T00:00:00.000Z",
-    "fetchedAt": "2026-12-17T18:05:59.575Z",
-    "snippet": "Extranodal marginal zone lymphoma (EMZL) of mucosa-associated lymphoid tissue (MALT) is the most common subtype of MZL. The genomic landscape of EMZL has been mostly evaluated by targeted DNA sequencing with limited transcriptomic data. To address this gap, we accrued a cohort of 175 patients with pretreatment EMZL tumors involving 17 anatomic locations as....",
-    "tags": [
-      "research",
-      "pubmed",
-      "Computational oncology",
-      "computational biology",
-      "oncology"
-    ],
-    "topicBuckets": [
-      "computational biology",
-      "oncology"
-    ],
-    "isNewToday": false,
-    "importanceScore": 82,
-    "importanceSignals": [
-      "very recent",
-      "priority topic: computational biology, oncology",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
-  },
-  {
-    "id": "a1577ec9be8630e8",
-    "title": "Identifying Treatment Related Signatures In Glioblastoma Using KaleidoCell.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43199797",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43199797",
-    "source": "pubmed",
-    "publicationName": "Bioinformatics (Oxford, England)",
-    "journalName": "Bioinformatics (Oxford, England)",
-    "publishedAt": "2026-12-16T00:00:00.000Z",
-    "fetchedAt": "2026-12-17T18:05:59.575Z",
-    "snippet": "Gene expression signatures are central to characterizing cell identities, cell states and responses to treatment in single-cell RNA-seq data. Of particular interest are signatures that recur across patients, as these capture shared biology rather than patient-specific variation. Here, we present kaleidoCell, a GPU-accelerated Python framework for consensus....",
-    "tags": [
-      "research",
-      "pubmed",
-      "Single-cell TME",
-      "single-cell",
-      "tumor microenvironment"
-    ],
-    "topicBuckets": [
-      "single-cell",
-      "oncology",
-      "immunology"
-    ],
-    "isNewToday": false,
-    "importanceScore": 72,
-    "importanceSignals": [
-      "very recent",
-      "priority topic: oncology",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
-  },
-  {
-    "id": "40442c5488055d88",
-    "title": "Single-cell transcriptomics of peripheral blood mononuclear cells in colchicine treated patients with familial Mediterranean fever.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43199377",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43199377",
-    "source": "pubmed",
-    "publicationName": "Rheumatology (Oxford, England)",
-    "journalName": "Rheumatology (Oxford, England)",
-    "publishedAt": "2026-12-16T00:00:00.000Z",
-    "fetchedAt": "2026-12-17T18:05:59.575Z",
-    "snippet": "To characterize single-cell transcriptional signatures of circulating myeloid and lymphoid populations in colchicine-treated Familial Mediterranean Fever (FMF) patients compared to healthy controls (HC) and to identify pathways that remain altered despite treatment. PBMCs from colchicine-treated FMF patients (n&#x2009;=&#x2009;10, 7 colchicine-responsive an...",
+    "fetchedAt": "2026-12-18T17:54:48.395Z",
+    "snippet": "Periodontal treatment removes the subgingival biofilm, yet disease often recurs at previously affected sites. Whether the increased representation of inflammatory fibroblast subsets in periodontitis reflects altered cellular composition or transcriptional reprogramming of pre-existing fibroblasts remains unresolved. Using two single-cell transcriptomic coho...",
     "tags": [
       "research",
       "pubmed",
@@ -2354,11 +2181,10 @@
       "gene therapy",
       "immunology",
       "ai",
-      "computational biology",
       "single-cell"
     ],
     "isNewToday": false,
-    "importanceScore": 92,
+    "importanceScore": 82,
     "importanceSignals": [
       "very recent",
       "priority topic: gene therapy, ai",
@@ -2369,16 +2195,16 @@
     "isFeatured": true
   },
   {
-    "id": "9898c966c6a17381",
-    "title": "Muscleblind-Like Protein 2 Contributes to Cardiac Hypertrophy and Inflammation Through Stabilization of Cox2 mRNA.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43198648",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43198648",
+    "id": "4b16666b424bd8a0",
+    "title": "Cell-Competition Toxicology: Xenobiotic-Induced Fitness Mosaics, Loser-Cell Elimination, and Clonal Tissue Remodeling.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43205446",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43205446",
     "source": "pubmed",
-    "publicationName": "European journal of pharmacology",
-    "journalName": "European journal of pharmacology",
-    "publishedAt": "2026-12-16T00:00:00.000Z",
-    "fetchedAt": "2026-12-17T18:05:59.575Z",
-    "snippet": "Cardiac hypertrophy is a major pathological feature of cardiovascular diseases, and elucidating its underlying molecular mechanisms is of considerable clinical importance. This study aimed to investigate the role of the RNA-binding protein (RBP) muscleblind-like protein 2 (MBNL2) in cardiac hypertrophy and elucidate its underlying molecular mechanisms. In v...",
+    "publicationName": "Journal of applied toxicology : JAT",
+    "journalName": "Journal of applied toxicology : JAT",
+    "publishedAt": "2026-12-17T00:00:00.000Z",
+    "fetchedAt": "2026-12-18T17:54:48.395Z",
+    "snippet": "Conventional toxicology often measures average injury across cell populations, potentially overlooking differences in internal dose, damage, and regenerative capacity among neighboring cells. Cell competition is a context-dependent, relative-fitness process in which less-fit cells are eliminated or displaced while fitter cells persist or expand. This review...",
     "tags": [
       "research",
       "pubmed",
@@ -2391,7 +2217,7 @@
       "gene therapy",
       "immunology",
       "ai",
-      "translational medicine"
+      "computational biology"
     ],
     "isNewToday": false,
     "importanceScore": 92,
@@ -2405,51 +2231,16 @@
     "isFeatured": true
   },
   {
-    "id": "5cb9f0875990a494",
-    "title": "Beyond dermatomyositis: The expanding clinical and biological Spectrum of anti-MDA5 syndrome.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43198628",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43198628",
+    "id": "3db45ab2e5fdfb7d",
+    "title": "Protective Effects of Betanin Against Acute Cyclophosphamide-induced Peripheral Neurotoxicity: Modulation of Oxidative Stress, Neuroinflammation, and ER Stress.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43203311",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43203311",
     "source": "pubmed",
-    "publicationName": "Autoimmunity reviews",
-    "journalName": "Autoimmunity reviews",
-    "publishedAt": "2026-12-16T00:00:00.000Z",
-    "fetchedAt": "2026-12-17T18:05:59.575Z",
-    "snippet": "Anti-melanoma differentiation-associated gene 5 (anti-MDA5) autoantibodies identify a rare, complex, and potentially life-threatening systemic autoimmune disease conventionally classified as a subset of dermatomyositis. However, evolving biological and clinical evidence challenges this traditional paradigm. This review comprehensively synthesizes the latest...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Gene therapy inflammation",
-      "gene therapy",
-      "mRNA delivery",
-      "inflammation"
-    ],
-    "topicBuckets": [
-      "gene therapy",
-      "immunology",
-      "translational medicine"
-    ],
-    "isNewToday": false,
-    "importanceScore": 82,
-    "importanceSignals": [
-      "very recent",
-      "priority topic: gene therapy, translational medicine",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
-  },
-  {
-    "id": "62341610335ea45b",
-    "title": "GALNT3-deletion suppresses inflammation-associated fibrosis to ameliorate chronic kidney disease.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43197102",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43197102",
-    "source": "pubmed",
-    "publicationName": "Molecular biology reports",
-    "journalName": "Molecular biology reports",
-    "publishedAt": "2026-12-16T00:00:00.000Z",
-    "fetchedAt": "2026-12-17T18:05:59.575Z",
-    "snippet": "Chronic kidney disease (CKD) accompanied by severe complications greatly impairs patients' quality of life worldwide, and effective therapeutic strategies are limited due to unclear pathogenic mechanisms. Polypeptide N-acetylgalactosaminyltransferase-3 (GALNT3) participates in kidney injury, yet its role in CKD progression remains unreported. A 0.2% adenine...",
+    "publicationName": "Neurotoxicity research",
+    "journalName": "Neurotoxicity research",
+    "publishedAt": "2026-12-17T00:00:00.000Z",
+    "fetchedAt": "2026-12-18T17:54:48.395Z",
+    "snippet": "This study aimed to investigate the potential neuroprotective effects of betanin (BET) against acute cyclophosphamide (CYC)-induced peripheral neuropathy by evaluating behavioral, biochemical, molecular, and histological alterations in sciatic nerve tissue. Twenty-eight Wistar rats were randomly divided into four groups: Control, BET (100&#xa0;mg/kg/day, or...",
     "tags": [
       "research",
       "pubmed",
@@ -2475,123 +2266,16 @@
     "isFeatured": true
   },
   {
-    "id": "42bf2222905286fc",
-    "title": "WASp activity in macrophages prevents mechano-induced inflammation by protecting the nuclear envelope.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43196692",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43196692",
+    "id": "b9fac5e0a47d662b",
+    "title": "Tumor Organoids as Next-generation Models for Cancer Research and Personalized Medicine.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43207463",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43207463",
     "source": "pubmed",
-    "publicationName": "Journal of cell science",
-    "journalName": "Journal of cell science",
-    "publishedAt": "2026-12-16T00:00:00.000Z",
-    "fetchedAt": "2026-12-17T18:05:59.575Z",
-    "snippet": "Mutations in the immune-specific actin regulator WASp induce a proinflammatory state in myeloid cells, yet the underlying mechanisms remain poorly understood. Here, we investigated the role of WASp in regulating nuclear responses to tissue mechanical confinement in macrophages. Using microfabricated devices that mimic tissue constrictions, we found that the...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Gene therapy inflammation",
-      "gene therapy",
-      "mRNA delivery",
-      "inflammation"
-    ],
-    "topicBuckets": [
-      "gene therapy",
-      "immunology",
-      "ai"
-    ],
-    "isNewToday": false,
-    "importanceScore": 82,
-    "importanceSignals": [
-      "very recent",
-      "priority topic: gene therapy, ai",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
-  },
-  {
-    "id": "f985158658cadfcc",
-    "title": "KidneyMorph-Trust Stratifies Histology-Derived Molecular Programs Using Cross-Study Spatial Transcriptomic Evidence.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43200227",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43200227",
-    "source": "pubmed",
-    "publicationName": "Omics : a journal of integrative biology",
-    "journalName": "Omics : a journal of integrative biology",
-    "publishedAt": "2026-12-16T00:00:00.000Z",
-    "fetchedAt": "2026-12-17T18:05:59.575Z",
-    "snippet": "Histology-derived expression maps can agree with spatial transcriptomics because both distinguish the same tissue compartments. KidneyMorph-Trust tests whether molecular associations persist across specimens, within comparable tissue, beyond spatial smoothness, and in external studies. Five kidney domains provided 76 within-domain units and 150,550 paired s...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Spatial oncology",
-      "spatial transcriptomics",
-      "cancer",
-      "spatial"
-    ],
-    "topicBuckets": [
-      "spatial",
-      "oncology",
-      "computational biology",
-      "ai"
-    ],
-    "isNewToday": false,
-    "importanceScore": 92,
-    "importanceSignals": [
-      "very recent",
-      "priority topic: oncology, computational biology",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
-  },
-  {
-    "id": "27a69b21e76025df",
-    "title": "Future applications of radiomics in immuno-oncology drug development.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43199071",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43199071",
-    "source": "pubmed",
-    "publicationName": "Journal for immunotherapy of cancer",
-    "journalName": "Journal for immunotherapy of cancer",
-    "publishedAt": "2026-12-16T00:00:00.000Z",
-    "fetchedAt": "2026-12-17T18:05:59.575Z",
-    "snippet": "Immuno-oncology drug development is increasingly challenged by the need to define biologically effective doses, identify clinically meaningful biomarkers, and interpret atypical response patterns in heterogeneous trial populations. As immunotherapies expand beyond checkpoint blockade, immune-mediated tumor control has become biologically more complex than c...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Spatial oncology",
-      "spatial transcriptomics",
-      "cancer"
-    ],
-    "topicBuckets": [
-      "spatial",
-      "oncology",
-      "computational biology",
-      "translational medicine",
-      "immunology"
-    ],
-    "isNewToday": false,
-    "importanceScore": 92,
-    "importanceSignals": [
-      "very recent",
-      "priority topic: oncology, computational biology",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
-  },
-  {
-    "id": "deed1792c68872a9",
-    "title": "Bioresource-derived Guage Jiedu prescription confers coordinated therapeutic benefits in a diabetes-associated breast cancer model: an exploratory study integrating extraction standardization, network pharmacology, and multi-omics.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43197146",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43197146",
-    "source": "pubmed",
-    "publicationName": "Bioresources and bioprocessing",
-    "journalName": "Bioresources and bioprocessing",
-    "publishedAt": "2026-12-16T00:00:00.000Z",
-    "fetchedAt": "2026-12-17T18:05:59.575Z",
-    "snippet": "This study investigates the pharmacological mechanisms of Guage Jiedu Prescription (GJP), a natural bioresource, in treating breast cancer (BC) complicated with type 2 diabetes mellitus (T2DM). Mendelian randomization suggested a potential causal association between genetically proxied T2DM and BC risk. Liquid chromatography-mass spectrometry identified 50....",
+    "publicationName": "Annals of African medicine",
+    "journalName": "Annals of African medicine",
+    "publishedAt": "2026-12-17T00:00:00.000Z",
+    "fetchedAt": "2026-12-18T17:54:48.395Z",
+    "snippet": "Tumor organoids rose quickly and reshaped cancer research. Grown directly from patient tumors, these three-dimensional cultures keep the genetic layout, behavior patterns, and drug reactions of the original tissue with striking accuracy. Their ability to hold onto the chaotic mix of cell types inside a single tumor gives them sharP value in personalized tre...",
     "tags": [
       "research",
       "pubmed",
@@ -2616,49 +2300,15 @@
     "isFeatured": true
   },
   {
-    "id": "f52c381530a60336",
-    "title": "Ocular graft-versus-host disease: A comprehensive review.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43202770",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43202770",
-    "source": "pubmed",
-    "publicationName": "Indian journal of ophthalmology",
-    "journalName": "Indian journal of ophthalmology",
-    "publishedAt": "2026-12-16T00:00:00.000Z",
-    "fetchedAt": "2026-12-17T18:05:59.575Z",
-    "snippet": "Ocular graft-versus-host disease (oGvHD) is a significant complication following allogeneic hematopoietic stem cell transplantation, profoundly affecting patients' vision and quality of life. This review comprehensively addresses oGvHD, beginning with its classification into acute and chronic forms, each with distinct pathophysiological mechanisms driven by...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Biomarkers in oncology",
-      "biomarker",
-      "patient stratification",
-      "oncology"
-    ],
-    "topicBuckets": [
-      "translational medicine",
-      "oncology"
-    ],
-    "isNewToday": false,
-    "importanceScore": 82,
-    "importanceSignals": [
-      "very recent",
-      "priority topic: translational medicine, oncology",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
-  },
-  {
-    "id": "a507b1af32a33efa",
-    "title": "Patent cliff replaces COVID-19 as Pfizer’s biggest drag, with $5B hit due in 2027",
-    "url": "https://www.biospace.com/business/patent-cliff-replaces-covid-19-as-pfizers-biggest-drag-with-5b-hit-due-in-2027",
-    "canonicalUrl": "https://www.biospace.com/business/patent-cliff-replaces-covid-19-as-pfizers-biggest-drag-with-5b-hit-due-in-2027",
+    "id": "a8d76322ee5eda59",
+    "title": "Xenon stock jumps 25% as lead asset wins in depression, despite high dropout rate",
+    "url": "https://www.biospace.com/drug-development/xenon-stock-jumps-25-as-lead-asset-wins-in-depression-despite-high-dropout-rate",
+    "canonicalUrl": "https://www.biospace.com/drug-development/xenon-stock-jumps-25-as-lead-asset-wins-in-depression-despite-high-dropout-rate",
     "source": "biospace",
     "publicationName": "BioSpace",
-    "publishedAt": "2026-12-15T16:09:55.000Z",
-    "fetchedAt": "2026-12-17T18:05:59.030Z",
-    "snippet": "After years of COVID-19 product erosion, patent losses are now Pfizer’s main pressure, led by the BMS-shared blood thinner Eliquis. But CEO Albert Bourla said Pfizer is “well-positioned” to return to growth in 2029.",
+    "publishedAt": "2026-12-16T16:23:35.000Z",
+    "fetchedAt": "2026-12-18T17:54:47.798Z",
+    "snippet": "As it awaits an approval decision for azetukalner in epilepsy, Xenon Pharmaceuticals has scored a late-stage trial victory for the drug candidate in major depressive disorder, though 20% of patients discontinued treatment.",
     "tags": [
       "biotech",
       "industry"
@@ -2678,15 +2328,45 @@
     "isFeatured": false
   },
   {
-    "id": "536536151a2fff21",
-    "title": "Sanofi faced little competition in quest to buy Insmed for $41B",
-    "url": "https://www.biospace.com/business/sanofi-faced-little-competition-in-quest-to-buy-insmed-for-41b",
-    "canonicalUrl": "https://www.biospace.com/business/sanofi-faced-little-competition-in-quest-to-buy-insmed-for-41b",
+    "id": "281165e234b72c31",
+    "title": "Kyverna’s CAR T gets quick FDA review, sparking hope for autoimmune cell therapy",
+    "url": "https://www.biospace.com/fda/kyvernas-car-t-gets-quick-fda-review-sparking-hope-for-autoimmune-cell-therapy",
+    "canonicalUrl": "https://www.biospace.com/fda/kyvernas-car-t-gets-quick-fda-review-sparking-hope-for-autoimmune-cell-therapy",
     "source": "biospace",
     "publicationName": "BioSpace",
-    "publishedAt": "2026-12-15T14:34:15.000Z",
-    "fetchedAt": "2026-12-17T18:05:59.030Z",
-    "snippet": "Regulatory documents show that two other parties were looking to set up meetings with Insmed CEO William Lewis as he was courted by Sanofi, but neither was urgently seeking a deal.",
+    "publishedAt": "2026-12-16T15:37:08.000Z",
+    "fetchedAt": "2026-12-18T17:54:47.798Z",
+    "snippet": "The CAR T cell therapy space has had a tough year, with Novartis, Bristol Myers Squibb and Cabaletta Bio reporting deaths in clinical trials for autoimmune disorders. But the FDA is now reviewing a similar treatment by Kyverna Therapeutics for stiff person syndrome.",
+    "tags": [
+      "biotech",
+      "industry"
+    ],
+    "topicBuckets": [
+      "biotech",
+      "gene therapy",
+      "translational medicine",
+      "immunology"
+    ],
+    "isNewToday": false,
+    "importanceScore": 70,
+    "importanceSignals": [
+      "recent",
+      "priority topic: gene therapy, translational medicine",
+      "rich summary",
+      "rich metadata"
+    ],
+    "isFeatured": false
+  },
+  {
+    "id": "b0f96c3c5468c7c3",
+    "title": "FDA rejects Praxis’ epilepsy drug as analysts eye larger essential tremor opportunity",
+    "url": "https://www.biospace.com/fda/fda-rejects-praxis-epilepsy-drug-as-analysts-eye-larger-essential-tremor-opportunity",
+    "canonicalUrl": "https://www.biospace.com/fda/fda-rejects-praxis-epilepsy-drug-as-analysts-eye-larger-essential-tremor-opportunity",
+    "source": "biospace",
+    "publicationName": "BioSpace",
+    "publishedAt": "2026-12-16T14:46:26.000Z",
+    "fetchedAt": "2026-12-18T17:54:47.798Z",
+    "snippet": "In its complete response letter, the FDA indicated that the rejection of relutrigine was due to study design and analysis issues. Analysts largely shrugged off the setback, however, with an eye toward the January decision for another Praxis candidate in essential tremor.",
     "tags": [
       "biotech",
       "industry"
@@ -2704,22 +2384,171 @@
     "isFeatured": false
   },
   {
-    "id": "e64d8524056c5fba",
-    "title": "Targeted degradation of the mobile glycocheckpoints Siglec-7 and -9 reinvigorates T cell immunity.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43193685",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43193685",
+    "id": "cd641452752bda97",
+    "title": "Bayer pads cardio pipeline with China’s Ribo in $1B-plus deal after Sunharbo nod",
+    "url": "https://www.biospace.com/deals/bayer-pads-cardio-pipeline-with-chinas-ribo-in-1b-plus-deal-after-sunharbo-nod",
+    "canonicalUrl": "https://www.biospace.com/deals/bayer-pads-cardio-pipeline-with-chinas-ribo-in-1b-plus-deal-after-sunharbo-nod",
+    "source": "biospace",
+    "publicationName": "BioSpace",
+    "publishedAt": "2026-12-16T13:39:08.000Z",
+    "fetchedAt": "2026-12-18T17:54:47.798Z",
+    "snippet": "The deal is the second this month for Ribo, the Kunshan City, China-based biotech, after inking a licensing partnership with Sobi last week that could top $4.4 billion.",
+    "tags": [
+      "biotech",
+      "industry"
+    ],
+    "topicBuckets": [
+      "biotech"
+    ],
+    "isNewToday": false,
+    "importanceScore": 44,
+    "importanceSignals": [
+      "recent",
+      "rich metadata"
+    ],
+    "isFeatured": false
+  },
+  {
+    "id": "d07845963e7edc6d",
+    "title": "2026 IPO stock tracker: How newly public biotechs are performing",
+    "url": "https://www.biospace.com/business/2026-ipo-stock-tracker-how-biotechs-new-to-public-markets-are-performing",
+    "canonicalUrl": "https://www.biospace.com/business/2026-ipo-stock-tracker-how-biotechs-new-to-public-markets-are-performing",
+    "source": "biospace",
+    "publicationName": "BioSpace",
+    "publishedAt": "2026-12-16T12:22:00.000Z",
+    "fetchedAt": "2026-12-18T17:54:47.798Z",
+    "snippet": "BioSpace is launching an IPO dashboard to help the industry keep tabs on U.S. biotechs that have taken the public plunge in 2026.",
+    "tags": [
+      "biotech",
+      "industry"
+    ],
+    "topicBuckets": [
+      "biotech",
+      "funding"
+    ],
+    "isNewToday": false,
+    "importanceScore": 44,
+    "importanceSignals": [
+      "recent",
+      "rich metadata"
+    ],
+    "isFeatured": false
+  },
+  {
+    "id": "48210ed8c232674c",
+    "title": "AstraZeneca picks up Rhythm, BMS’ ‘stunning’ stroke failure, Marbán out at Capricor",
+    "url": "https://www.biospace.com/business/astrazeneca-picks-up-rhythm-bms-stunning-stroke-failure-marban-out-at-capricor",
+    "canonicalUrl": "https://www.biospace.com/business/astrazeneca-picks-up-rhythm-bms-stunning-stroke-failure-marban-out-at-capricor",
+    "source": "biospace",
+    "publicationName": "BioSpace",
+    "publishedAt": "2026-12-16T10:16:34.000Z",
+    "fetchedAt": "2026-12-18T17:54:47.798Z",
+    "snippet": "AstraZeneca is spending more than $10 billion to purchase Rhythm Pharmaceuticals; Bristol Myers Squibb’s next-gen blood thinner milvexian fails in stroke, challenging the pharma’s plan for weathering impending patent cliffs; the annual ASH conference brings news from Eli Lilly, Beam, J&J and more; and CEOs depart Capr...",
+    "tags": [
+      "biotech",
+      "industry"
+    ],
+    "topicBuckets": [
+      "ai",
+      "biotech"
+    ],
+    "isNewToday": false,
+    "importanceScore": 60,
+    "importanceSignals": [
+      "recent",
+      "priority topic: ai",
+      "rich summary",
+      "rich metadata"
+    ],
+    "isFeatured": false
+  },
+  {
+    "id": "36d922c67441a75d",
+    "title": "Pancreatic cancer cachexia is mediated by PTHrP-driven disruption of adipose de novo lipogenesis.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43206572",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43206572",
     "source": "pubmed",
     "publicationName": "Nature cancer",
     "journalName": "Nature cancer",
-    "publishedAt": "2026-12-15T00:00:00.000Z",
-    "fetchedAt": "2026-12-17T18:05:59.575Z",
-    "snippet": "Immune checkpoint blockade targeting T cell-intrinsic checkpoints CTLA-4 and PD-1 has transformed cancer treatment, yet many recipients with immunosuppressive tumor microenvironments (TMEs) fail to respond, suggesting additional checkpoints acting orthogonally. We discovered that T cells express only basal levels of the glycoimmune checkpoints Siglec-7 and....",
+    "publishedAt": "2026-12-16T00:00:00.000Z",
+    "fetchedAt": "2026-12-18T17:54:48.395Z",
+    "snippet": "Patients with pancreatic cancer have the highest rates and most severe forms of cancer cachexia, but its underlying mechanisms remain poorly understood and therapeutically intractable. Parathyroid hormone-related protein (PTHrP) has been clinically implicated in cachexia, with circulating levels correlating with increased weight loss in patients with pancre...",
     "tags": [
       "research",
       "pubmed",
       "Computational oncology",
       "computational biology",
       "oncology"
+    ],
+    "topicBuckets": [
+      "computational biology",
+      "oncology",
+      "ai",
+      "funding",
+      "translational medicine"
+    ],
+    "isNewToday": false,
+    "importanceScore": 82,
+    "importanceSignals": [
+      "recent",
+      "priority topic: computational biology, oncology",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
+    "isFeatured": true
+  },
+  {
+    "id": "22ccad6efae44f45",
+    "title": "Ecological determinants of disease and immunity in myelodysplastic syndromes.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43199578",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43199578",
+    "source": "pubmed",
+    "publicationName": "Nature",
+    "journalName": "Nature",
+    "publishedAt": "2026-12-16T00:00:00.000Z",
+    "fetchedAt": "2026-12-18T17:54:48.395Z",
+    "snippet": "Myelodysplastic syndromes (MDS) are clonal haematopoietic malignancies characterized by ineffective haematopoiesis, dysplastic morphology and risk of progression to acute myeloid leukaemia. Genomic alterations intrinsic to malignant MDS disease-initiating cells have been well characterized. However, molecular assessments of the bone marrow in situ have been...",
+    "tags": [
+      "research",
+      "pubmed",
+      "Computational oncology",
+      "computational biology",
+      "oncology"
+    ],
+    "topicBuckets": [
+      "computational biology",
+      "oncology"
+    ],
+    "isNewToday": false,
+    "importanceScore": 72,
+    "importanceSignals": [
+      "recent",
+      "priority topic: computational biology, oncology",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
+    "isFeatured": true
+  },
+  {
+    "id": "da1c220ffd231ccf",
+    "title": "Mapping the tumor microenvironment of pediatric diffuse midline glioma using a spatial proteomic atlas with AI-based application.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43197871",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43197871",
+    "source": "pubmed",
+    "publicationName": "Science translational medicine",
+    "journalName": "Science translational medicine",
+    "publishedAt": "2026-12-16T00:00:00.000Z",
+    "fetchedAt": "2026-12-18T17:54:48.395Z",
+    "snippet": "Despite success in some nonsolid tumors, immunotherapy has shown limited benefit in brain tumors, including diffuse midline glioma (DMG), where median overall survival remains 9 to 12 months. A better understanding of immune suppression in the DMG tumor microenvironment, particularly in late-stage and treated disease, is needed. Postmortem whole brains were...",
+    "tags": [
+      "research",
+      "pubmed",
+      "Computational oncology",
+      "computational biology",
+      "oncology",
+      "spatial"
     ],
     "topicBuckets": [
       "computational biology",
@@ -2739,33 +2568,35 @@
     "isFeatured": true
   },
   {
-    "id": "a875f98b2bb7c412",
-    "title": "Improving Older Adults' Cognition During Active Breast Cancer Treatment: Pilot Phase II Randomized Trial.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43193349",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43193349",
+    "id": "f985158658cadfcc",
+    "title": "KidneyMorph-Trust Stratifies Histology-Derived Molecular Programs Using Cross-Study Spatial Transcriptomic Evidence.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43200227",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43200227",
     "source": "pubmed",
-    "publicationName": "Journal of the American Geriatrics Society",
-    "journalName": "Journal of the American Geriatrics Society",
-    "publishedAt": "2026-12-15T00:00:00.000Z",
-    "fetchedAt": "2026-12-17T18:05:59.575Z",
-    "snippet": "Cancer-related cognitive dysfunction (CRCD) is a common problem for older adults with breast cancer. However, interventions addressing CRCD in this population are scarce. We conducted a pilot Phase II randomized trial evaluating Memory and Attention Adaptation Training-Geriatrics (MAAT-G), a behavioral CRCD intervention for older adults, versus supportive t...",
+    "publicationName": "Omics : a journal of integrative biology",
+    "journalName": "Omics : a journal of integrative biology",
+    "publishedAt": "2026-12-16T00:00:00.000Z",
+    "fetchedAt": "2026-12-18T17:54:48.395Z",
+    "snippet": "Histology-derived expression maps can agree with spatial transcriptomics because both distinguish the same tissue compartments. KidneyMorph-Trust tests whether molecular associations persist across specimens, within comparable tissue, beyond spatial smoothness, and in external studies. Five kidney domains provided 76 within-domain units and 150,550 paired s...",
     "tags": [
       "research",
       "pubmed",
-      "Computational oncology",
-      "computational biology",
-      "oncology"
+      "Spatial oncology",
+      "spatial transcriptomics",
+      "cancer",
+      "spatial"
     ],
     "topicBuckets": [
-      "computational biology",
+      "spatial",
       "oncology",
+      "computational biology",
       "ai"
     ],
     "isNewToday": false,
     "importanceScore": 82,
     "importanceSignals": [
       "recent",
-      "priority topic: computational biology, oncology",
+      "priority topic: oncology, computational biology",
       "high-signal source",
       "rich summary",
       "rich metadata"
@@ -2773,16 +2604,16 @@
     "isFeatured": true
   },
   {
-    "id": "beae62081d1db956",
-    "title": "MARCO restrains TLR4-NF-&#x3ba;B-mediated macrophage inflammation to maintain erythropoietic niche homeostasis during development and in erythroid disorders.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43194118",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43194118",
+    "id": "27a69b21e76025df",
+    "title": "Future applications of radiomics in immuno-oncology drug development.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43199071",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43199071",
     "source": "pubmed",
-    "publicationName": "Journal of hematology & oncology",
-    "journalName": "Journal of hematology & oncology",
-    "publishedAt": "2026-12-15T00:00:00.000Z",
-    "fetchedAt": "2026-12-17T18:05:59.575Z",
-    "snippet": "Macrophages maintain erythropoietic niche homeostasis while regulating immune and inflammatory responses. However, whether a conserved macrophage program integrates these functions to support erythropoiesis throughout development, and whether its dysregulation contributes to anemia and represents a therapeutic target in erythroid disorders, remain unclear.....",
+    "publicationName": "Journal for immunotherapy of cancer",
+    "journalName": "Journal for immunotherapy of cancer",
+    "publishedAt": "2026-12-16T00:00:00.000Z",
+    "fetchedAt": "2026-12-18T17:54:48.395Z",
+    "snippet": "Immuno-oncology drug development is increasingly challenged by the need to define biologically effective doses, identify clinically meaningful biomarkers, and interpret atypical response patterns in heterogeneous trial populations. As immunotherapies expand beyond checkpoint blockade, immune-mediated tumor control has become biologically more complex than c...",
     "tags": [
       "research",
       "pubmed",
@@ -2794,7 +2625,7 @@
       "spatial",
       "oncology",
       "computational biology",
-      "ai",
+      "translational medicine",
       "immunology"
     ],
     "isNewToday": false,
@@ -2809,69 +2640,34 @@
     "isFeatured": true
   },
   {
-    "id": "05f331c4b1547b69",
-    "title": "Sample-level modeling of single-cell data at scale with tinydenseR.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43186672",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43186672",
+    "id": "a037937ff30149f8",
+    "title": "A CD44-targeted dual-responsive nanoplatform for selective modulation of senescence-associated B cells and enhanced cancer therapy.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43205342",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43205342",
     "source": "pubmed",
-    "publicationName": "Cell reports methods",
-    "journalName": "Cell reports methods",
-    "publishedAt": "2026-12-14T00:00:00.000Z",
-    "fetchedAt": "2026-12-17T18:05:59.575Z",
-    "snippet": "Single-cell studies now routinely encompass hundreds of samples and millions of cells, offering unprecedented opportunities to link sample-level phenotypes with cellular and molecular states. However, current workflows often depend on cell-level inference and rigid clustering, which can distort significance and obscure subtle, continuous variation, in parti...",
+    "publicationName": "Biomaterials advances",
+    "journalName": "Biomaterials advances",
+    "publishedAt": "2026-12-15T00:00:00.000Z",
+    "fetchedAt": "2026-12-18T17:54:48.395Z",
+    "snippet": "Tumor-associated immune dysfunction represents a major barrier limiting the efficacy of cancer therapy, yet selective modulation of dysfunctional immune cell populations remains challenging. Here, we developed a phenotype-guided nanoplatform that integrates immune-cell recognition with responsive drug delivery for targeted modulation of senescence-associate...",
     "tags": [
       "research",
       "pubmed",
-      "Computational oncology",
-      "computational biology",
-      "oncology",
-      "single-cell"
+      "Single-cell TME",
+      "single-cell",
+      "tumor microenvironment"
     ],
     "topicBuckets": [
-      "computational biology",
+      "single-cell",
       "oncology",
-      "single-cell"
+      "immunology",
+      "ai"
     ],
     "isNewToday": false,
     "importanceScore": 72,
     "importanceSignals": [
       "recent",
-      "priority topic: computational biology, oncology",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
-  },
-  {
-    "id": "b3d23fa13f200d69",
-    "title": "Quantum Machine Learning for Cancer Research Under Real-World Constraints: Noise, Scale and Validation.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43185820",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43185820",
-    "source": "pubmed",
-    "publicationName": "IEEE reviews in biomedical engineering",
-    "journalName": "IEEE reviews in biomedical engineering",
-    "publishedAt": "2026-12-14T00:00:00.000Z",
-    "fetchedAt": "2026-12-17T18:05:59.575Z",
-    "snippet": "Quantum machine learning (QML) is an emerging computational paradigm for analyzing complex, high-dimensional biomedical data, but its relevance to cancer research remains largely proof-of-concept. This review examines when QML can become a scientifically credible and practically testable methodology in oncology, organizing the field around three foundationa...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Computational oncology",
-      "computational biology",
-      "oncology",
-      "machine learning"
-    ],
-    "topicBuckets": [
-      "computational biology",
-      "oncology",
-      "ai"
-    ],
-    "isNewToday": false,
-    "importanceScore": 82,
-    "importanceSignals": [
-      "recent",
-      "priority topic: computational biology, oncology",
+      "priority topic: oncology, ai",
       "high-signal source",
       "rich summary",
       "rich metadata"
@@ -2887,7 +2683,7 @@
     "publicationName": "Combinatorial chemistry & high throughput screening",
     "journalName": "Combinatorial chemistry & high throughput screening",
     "publishedAt": "2026-12-14T00:00:00.000Z",
-    "fetchedAt": "2026-12-17T18:05:59.575Z",
+    "fetchedAt": "2026-12-18T17:54:48.395Z",
     "snippet": "Pancreatic neuroendocrine neoplasms (PanNENs) exhibit marked clinical heterogeneity; however, genetically informed immune-stromal candidates remain insufficiently characterized. We aimed to prioritize druggable genes associated with PanNEN risk and to define the cellular and tissue-level immune context of the lead candidate. Two-sample and summary-data-base...",
     "tags": [
       "research",
@@ -2920,24 +2716,23 @@
     "isFeatured": true
   },
   {
-    "id": "ef71e29eb426960c",
-    "title": "Artificial Intelligence and Machine Learning in Drug-Resistant Breast Cancer Management: A Systematic Review.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43202569",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43202569",
+    "id": "54ffece0e9426270",
+    "title": "Estrogen receptor as an accessible prognostic marker for endometrial carcinoma in resource-limited settings: a Chinese multicenter study within the ESGO/ESTRO/ESP risk stratification.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43208969",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43208969",
     "source": "pubmed",
-    "publicationName": "Current cancer drug targets",
-    "journalName": "Current cancer drug targets",
-    "publishedAt": "2026-12-14T00:00:00.000Z",
-    "fetchedAt": "2026-12-17T18:05:59.575Z",
-    "snippet": "Breast Cancer (BC) remains a major worldwide health challenge, with therapeutic resistance posing a significant barrier to sustained clinical success and long-term patient survival. Intrinsic and acquired resistance mechanisms compromise treatment efficacy, driven by multifactorial influences including genetic alterations, transcriptional reprogramming, and...",
+    "publicationName": "Journal of gynecologic oncology",
+    "journalName": "Journal of gynecologic oncology",
+    "publishedAt": "2026-12-07T00:00:00.000Z",
+    "fetchedAt": "2026-12-18T17:54:48.395Z",
+    "snippet": "To evaluate the association between estrogen receptor (ER) status and prognosis within the European Society of Gynecologic Oncology, the European Society for Radiotherapy & Oncology, and the European Society for Pathology (ESGO/ESTRO/ESP) risk groups for endometrial carcinoma (EC) when molecular classification is unavailable. We conducted a multicenter retr...",
     "tags": [
       "research",
       "pubmed",
       "Biomarkers in oncology",
       "biomarker",
       "patient stratification",
-      "oncology",
-      "machine learning"
+      "oncology"
     ],
     "topicBuckets": [
       "translational medicine",
@@ -2945,9 +2740,9 @@
       "ai"
     ],
     "isNewToday": false,
-    "importanceScore": 82,
+    "importanceScore": 75,
     "importanceSignals": [
-      "recent",
+      "published this month",
       "priority topic: translational medicine, oncology",
       "high-signal source",
       "rich summary",
@@ -2956,16 +2751,55 @@
     "isFeatured": true
   },
   {
-    "id": "d653264c933f80e5",
-    "title": "A Fatal Case of Congenital Giant Hepatic Hemangioma Caused by a Somatic GNAQ p.Gln209Pro Variant.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43181954",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43181954",
+    "id": "9a159e9211aff861",
+    "title": "Proteomics of CA125Extracellular Vesicles From Human Plasma for Stratified Diagnosis of Ovarian Cancer.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43206333",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43206333",
     "source": "pubmed",
-    "publicationName": "American journal of medical genetics. Part A",
-    "journalName": "American journal of medical genetics. Part A",
-    "publishedAt": "2026-12-13T00:00:00.000Z",
-    "fetchedAt": "2026-12-17T18:05:59.575Z",
-    "snippet": "Congenital hemangioma is a rare vascular tumor that develops during fetal life, is fully present at birth, and undergoes changes postnatally. The benign lesion's natural history is well-documented, typically resolving or stabilizing, although cases of persistent, unchecked growth have rarely been reported. We report a case of a prenatal detection of an abdo...",
+    "publicationName": "Journal of extracellular vesicles",
+    "journalName": "Journal of extracellular vesicles",
+    "publishedAt": "2026-12-01T00:00:00.000Z",
+    "fetchedAt": "2026-12-18T17:54:48.395Z",
+    "snippet": "Non-invasive biomarkers for disease screening and early diagnosis of ovarian cancer (OC) are currently scant. CA125, the current standard biomarker for OC, has limited diagnostic accuracy in patients with early-stage disease. Extracellular vesicles (EVs) act as carriers to transmit cancer-specific proteomic information, serving as novel cancer biomarkers. N...",
+    "tags": [
+      "research",
+      "pubmed",
+      "Computational oncology",
+      "computational biology",
+      "oncology",
+      "Single-cell TME",
+      "single-cell",
+      "tumor microenvironment"
+    ],
+    "topicBuckets": [
+      "computational biology",
+      "oncology",
+      "translational medicine",
+      "single-cell",
+      "immunology"
+    ],
+    "isNewToday": false,
+    "importanceSignals": [
+      "published this month",
+      "priority topic: computational biology, oncology",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
+    "importanceScore": 75,
+    "isFeatured": true
+  },
+  {
+    "id": "2fec71d1fea13ad8",
+    "title": "Tobacco smoke alters the trajectory of lung adenocarcinoma evolution via effects on somatic selection and epistasis.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43204576",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43204576",
+    "source": "pubmed",
+    "publicationName": "PLoS genetics",
+    "journalName": "PLoS genetics",
+    "publishedAt": "2026-12-01T00:00:00.000Z",
+    "fetchedAt": "2026-12-18T17:54:48.395Z",
+    "snippet": "The mutagenic effects of tobacco smoke are well-reported. However, tobacco smoke also likely alters the somatic selective pressures that drive lung cancer evolution, and these altered pressures have never been quantified nor compared to the oncogenic effects of tobacco-induced mutagenesis. This comparison is necessary for prediction of targeted therapy effi...",
     "tags": [
       "research",
       "pubmed",
@@ -2978,9 +2812,9 @@
       "oncology"
     ],
     "isNewToday": false,
-    "importanceScore": 72,
+    "importanceScore": 65,
     "importanceSignals": [
-      "recent",
+      "published this month",
       "priority topic: computational biology, oncology",
       "high-signal source",
       "rich summary",
@@ -2989,16 +2823,16 @@
     "isFeatured": true
   },
   {
-    "id": "cedd6b5028f97dd5",
-    "title": "Decoding molecular mechanism of fusion genes in cancer: clinical implications and targeted therapy.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43181314",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43181314",
+    "id": "a3f000a34b3682c5",
+    "title": "From mutagens to mechanisms: Mapping mutational sources and selective pressures in intrahepatic and other cholangiocarcinomas.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43204528",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43204528",
     "source": "pubmed",
-    "publicationName": "Biochimica et biophysica acta. General subjects",
-    "journalName": "Biochimica et biophysica acta. General subjects",
-    "publishedAt": "2026-12-13T00:00:00.000Z",
-    "fetchedAt": "2026-12-17T18:05:59.575Z",
-    "snippet": "Gene fusions are genomic events that lead to the fusion of two distinct genes and are traditionally known as key players in driving oncogenesis. The fusion events are the result of the rearrangement of the chromosomes, transcript splicing and post-transcriptional mechanisms. While conventionally determined in hematological malignancies, recent developments....",
+    "publicationName": "PLoS genetics",
+    "journalName": "PLoS genetics",
+    "publishedAt": "2026-12-01T00:00:00.000Z",
+    "fetchedAt": "2026-12-18T17:54:48.395Z",
+    "snippet": "Cholangiocarcinoma encompasses treatment-resistant malignancies of the intrahepatic, perihilar, and distal biliary tract. Sequencing studies have identified recurrent somatic mutations. However, their relative contributions to tumorigenesis remain unclear. We estimated somatic mutation rates and modeled selection on drivers at the levels of variants, genes,...",
     "tags": [
       "research",
       "pubmed",
@@ -3009,12 +2843,12 @@
     "topicBuckets": [
       "computational biology",
       "oncology",
-      "translational medicine"
+      "ai"
     ],
     "isNewToday": false,
-    "importanceScore": 82,
+    "importanceScore": 75,
     "importanceSignals": [
-      "recent",
+      "published this month",
       "priority topic: computational biology, oncology",
       "high-signal source",
       "rich summary",
@@ -3031,7 +2865,7 @@
     "publicationName": "NAR cancer",
     "journalName": "NAR cancer",
     "publishedAt": "2026-12-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-17T18:05:59.575Z",
+    "fetchedAt": "2026-12-18T17:54:48.395Z",
     "snippet": "Aptamers are emerging as important molecular recognition ligands in oncology, playing significant roles in cancer diagnostics, targeted therapies, drug delivery systems, and molecular imaging. Numerous aptamers have advanced to clinical trials, indicating their potential for real-world applications; however, existing databases fail to capture that. To bridg...",
     "tags": [
       "research",
@@ -3059,16 +2893,16 @@
     "isFeatured": true
   },
   {
-    "id": "15f3f333cc5af3c1",
-    "title": "Concordance between HER2 status by immunohistochemistry and next-generation sequencing in tissue and plasma samples from gastric or gastroesophageal junction cancers.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43182280",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43182280",
+    "id": "69fcd65f6351894b",
+    "title": "Comprehensive Genomic Profiling Reveals Recurrent DNA Damage Repair Alterations and Precision Oncology Opportunities in Indonesian Oral Squamous Cell Carcinoma.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43200661",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43200661",
     "source": "pubmed",
-    "publicationName": "ESMO gastrointestinal oncology",
-    "journalName": "ESMO gastrointestinal oncology",
+    "publicationName": "Genes, chromosomes & cancer",
+    "journalName": "Genes, chromosomes & cancer",
     "publishedAt": "2026-12-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-17T18:05:59.575Z",
-    "snippet": "Immunohistochemistry (IHC) andhybridization (ISH) are the standard methods for identifying human epidermal growth factor receptor 2 (HER2)-positive (IHC 3+ or IHC 2+/ISH-positive) gastric/gastroesophageal junction cancers (GC/GEJCs). Data are limited on whether() amplification (HER2amp) by next-generation sequencing (NGS) can identify HER2-positive GC/GEJCs...",
+    "fetchedAt": "2026-12-18T17:54:48.395Z",
+    "snippet": "Genomic data on oral squamous cell carcinoma (OSCC) from Indonesian patients remain limited. This study aimed to characterize the genomic landscape of Indonesian OSCC using the TruSight Oncology 500 (TSO500) assay. Nineteen patients with histopathologically confirmed OSCC were enrolled, and eight fresh tumor samples underwent targeted next-generation sequen...",
     "tags": [
       "research",
       "pubmed",
@@ -3078,10 +2912,11 @@
     ],
     "topicBuckets": [
       "computational biology",
-      "oncology"
+      "oncology",
+      "ai"
     ],
     "isNewToday": false,
-    "importanceScore": 65,
+    "importanceScore": 75,
     "importanceSignals": [
       "published this month",
       "priority topic: computational biology, oncology",
@@ -3092,53 +2927,16 @@
     "isFeatured": true
   },
   {
-    "id": "6ea86cc940fa0002",
-    "title": "Single-Cell and Bulk Transcriptomic Analyses of Cholesterol Metabolism-Related Genes With T-Cell States and a Prognostic Three-Gene Signature in Gastric Cancer.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43200845",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43200845",
+    "id": "b599d8f27f272e09",
+    "title": "VRTN Promotes Malignant Progression in Gastric Cancer and Is Associated With IL2RB Upregulation.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43208934",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43208934",
     "source": "pubmed",
-    "publicationName": "Cancer medicine",
-    "journalName": "Cancer medicine",
+    "publicationName": "Cell biology international",
+    "journalName": "Cell biology international",
     "publishedAt": "2026-12-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-17T18:05:59.575Z",
-    "snippet": "Cholesterol metabolic reprogramming regulates tumor progression and immune microenvironment remodeling, yet its cell-type specificity and clinical relevance in gastric cancer (GC) remain unclear. We integratively analyzed single-cell RNA-seq data (GSE183904), bulk transcriptomic datasets (GSE84437, GSE26901, TCGA-STAD), and clinicopathological information t...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Single-cell TME",
-      "single-cell",
-      "tumor microenvironment"
-    ],
-    "topicBuckets": [
-      "single-cell",
-      "oncology",
-      "immunology",
-      "ai",
-      "computational biology",
-      "translational medicine"
-    ],
-    "isNewToday": false,
-    "importanceScore": 75,
-    "importanceSignals": [
-      "published this month",
-      "priority topic: oncology, ai",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
-  },
-  {
-    "id": "68e10bf3674f7e2f",
-    "title": "miR-154-5p Alleviates LPS-Induced Apoptosis and Inflammation in Human Microglial Cells.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43196193",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43196193",
-    "source": "pubmed",
-    "publicationName": "The European journal of neuroscience",
-    "journalName": "The European journal of neuroscience",
-    "publishedAt": "2026-12-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-17T18:05:59.575Z",
-    "snippet": "Spinal cord injury (SCI) represents a disabling sequela of spinal trauma, frequently resulting in pronounced functional impairment below the injury site. Given the modest effectiveness of traditional treatment approaches, gene therapy has evolved as a promising research focus in this field. qRT-PCR was employed to measure miR-154-5p and CUL2 levels. Cell vi...",
+    "fetchedAt": "2026-12-18T17:54:48.395Z",
+    "snippet": "Gastric carcinogenesis arises from multi-factor crosstalk (genetic, epigenetic, inflammation, stroma), with dysregulated transcription factors and chromatin modifiers driving proliferation, metastasis, and therapy resistance. However, the full spectrum of epigenetic regulators contributing to gastric carcinogenesis remains largely unexplored. Identifying ne...",
     "tags": [
       "research",
       "pubmed",
@@ -3150,10 +2948,11 @@
     "topicBuckets": [
       "gene therapy",
       "immunology",
-      "ai"
+      "ai",
+      "oncology"
     ],
     "isNewToday": false,
-    "importanceScore": 65,
+    "importanceScore": 75,
     "importanceSignals": [
       "published this month",
       "priority topic: gene therapy, ai",
@@ -3172,7 +2971,7 @@
     "publicationName": "Cancer medicine",
     "journalName": "Cancer medicine",
     "publishedAt": "2026-12-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-17T18:05:59.575Z",
+    "fetchedAt": "2026-12-18T17:54:48.395Z",
     "snippet": "Meningiomas are the most common primary intracranial tumors, typically benign and slow-growing. However, a certain number of cases exhibit aggressive behavior and show resistance to standard treatments. Decades of rigorous research have substantially deepened our understanding of their biology. Comprehensive molecular profiling unveiled the diverse alterati...",
     "tags": [
       "research",
@@ -3196,34 +2995,31 @@
       "rich summary",
       "rich metadata"
     ],
-    "isFeatured": false
+    "isFeatured": true
   },
   {
-    "id": "4330dee229ef55be",
-    "title": "CAR-T Cell Therapy in Pediatric CNS Tumors: Integrating Tumor Microenvironment and Molecular Biomarkers for Personalized Immunotherapy.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43202365",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43202365",
+    "id": "2e823d55ec613c76",
+    "title": "Tumor MYC Copy Numbers Determined by Digital PCR as a Prognostic Biomarker After Lung Cancer Surgery: An Exploratory Pilot Study.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43209475",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43209475",
     "source": "pubmed",
-    "publicationName": "Cancer medicine",
-    "journalName": "Cancer medicine",
+    "publicationName": "Cancer reports (Hoboken, N.J.)",
+    "journalName": "Cancer reports (Hoboken, N.J.)",
     "publishedAt": "2026-12-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-17T18:05:59.575Z",
-    "snippet": "Pediatric central nervous system (CNS) tumors remain among the most challenging childhood malignancies because of their aggressive biology, anatomical constraints, and resistance to conventional therapies. Chimeric antigen receptor (CAR) T cell therapy has revolutionized hematologic oncology and is now being investigated as a promising approach for solid tu...",
+    "fetchedAt": "2026-12-18T17:54:48.395Z",
+    "snippet": "Biomarkers facilitate a more reliable prognosis for cancer patients, enabling the identification of individual patients benefiting from tailored disease management. The aim of the exploratory pilot study was the evaluation of MYC determined by digital PCR as a prognostic biomarker for lung cancer survival. MYC copy number values, clinicopathological charact...",
     "tags": [
       "research",
       "pubmed",
       "Biomarkers in oncology",
       "biomarker",
       "patient stratification",
-      "oncology",
-      "immunotherapy"
+      "oncology"
     ],
     "topicBuckets": [
       "translational medicine",
       "oncology",
-      "ai",
-      "gene therapy",
-      "immunology"
+      "ai"
     ],
     "isNewToday": false,
     "importanceScore": 75,
@@ -3237,16 +3033,16 @@
     "isFeatured": true
   },
   {
-    "id": "93aab65e7aa89e33",
-    "title": "Clinical Significance of Interim Anatomic Imaging in Patients with Neuroendocrine Tumors ReceivingLu-DOTATATE.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43202326",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43202326",
+    "id": "3b540e75ecdecd13",
+    "title": "Regulating Epithelial-Mesenchymal Transition and Cancer Metastasis: The Multifaceted Role of Emodin.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43208930",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43208930",
     "source": "pubmed",
-    "publicationName": "World journal of nuclear medicine",
-    "journalName": "World journal of nuclear medicine",
+    "publicationName": "Cell biochemistry and function",
+    "journalName": "Cell biochemistry and function",
     "publishedAt": "2026-12-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-17T18:05:59.575Z",
-    "snippet": "Peptide receptor radionuclide therapy (PRRT) withLu-DOTATATE is an established treatment for advanced somatostatin receptor-positive neuroendocrine tumors (NETs), yet a subset of patients derives limited benefit. Reliable biomarkers to predict response are lacking. While interim functional imaging has shown promise in predicting outcomes, data on interim an...",
+    "fetchedAt": "2026-12-18T17:54:48.395Z",
+    "snippet": "Emodin is a naturally occurring anthraquinone and has been of great interest as a multi-target anticancer agent with potential anti-metastatic effects. There is a growing body of evidence that emodin inhibits the progression of cancer by regulating essential events of epithelial-mesenchymal transition (EMT) and extracellular matrix remodeling. It suppresses...",
     "tags": [
       "research",
       "pubmed",
@@ -3257,10 +3053,116 @@
     ],
     "topicBuckets": [
       "translational medicine",
-      "oncology"
+      "oncology",
+      "computational biology"
     ],
     "isNewToday": false,
-    "importanceScore": 65,
+    "importanceScore": 75,
+    "importanceSignals": [
+      "published this month",
+      "priority topic: translational medicine, oncology",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
+    "isFeatured": true
+  },
+  {
+    "id": "c030195cf7abb978",
+    "title": "TACC3 Induces Lipid Accumulation via Suppressing Ubiquitin-Dependent Degradation of FASN to Drive Clear Cell Carcinoma Progression.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43208921",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43208921",
+    "source": "pubmed",
+    "publicationName": "Cell biology international",
+    "journalName": "Cell biology international",
+    "publishedAt": "2026-12-01T00:00:00.000Z",
+    "fetchedAt": "2026-12-18T17:54:48.395Z",
+    "snippet": "Clear-cell renal cell carcinoma (ccRCC) represents the predominant histological subtype of renal carcinoma, yet the molecular mechanisms underlying its pathogenesis remain incompletely elucidated. Transforming acidic coiled-coil-containing protein 3 (TACC3) has been demonstrated to exert oncogenic activity in multiple malignancies; however, its functional s...",
+    "tags": [
+      "research",
+      "pubmed",
+      "Biomarkers in oncology",
+      "biomarker",
+      "patient stratification",
+      "oncology"
+    ],
+    "topicBuckets": [
+      "translational medicine",
+      "oncology",
+      "ai"
+    ],
+    "isNewToday": false,
+    "importanceScore": 75,
+    "importanceSignals": [
+      "published this month",
+      "priority topic: translational medicine, oncology",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
+    "isFeatured": true
+  },
+  {
+    "id": "9bd5ee088fa4e4a7",
+    "title": "circMETTL3 drives glioblastoma invasion through enhancing YBX1-mediated ADAMTS5 translation.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43208817",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43208817",
+    "source": "pubmed",
+    "publicationName": "Precision clinical medicine",
+    "journalName": "Precision clinical medicine",
+    "publishedAt": "2026-12-01T00:00:00.000Z",
+    "fetchedAt": "2026-12-18T17:54:48.395Z",
+    "snippet": "Glioblastoma (GBM) is a highly aggressive brain tumor characterized by diffuse invasion, which limits therapeutic efficacy and contributes to poor patient survival. Although circular RNAs (circRNAs) have been implicated in cancer progression, their roles in GBM invasion remain poorly understood. Through comparative circRNA profiling of invasive front and tu...",
+    "tags": [
+      "research",
+      "pubmed",
+      "Biomarkers in oncology",
+      "biomarker",
+      "patient stratification",
+      "oncology"
+    ],
+    "topicBuckets": [
+      "translational medicine",
+      "oncology",
+      "ai"
+    ],
+    "isNewToday": false,
+    "importanceScore": 75,
+    "importanceSignals": [
+      "published this month",
+      "priority topic: translational medicine, oncology",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
+    "isFeatured": true
+  },
+  {
+    "id": "a60a1c333f752586",
+    "title": "Identification of Fall Risk Factors and Development of an Optimal Fall Prediction Model in Elderly General Surgical Oncology Patients: A Retrospective Study.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43208600",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43208600",
+    "source": "pubmed",
+    "publicationName": "Health science reports",
+    "journalName": "Health science reports",
+    "publishedAt": "2026-12-01T00:00:00.000Z",
+    "fetchedAt": "2026-12-18T17:54:48.395Z",
+    "snippet": "This study investigates fall risk factors and develops predictive models for Elderly adults, particularly general surgical oncology patients. The findings aim to guide evidence-based interventions to reduce falls and improve quality of life. A retrospective study. In the present study, 395 patients with complete data regarding general surgical oncology stat...",
+    "tags": [
+      "research",
+      "pubmed",
+      "Biomarkers in oncology",
+      "biomarker",
+      "patient stratification",
+      "oncology"
+    ],
+    "topicBuckets": [
+      "translational medicine",
+      "oncology",
+      "ai"
+    ],
+    "isNewToday": false,
+    "importanceScore": 75,
     "importanceSignals": [
       "published this month",
       "priority topic: translational medicine, oncology",
@@ -3278,7 +3180,7 @@
     "source": "biospace",
     "publicationName": "BioSpace",
     "publishedAt": "2026-11-30T05:01:00.000Z",
-    "fetchedAt": "2026-12-17T18:05:59.030Z",
+    "fetchedAt": "2026-12-18T17:54:47.798Z",
     "snippet": "Overton is out as the next FDA commissioner and who will be nominated in her stead remains to be seen. For now, the newly permanent division directors continue working to stabilize the agency after former chief Marty Makary’s chaotic reign.",
     "tags": [
       "biotech",
@@ -3306,7 +3208,7 @@
     "source": "biospace",
     "publicationName": "BioSpace",
     "publishedAt": "2026-10-08T19:06:10.000Z",
-    "fetchedAt": "2026-12-17T18:05:59.030Z",
+    "fetchedAt": "2026-12-18T17:54:47.798Z",
     "snippet": "Watching the baseball playoffs this week, I was struck by the parallels between the Los Angeles Dodgers and Eli Lilly. Both franchises spend a lot of money and always appear to come out on top.",
     "tags": [
       "biotech",
@@ -3332,7 +3234,7 @@
     "source": "biospace",
     "publicationName": "BioSpace",
     "publishedAt": "2026-09-17T13:39:53.000Z",
-    "fetchedAt": "2026-12-17T18:05:59.030Z",
+    "fetchedAt": "2026-12-18T17:54:47.798Z",
     "snippet": "Big Pharma needs more—not fewer—bold bets on rare and difficult diseases after Novartis’ efforts to invest in muscular dystrophy and ALS hit major roadblocks this month.",
     "tags": [
       "biotech",
@@ -3356,7 +3258,7 @@
     "source": "biospace",
     "publicationName": "BioSpace",
     "publishedAt": "2026-09-11T04:32:00.000Z",
-    "fetchedAt": "2026-12-17T18:05:59.030Z",
+    "fetchedAt": "2026-12-18T17:54:47.798Z",
     "snippet": "Newly solidified in their roles as the heads of CBER and CDER, Karim Mikhail and Michael Davis have been working for months to right the ship that had begun to capsize under former Commissioner Marty Makary. Meanwhile, Jared Seehafer will become the first-ever deputy commissioner focused on artificial intelligence.",
     "tags": [
       "biotech",
@@ -3654,7 +3556,7 @@
     "publicationName": "Computational and structural biotechnology journal",
     "journalName": "Computational and structural biotechnology journal",
     "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-17T18:05:59.575Z",
+    "fetchedAt": "2026-12-18T17:54:48.395Z",
     "snippet": "Biological digital twins integrate computational models with patient observations to characterize biological states and predict their evolution. Accurate prediction does not establish whether underlying mechanisms are supported by evidence from the individual patient. In this Perspective, we propose virtual cells as bidirectional mechanistic interfaces link...",
     "tags": [
       "research",
@@ -3678,231 +3580,16 @@
     "isFeatured": true
   },
   {
-    "id": "1ec76e1365f49528",
-    "title": "Integrating Cellular States and Spatial Niches Into Bulk Transcriptomic Biomarkers of Ovarian Cancer Immunotherapy Response.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43201575",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43201575",
+    "id": "f789d593d2925524",
+    "title": "Integrated Bulk and Single-Cell RNA Sequencing Analysis Identifies an E2F-Related Two-Gene Prognostic Signature in Colorectal Cancer.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43208449",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43208449",
     "source": "pubmed",
-    "publicationName": "International journal of genomics",
-    "journalName": "International journal of genomics",
+    "publicationName": "OncoTargets and therapy",
+    "journalName": "OncoTargets and therapy",
     "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-17T18:05:59.575Z",
-    "snippet": "Immune checkpoint blockade produces variable benefit in ovarian cancer, making the interpretation of immune signals central to biomarker development. A bulk expression score can combine tumour-reactive lymphocytes, suppressive myeloid and stromal populations and antigen-presentation programmes in malignant cells. Single-cell RNA sequencing resolves these ce...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Single-cell TME",
-      "single-cell",
-      "tumor microenvironment",
-      "biomarker",
-      "spatial",
-      "immunotherapy",
-      "Spatial oncology",
-      "spatial transcriptomics",
-      "cancer"
-    ],
-    "topicBuckets": [
-      "single-cell",
-      "oncology",
-      "immunology",
-      "translational medicine",
-      "spatial",
-      "computational biology"
-    ],
-    "isNewToday": false,
-    "importanceSignals": [
-      "priority topic: oncology, translational medicine",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "importanceScore": 68,
-    "isFeatured": true
-  },
-  {
-    "id": "f7bc257f48304091",
-    "title": "Editorial: Community series in implications of immune landscape in tumor microenvironment, volume II.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43201478",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43201478",
-    "source": "pubmed",
-    "publicationName": "Frontiers in immunology",
-    "journalName": "Frontiers in immunology",
-    "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-17T18:05:59.575Z",
-    "snippet": "",
-    "tags": [
-      "research",
-      "pubmed",
-      "Single-cell TME",
-      "single-cell",
-      "tumor microenvironment"
-    ],
-    "topicBuckets": [
-      "single-cell",
-      "oncology",
-      "immunology",
-      "funding"
-    ],
-    "isNewToday": false,
-    "importanceScore": 42,
-    "importanceSignals": [
-      "priority topic: oncology",
-      "high-signal source",
-      "rich metadata"
-    ],
-    "isFeatured": false
-  },
-  {
-    "id": "d5ceb6a1da7b585b",
-    "title": "MCT4-Dependent Lactate Signaling Is Linked to SPP1Tumor-Associated Macrophages in Papillary Thyroid Carcinoma.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43201466",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43201466",
-    "source": "pubmed",
-    "publicationName": "Cancer communications (London, England)",
-    "journalName": "Cancer communications (London, England)",
-    "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-17T18:05:59.575Z",
-    "snippet": "Glycolytic reprogramming is a hallmark of an aggressive tumor microenvironment (TME), and monocarboxylate transporter 4 (MCT4; encoded by) is among the well-established glycolytic biomarkers up-regulated in diverse cancers. Yet, its mechanistic role in shaping the TME remains unclear. We aimed to determine whether MCT4-dependent lactate export contributes t...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Single-cell TME",
-      "single-cell",
-      "tumor microenvironment"
-    ],
-    "topicBuckets": [
-      "single-cell",
-      "oncology",
-      "immunology",
-      "ai",
-      "translational medicine"
-    ],
-    "isNewToday": false,
-    "importanceScore": 68,
-    "importanceSignals": [
-      "priority topic: oncology, ai",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
-  },
-  {
-    "id": "bbf74181d3e5e53a",
-    "title": "Machine learning-driven ferroptosis modeling identifies RPGRIP1L as a target in breast cancer prognosis and non-apoptotic cell death.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43201274",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43201274",
-    "source": "pubmed",
-    "publicationName": "Frontiers in cell and developmental biology",
-    "journalName": "Frontiers in cell and developmental biology",
-    "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-17T18:05:59.575Z",
-    "snippet": "Non-apoptotic cell death, particularly ferroptosis, critically regulates tumor progression and therapy resistance. However, the comprehensive prognostic landscape of ferroptosis-related genes (FRGs) and their impact on the tumor microenvironment (TME) in breast cancer (BRCA) remain incompletely defined. This study aimed to develop a robust, machine-learning...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Single-cell TME",
-      "single-cell",
-      "tumor microenvironment",
-      "machine learning"
-    ],
-    "topicBuckets": [
-      "single-cell",
-      "oncology",
-      "immunology",
-      "ai",
-      "computational biology"
-    ],
-    "isNewToday": false,
-    "importanceScore": 68,
-    "importanceSignals": [
-      "priority topic: oncology, ai",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
-  },
-  {
-    "id": "e3d4b7c336965aa5",
-    "title": "Integrative single-cell, spatial and machine-learning analyses of CANX, GRN and immune heterogeneity in hepatocellular carcinoma.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43201021",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43201021",
-    "source": "pubmed",
-    "publicationName": "Frontiers in medicine",
-    "journalName": "Frontiers in medicine",
-    "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-17T18:05:59.575Z",
-    "snippet": "The heterogeneous immune microenvironment of hepatocellular carcinoma (HCC) complicates the identification of reliable prognostic biomarkers. This study aimed to characterize the cellular distribution and prognostic relevance of CANX and GRN through integrated transcriptomic analyses. Single-cell RNA sequencing (GSE149614), bulk transcriptomic and clinical....",
-    "tags": [
-      "research",
-      "pubmed",
-      "Single-cell TME",
-      "single-cell",
-      "tumor microenvironment",
-      "spatial"
-    ],
-    "topicBuckets": [
-      "single-cell",
-      "oncology",
-      "immunology",
-      "ai",
-      "translational medicine"
-    ],
-    "isNewToday": false,
-    "importanceScore": 68,
-    "importanceSignals": [
-      "priority topic: oncology, ai",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
-  },
-  {
-    "id": "da1ff88de7e69523",
-    "title": "SYK expression in gastric cancer: integrated public-cohort associations and exploratory cell-based transcriptomic findings.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43201004",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43201004",
-    "source": "pubmed",
-    "publicationName": "Frontiers in oncology",
-    "journalName": "Frontiers in oncology",
-    "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-17T18:05:59.575Z",
-    "snippet": "Spleen tyrosine kinase (SYK) has context-dependent functions in epithelial and immune cells, so bulk-tissue expression may reflect both tumour-cell state and tumour-microenvironment composition. We investigated SYK in gastric cancer by integrating public bulk and single-cell cohorts with tissue, cell-based and transcriptomic analyses. We analysed TCGA-STAD....",
-    "tags": [
-      "research",
-      "pubmed",
-      "Single-cell TME",
-      "single-cell",
-      "tumor microenvironment"
-    ],
-    "topicBuckets": [
-      "single-cell",
-      "oncology",
-      "immunology"
-    ],
-    "isNewToday": false,
-    "importanceScore": 48,
-    "importanceSignals": [
-      "priority topic: oncology",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": false
-  },
-  {
-    "id": "d50f1d05d5301380",
-    "title": "Immune-inflammatory signaling and immunosuppressive programs in glioblastoma: integrated transcriptomic analysis and experimental evidence.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43201001",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43201001",
-    "source": "pubmed",
-    "publicationName": "Frontiers in immunology",
-    "journalName": "Frontiers in immunology",
-    "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-17T18:05:59.575Z",
-    "snippet": "Glioblastoma (GBM) exhibits heterogeneous immune-inflammatory and immunosuppressive transcriptional programs, but their cellular context remains incompletely characterized. We integrated bulk and single-cell transcriptomic reanalysis with a cytokine-stimulated glioma cell model to examine inflammation-associated immune-regulatory protein expression. We anal...",
+    "fetchedAt": "2026-12-18T17:54:48.395Z",
+    "snippet": "E2F transcription factors are involved in colorectal cancer (CRC) development and progression. The prognostic relevance of E2F target genes, particularly their cell-specific functions within the tumor microenvironment (TME), remains incompletely clarified. Differentially expressed genes overlapping with E2F transcription factor-related genes (E2F-TFRGs) wer...",
     "tags": [
       "research",
       "pubmed",
@@ -3924,7 +3611,247 @@
       "rich summary",
       "rich metadata"
     ],
+    "isFeatured": true
+  },
+  {
+    "id": "f723f95e4bf43cd2",
+    "title": "High AP3B1 Expression is Associated with Hepatocellular Carcinoma Progression and an Immunosuppressive Microenvironment.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43208434",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43208434",
+    "source": "pubmed",
+    "publicationName": "Journal of hepatocellular carcinoma",
+    "journalName": "Journal of hepatocellular carcinoma",
+    "publishedAt": "2026-01-01T00:00:00.000Z",
+    "fetchedAt": "2026-12-18T17:54:48.395Z",
+    "snippet": "Hepatocellular carcinoma (HCC) is characterized by molecular heterogeneity and a complex immune microenvironment. Existing staging systems (BCLC, AJCC/TNM) and conventional serum biomarkers (AFP, AFP-L3, DCP/PIVKA-II) stratify patients mainly according to tumor burden and liver function and do not fully identify patients with high-risk biological features.....",
+    "tags": [
+      "research",
+      "pubmed",
+      "Single-cell TME",
+      "single-cell",
+      "tumor microenvironment"
+    ],
+    "topicBuckets": [
+      "single-cell",
+      "oncology",
+      "immunology",
+      "ai",
+      "translational medicine"
+    ],
+    "isNewToday": false,
+    "importanceScore": 68,
+    "importanceSignals": [
+      "priority topic: oncology, ai",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
+    "isFeatured": true
+  },
+  {
+    "id": "8bf2aacbb4c33e5f",
+    "title": "Proteome-Wide Causal Inference Links Serum Proteins to Prostate Cancer and Nominates Candidate Targets.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43207957",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43207957",
+    "source": "pubmed",
+    "publicationName": "Cancer informatics",
+    "journalName": "Cancer informatics",
+    "publishedAt": "2026-01-01T00:00:00.000Z",
+    "fetchedAt": "2026-12-18T17:54:48.395Z",
+    "snippet": "To systematically identify serum proteins with genetically supported causal effects on prostate cancer (PCa) risk and to prioritize genetically supported candidate targets.We conducted a proteome-wide causal inference analysis by integrating Bayesian colocalization, summary-data-based Mendelian randomization (SMR) with HEIDI filtering, and two-sample Mendel...",
+    "tags": [
+      "research",
+      "pubmed",
+      "Single-cell TME",
+      "single-cell",
+      "tumor microenvironment"
+    ],
+    "topicBuckets": [
+      "single-cell",
+      "oncology",
+      "immunology"
+    ],
+    "isNewToday": false,
+    "importanceScore": 48,
+    "importanceSignals": [
+      "priority topic: oncology",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
+    "isFeatured": true
+  },
+  {
+    "id": "9f119467d5beda3e",
+    "title": "Glycolytic reprogramming and immune ecosystem remodelling in the nasopharyngeal carcinoma tumour microenvironment at single-cell resolution, with a parallel preclinical radiation-induced cardiac injury context.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43207677",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43207677",
+    "source": "pubmed",
+    "publicationName": "Frontiers in cardiovascular medicine",
+    "journalName": "Frontiers in cardiovascular medicine",
+    "publishedAt": "2026-01-01T00:00:00.000Z",
+    "fetchedAt": "2026-12-18T17:54:48.395Z",
+    "snippet": "Nasopharyngeal carcinoma (NPC) exhibits marked metabolic and immune heterogeneity. Tumour glycolytic reprogramming can reinforce hypoxia-associated and immunosuppressive states, whereas irradiation can induce inflammatory and fibrotic responses in cardiac tissue. We therefore examined glycolytic and immune-state remodelling in NPC and interpreted these find...",
+    "tags": [
+      "research",
+      "pubmed",
+      "Single-cell TME",
+      "single-cell",
+      "tumor microenvironment"
+    ],
+    "topicBuckets": [
+      "single-cell",
+      "oncology",
+      "immunology",
+      "translational medicine"
+    ],
+    "isNewToday": false,
+    "importanceScore": 58,
+    "importanceSignals": [
+      "priority topic: oncology, translational medicine",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
+    "isFeatured": true
+  },
+  {
+    "id": "eda4fedf78efe85d",
+    "title": "Bone as an organ-specific metastatic immune niche: mechanisms of immune escape and therapeutic opportunities.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43201874",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43201874",
+    "source": "pubmed",
+    "publicationName": "Frontiers in immunology",
+    "journalName": "Frontiers in immunology",
+    "publishedAt": "2026-01-01T00:00:00.000Z",
+    "fetchedAt": "2026-12-18T17:54:48.395Z",
+    "snippet": "Bone metastases develop in a hematopoietically active microenvironment where marrow niches, bone remodeling, and immune regulation shape malignant-cell persistence and progression. Although myeloid recruitment, lymphocyte dysfunction, and metabolic adaptation occur across metastatic organs, their interactions with osteoclasts, osteoblast-lineage cells, and....",
+    "tags": [
+      "research",
+      "pubmed",
+      "Single-cell TME",
+      "single-cell",
+      "tumor microenvironment"
+    ],
+    "topicBuckets": [
+      "single-cell",
+      "oncology",
+      "immunology",
+      "computational biology"
+    ],
+    "isNewToday": false,
+    "importanceScore": 58,
+    "importanceSignals": [
+      "priority topic: oncology, computational biology",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
     "isFeatured": false
+  },
+  {
+    "id": "aaecbb0c7b6bd4e7",
+    "title": "Nanotherapeutics for Diabetic Foot Ulcers: Nanocarrier Design, Biological Rationale, and Translational Challenges.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43208458",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43208458",
+    "source": "pubmed",
+    "publicationName": "International journal of nanomedicine",
+    "journalName": "International journal of nanomedicine",
+    "publishedAt": "2026-01-01T00:00:00.000Z",
+    "fetchedAt": "2026-12-18T17:54:48.395Z",
+    "snippet": "Diabetic foot ulcers (DFUs) remain among the most difficult complications of diabetes because affected individuals may have overlapping ischemia, neuropathy, persistent inflammation, excessive protease activity, infection, and metabolic dysfunction. Comprehensive care, including offloading, debridement, infection control, vascular assessment and revasculari...",
+    "tags": [
+      "research",
+      "pubmed",
+      "Gene therapy inflammation",
+      "gene therapy",
+      "mRNA delivery",
+      "inflammation"
+    ],
+    "topicBuckets": [
+      "gene therapy",
+      "immunology",
+      "ai",
+      "biotech",
+      "translational medicine"
+    ],
+    "isNewToday": false,
+    "importanceScore": 68,
+    "importanceSignals": [
+      "priority topic: gene therapy, ai",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
+    "isFeatured": true
+  },
+  {
+    "id": "cd52d67b782fa781",
+    "title": "Obacunone Alleviates-Induced Acute Pyelonephritis by Reprogramming Macrophage Polarization and Potentiating Antibiotic Therapy.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43208081",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43208081",
+    "source": "pubmed",
+    "publicationName": "Infection and drug resistance",
+    "journalName": "Infection and drug resistance",
+    "publishedAt": "2026-01-01T00:00:00.000Z",
+    "fetchedAt": "2026-12-18T17:54:48.395Z",
+    "snippet": "Acute pyelonephritis (AP) is a severe upper urinary tract infection, predominantly caused by uropathogenic(), in which rising antibiotic resistance and dysregulated host immune responses complicate treatment. Bai-Feng Decoction (BFD), an empirical formula used clinically for AP, contains obacunone, a compound with reported antibacterial and immunomodulatory...",
+    "tags": [
+      "research",
+      "pubmed",
+      "Gene therapy inflammation",
+      "gene therapy",
+      "mRNA delivery",
+      "inflammation"
+    ],
+    "topicBuckets": [
+      "gene therapy",
+      "immunology",
+      "ai",
+      "translational medicine"
+    ],
+    "isNewToday": false,
+    "importanceScore": 68,
+    "importanceSignals": [
+      "priority topic: gene therapy, ai",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
+    "isFeatured": true
+  },
+  {
+    "id": "04a6c7f3e0808d06",
+    "title": "Genetic variants in the endocannabinoid system and their potential association with benign prostatic hyperplasia.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43207744",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43207744",
+    "source": "pubmed",
+    "publicationName": "Frontiers in urology",
+    "journalName": "Frontiers in urology",
+    "publishedAt": "2026-01-01T00:00:00.000Z",
+    "fetchedAt": "2026-12-18T17:54:48.395Z",
+    "snippet": "Benign prostatic hyperplasia (BPH) is a highly prevalent age-related condition and represents a growing public health challenge. Recent studies indicate that components of the endocannabinoid system (ECS) are expressed in prostate tissue and may modulate inflammatory responses, cellular proliferation, metabolic homeostasis, and lower urinary tract function,...",
+    "tags": [
+      "research",
+      "pubmed",
+      "Gene therapy inflammation",
+      "gene therapy",
+      "mRNA delivery",
+      "inflammation"
+    ],
+    "topicBuckets": [
+      "gene therapy",
+      "immunology"
+    ],
+    "isNewToday": false,
+    "importanceScore": 48,
+    "importanceSignals": [
+      "priority topic: gene therapy",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
+    "isFeatured": true
   },
   {
     "id": "d772b9f1137f4406",
@@ -3935,7 +3862,7 @@
     "publicationName": "Frontiers in cardiovascular medicine",
     "journalName": "Frontiers in cardiovascular medicine",
     "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-17T18:05:59.575Z",
+    "fetchedAt": "2026-12-18T17:54:48.395Z",
     "snippet": "Calcific aortic valve disease (CAVD) involves interactions among valve cells, immune cells, and the extracellular matrix. Therapies that slow progressive fibrocalcific remodeling remain an unmet clinical need. We review overlapping mechanisms of disease initiation and propagation and assess the evidence for intervening at different stages. Endothelial dysfu...",
     "tags": [
       "research",
@@ -3971,7 +3898,7 @@
     "publicationName": "eGastroenterology",
     "journalName": "eGastroenterology",
     "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-17T18:05:59.575Z",
+    "fetchedAt": "2026-12-18T17:54:48.395Z",
     "snippet": "Tegoprazan-amoxicillin dual therapy at conventional tegoprazan dosing has shown inconsistent eradication efficacy. We evaluated whether high-dose tegoprazan (50&#x2009;mg three times per day) with low-dose or high-dose amoxicillin could provide effective first-line treatment for() infection. This nationwide, multicentre, open-label, randomised non-inferiori...",
     "tags": [
       "research",
@@ -4004,7 +3931,7 @@
     "publicationName": "Frontiers in immunology",
     "journalName": "Frontiers in immunology",
     "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-17T18:05:59.575Z",
+    "fetchedAt": "2026-12-18T17:54:48.395Z",
     "snippet": "Sepsis is characterized by life-threatening organ dysfunction stemming from dysregulated host responses to infection and continues to represent a leading global cause of mortality and persistent long-term disability. While transcriptional signatures underlying sepsis have been thoroughly investigated, alternative splicing (AS), a core mechanism driving tran...",
     "tags": [
       "research",
@@ -4037,7 +3964,7 @@
     "publicationName": "Frontiers in immunology",
     "journalName": "Frontiers in immunology",
     "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-17T18:05:59.575Z",
+    "fetchedAt": "2026-12-18T17:54:48.395Z",
     "snippet": "Beh&#xe7;et's disease (BD) is a chronic multisystem inflammatory disorder characterised by recurrent mucocutaneous, ocular, vascular, neurological, articular, and gastrointestinal manifestations. Conventional immunosuppressive therapy remains important, but cumulative toxicity, relapse, and incomplete responses in refractory or major-organ disease have incr...",
     "tags": [
       "research",
@@ -4060,72 +3987,36 @@
       "rich summary",
       "rich metadata"
     ],
-    "isFeatured": true
+    "isFeatured": false
   },
   {
-    "id": "2f98d9ffa5933e5a",
-    "title": "Suprachoroidal injection of AL-001 in patients with neovascular age-related macular degeneration: a phase I trial.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43201276",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43201276",
+    "id": "c0623b0d3051df12",
+    "title": "CA9-Targeting Peptide-Modified Lipid Nanoparticles for Precise Delivery of siCDKL3 and Treatment of Clear Cell Renal Cell Carcinoma.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43208056",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43208056",
     "source": "pubmed",
-    "publicationName": "Frontiers in pharmacology",
-    "journalName": "Frontiers in pharmacology",
+    "publicationName": "International journal of nanomedicine",
+    "journalName": "International journal of nanomedicine",
     "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-17T18:05:59.575Z",
-    "snippet": "Neovascular age-related macular degeneration (nAMD) requires frequent anti-vascular endothelial growth factor (VEGF) injections. Suprachoroidal gene therapy may provide sustained intraocular anti-VEGF expression after one administration. We assessed the safety, tolerability, pharmacokinetics, immunogenicity, and clinical activity of AL-001, an adeno-associa...",
+    "fetchedAt": "2026-12-18T17:54:48.395Z",
+    "snippet": "The high invasiveness and therapy resistance of clear cell renal cell carcinoma (ccRCC) necessitate novel precision strategies. This study aimed to elucidate the expression characteristics, prognostic value, and oncogenic mechanisms of cyclin-dependent kinase-like 3 (CDKL3) in ccRCC, and to develop a CA9-targeted nanoparticle delivery system for the precise...",
     "tags": [
       "research",
       "pubmed",
-      "Gene therapy inflammation",
-      "gene therapy",
-      "mRNA delivery",
-      "inflammation"
+      "Spatial oncology",
+      "spatial transcriptomics",
+      "cancer"
     ],
     "topicBuckets": [
-      "gene therapy",
-      "immunology",
-      "ai",
-      "translational medicine"
+      "spatial",
+      "oncology",
+      "computational biology",
+      "ai"
     ],
     "isNewToday": false,
     "importanceScore": 68,
     "importanceSignals": [
-      "priority topic: gene therapy, ai",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
-  },
-  {
-    "id": "0562207f7bf6ad62",
-    "title": "MicroRNAs, long non-coding RNAs and circular RNAs in liver diseases: from pathogenesis to therapy.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43195702",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43195702",
-    "source": "pubmed",
-    "publicationName": "eGastroenterology",
-    "journalName": "eGastroenterology",
-    "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-17T18:05:59.575Z",
-    "snippet": "Liver disease progresses through a shared cascade of cellular injury, chronic inflammation, tissue scarring and eventual organ failure or cancer. Non-coding RNAs (ncRNAs), particularly microRNAs (miRNAs), long ncRNAs (lncRNAs) and circular RNAs (circRNAs), have emerged as important regulators of these processes. In the liver, ncRNA function is highly contex...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Gene therapy inflammation",
-      "gene therapy",
-      "mRNA delivery",
-      "inflammation"
-    ],
-    "topicBuckets": [
-      "gene therapy",
-      "immunology",
-      "ai",
-      "oncology"
-    ],
-    "isNewToday": false,
-    "importanceScore": 68,
-    "importanceSignals": [
-      "priority topic: gene therapy, ai",
+      "priority topic: oncology, computational biology",
       "high-signal source",
       "rich summary",
       "rich metadata"
@@ -4141,7 +4032,7 @@
     "publicationName": "Frontiers in genetics",
     "journalName": "Frontiers in genetics",
     "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-17T18:05:59.575Z",
+    "fetchedAt": "2026-12-18T17:54:48.395Z",
     "snippet": "Lamin A/C has context-dependent functions in cancer, but whetherexpression is consistently linked to glutamine-associated programs in gastric cancer remains uncertain. We analyzed public single-cell, spatial and bulk transcriptomic data using donor-aware inference and independently defined glutamine-related gene sets. Four matched single-cell donors and nin...",
     "tags": [
       "research",
@@ -4176,7 +4067,7 @@
     "publicationName": "Frontiers in oncology",
     "journalName": "Frontiers in oncology",
     "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-17T18:05:59.575Z",
+    "fetchedAt": "2026-12-18T17:54:48.395Z",
     "snippet": "Tertiary lymphoid structures (TLSs) are ectopic, spatially organized immune niches that develop in chronically inflamed tissues and can support local adaptive antitumor responses. In head and neck cancer, their clinical meaning is not captured by presence or absence alone: density, maturation, anatomical location, cellular composition, viral etiology, and t...",
     "tags": [
       "research",
@@ -4185,10 +4076,7 @@
       "spatial transcriptomics",
       "cancer",
       "biomarker",
-      "spatial",
-      "Biomarkers in oncology",
-      "patient stratification",
-      "oncology"
+      "spatial"
     ],
     "topicBuckets": [
       "spatial",
@@ -4198,13 +4086,52 @@
       "immunology"
     ],
     "isNewToday": false,
+    "importanceScore": 68,
     "importanceSignals": [
       "priority topic: oncology, computational biology",
       "high-signal source",
       "rich summary",
       "rich metadata"
     ],
+    "isFeatured": true
+  },
+  {
+    "id": "1ec76e1365f49528",
+    "title": "Integrating Cellular States and Spatial Niches Into Bulk Transcriptomic Biomarkers of Ovarian Cancer Immunotherapy Response.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43201575",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43201575",
+    "source": "pubmed",
+    "publicationName": "International journal of genomics",
+    "journalName": "International journal of genomics",
+    "publishedAt": "2026-01-01T00:00:00.000Z",
+    "fetchedAt": "2026-12-18T17:54:48.395Z",
+    "snippet": "Immune checkpoint blockade produces variable benefit in ovarian cancer, making the interpretation of immune signals central to biomarker development. A bulk expression score can combine tumour-reactive lymphocytes, suppressive myeloid and stromal populations and antigen-presentation programmes in malignant cells. Single-cell RNA sequencing resolves these ce...",
+    "tags": [
+      "research",
+      "pubmed",
+      "Spatial oncology",
+      "spatial transcriptomics",
+      "cancer",
+      "biomarker",
+      "spatial",
+      "immunotherapy"
+    ],
+    "topicBuckets": [
+      "spatial",
+      "oncology",
+      "computational biology",
+      "single-cell",
+      "translational medicine",
+      "immunology"
+    ],
+    "isNewToday": false,
     "importanceScore": 68,
+    "importanceSignals": [
+      "priority topic: oncology, computational biology",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
     "isFeatured": true
   },
   {
@@ -4216,7 +4143,7 @@
     "publicationName": "Frontiers in endocrinology",
     "journalName": "Frontiers in endocrinology",
     "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-17T18:05:59.575Z",
+    "fetchedAt": "2026-12-18T17:54:48.395Z",
     "snippet": "Parathyroid neoplasms comprise benign adenomas, atypical parathyroid tumors (APT), and parathyroid carcinomas (PC). Spatial transcriptomics provides an opportunity to characterize the spatial organization and transcriptional heterogeneity of parathyroid tumors; however, its application to APT and PC remains largely unexplored. In this exploratory pilot stud...",
     "tags": [
       "research",
@@ -4251,7 +4178,7 @@
     "publicationName": "Frontiers in immunology",
     "journalName": "Frontiers in immunology",
     "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-17T18:05:59.575Z",
+    "fetchedAt": "2026-12-18T17:54:48.395Z",
     "snippet": "Cancer-associated fibroblasts (CAFs) are heterogeneous stromal populations with important roles in lung adenocarcinoma (LUAD). However, clinically relevant activated CAF states and their functional determinants remain incompletely characterized. We integrated single-nucleus RNA sequencing, bulk transcriptomic cohorts, spatial transcriptomics, and clinical i...",
     "tags": [
       "research",
@@ -4288,7 +4215,7 @@
     "publicationName": "Frontiers in oncology",
     "journalName": "Frontiers in oncology",
     "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-17T18:05:59.575Z",
+    "fetchedAt": "2026-12-18T17:54:48.395Z",
     "snippet": "Ribosome biogenesis (RB) is frequently upregulated across cancers and may contribute to tumor progression. However, its potential role in head and neck squamous cell carcinoma (HNSCC) remains insufficiently characterized. Using multicenter cohorts, we developed and validated an RB-related signature for HNSCC identification and prognostic modeling using LASS...",
     "tags": [
       "research",
@@ -4314,16 +4241,16 @@
     "isFeatured": true
   },
   {
-    "id": "8e1b3f76cd46592a",
-    "title": "Neutrophil percentage-to-albumin ratio &#x131;s associated with survival in RAS wild-type metastatic colorectal cancer treated with first-line anti-epidermal growth factor receptor therapy.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43203065",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43203065",
+    "id": "d21ace97c447a3a2",
+    "title": "Nanomaterial-Induced Immunogenic Cell Death in Cancer: Modulation of Damage-Associated Molecular Pattern Signaling, Antigen Presentation, and Checkpoint Blockade Responses.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43208431",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43208431",
     "source": "pubmed",
-    "publicationName": "Revista da Associacao Medica Brasileira (1992)",
-    "journalName": "Revista da Associacao Medica Brasileira (1992)",
+    "publicationName": "International journal of nanomedicine",
+    "journalName": "International journal of nanomedicine",
     "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-17T18:05:59.575Z",
-    "snippet": "Neutrophil percentage-to-albumin ratio is an inflammation-nutrition-based biomarker with prognostic value in several malignancies. This study aimed to evaluate the prognostic significance of pretreatment neutrophil percentage-to-albumin ratio in patients with rat sarcoma viral oncogene homolog wild-type metastatic colorectal cancer receiving first-line fluo...",
+    "fetchedAt": "2026-12-18T17:54:48.395Z",
+    "snippet": "Immunogenic cell death (ICD) provides a mechanistic bridge between tumor cell killing and antitumor immunity by converting dying cancer cells into an endogenous source of antigens and danger signals. However, conventional ICD inducers often show limited tumor selectivity, insufficient immune activation, systemic toxicity, and poor synergy with immune checkp...",
     "tags": [
       "research",
       "pubmed",
@@ -4335,11 +4262,111 @@
     "topicBuckets": [
       "translational medicine",
       "oncology",
-      "ai",
       "immunology"
     ],
     "isNewToday": false,
-    "importanceScore": 68,
+    "importanceScore": 58,
+    "importanceSignals": [
+      "priority topic: translational medicine, oncology",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
+    "isFeatured": false
+  },
+  {
+    "id": "773e3dfae5c95dda",
+    "title": "Long non-coding RNAs in head and neck squamous cell carcinoma: immune escape, biomarkers and immunotherapeutic strategies.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43208285",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43208285",
+    "source": "pubmed",
+    "publicationName": "Frontiers in immunology",
+    "journalName": "Frontiers in immunology",
+    "publishedAt": "2026-01-01T00:00:00.000Z",
+    "fetchedAt": "2026-12-18T17:54:48.395Z",
+    "snippet": "Genomic alterations and immune activity provide complementary information about response to immune checkpoint blockade in head and neck squamous cell carcinoma (HNSCC). Long non-coding RNAs (lncRNAs) regulate antigen presentation, inhibitory ligands and communication between tumor, stromal and immune cells, making them potential biomarkers and targets at th...",
+    "tags": [
+      "research",
+      "pubmed",
+      "Biomarkers in oncology",
+      "biomarker",
+      "patient stratification",
+      "oncology"
+    ],
+    "topicBuckets": [
+      "translational medicine",
+      "oncology",
+      "immunology"
+    ],
+    "isNewToday": false,
+    "importanceScore": 58,
+    "importanceSignals": [
+      "priority topic: translational medicine, oncology",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
+    "isFeatured": true
+  },
+  {
+    "id": "fb9bd967535fb7c9",
+    "title": "Cytokine-mediated inflammation in breast cancer: links to immune evasion, metastasis, and drug resistance.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43208282",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43208282",
+    "source": "pubmed",
+    "publicationName": "Frontiers in immunology",
+    "journalName": "Frontiers in immunology",
+    "publishedAt": "2026-01-01T00:00:00.000Z",
+    "fetchedAt": "2026-12-18T17:54:48.395Z",
+    "snippet": "Cytokine-mediated inflammatory signaling is associated with breast cancer progression, while functional studies in defined experimental models demonstrate its contribution to immune evasion, metastasis, and therapeutic resistance. In the breast cancer microenvironment, cytokines and chemokines form dynamic autocrine and paracrine networks linking malignant....",
+    "tags": [
+      "research",
+      "pubmed",
+      "Biomarkers in oncology",
+      "biomarker",
+      "patient stratification",
+      "oncology"
+    ],
+    "topicBuckets": [
+      "translational medicine",
+      "oncology",
+      "immunology"
+    ],
+    "isNewToday": false,
+    "importanceScore": 58,
+    "importanceSignals": [
+      "priority topic: translational medicine, oncology",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
+    "isFeatured": false
+  },
+  {
+    "id": "dee162cfc10b533c",
+    "title": "Advances in neoadjuvant therapies and organ preservation strategies for low rectal cancer in the era of precision medicine.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43207956",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43207956",
+    "source": "pubmed",
+    "publicationName": "Therapeutic advances in medical oncology",
+    "journalName": "Therapeutic advances in medical oncology",
+    "publishedAt": "2026-01-01T00:00:00.000Z",
+    "fetchedAt": "2026-12-18T17:54:48.395Z",
+    "snippet": "Management of low rectal cancer requires a careful balance between oncological control and preservation of the rectum, sphincter function and quality of life. Advances in neoadjuvant therapy have shifted treatment goals from achieving resectability toward enabling durable, functionally meaningful organ preservation. This review integrates patient selection....",
+    "tags": [
+      "research",
+      "pubmed",
+      "Biomarkers in oncology",
+      "biomarker",
+      "patient stratification",
+      "oncology"
+    ],
+    "topicBuckets": [
+      "translational medicine",
+      "oncology"
+    ],
+    "isNewToday": false,
+    "importanceScore": 58,
     "importanceSignals": [
       "priority topic: translational medicine, oncology",
       "high-signal source",
