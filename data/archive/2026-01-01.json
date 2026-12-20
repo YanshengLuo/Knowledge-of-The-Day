@@ -1,5 +1,108 @@
 [
   {
+    "id": "0005bee886fd59dc",
+    "title": "Integrative multi-omics framework identifies a prognostic signature associated with cuproptosis activity in cervical cancer.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43217203",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43217203",
+    "source": "pubmed",
+    "publicationName": "Digital health",
+    "journalName": "Digital health",
+    "publishedAt": "2026-01-01T00:00:00.000Z",
+    "fetchedAt": "2026-12-20T17:31:13.005Z",
+    "snippet": "Cuproptosis is a copper-dependent form of regulated cell death. However, the prognostic value associated with cuproptosis activity in cervical cancer remains unclear. Bibliometric analysis summarized research trends in cuproptosis. Cervical cancer single-cell RNA sequencing data were analyzed after quality control, doublet removal and batch correction to id...",
+    "tags": [
+      "research",
+      "pubmed",
+      "Single-cell TME",
+      "single-cell",
+      "tumor microenvironment"
+    ],
+    "topicBuckets": [
+      "single-cell",
+      "oncology",
+      "immunology",
+      "ai",
+      "computational biology"
+    ],
+    "isNewToday": false,
+    "importanceScore": 68,
+    "importanceSignals": [
+      "priority topic: oncology, ai",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
+    "isFeatured": true
+  },
+  {
+    "id": "0496fcc7ab9b1301",
+    "title": "A single-cell-informed digital pathology framework for stemness-driven risk stratification and therapeutic vulnerability in laryngeal squamous cell carcinoma.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43213958",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43213958",
+    "source": "pubmed",
+    "publicationName": "Frontiers in cell and developmental biology",
+    "journalName": "Frontiers in cell and developmental biology",
+    "publishedAt": "2026-01-01T00:00:00.000Z",
+    "fetchedAt": "2026-12-20T17:31:13.005Z",
+    "snippet": "Laryngeal squamous cell carcinoma (LSCC) contains diverse malignant-cell states, and stem-like programs are thought to contribute to treatment failure and poor survival. We sought to define stemness-associated malignant states in LSCC, examine their relationship with the immune microenvironment and predicted drug response, and develop models for patient-lev...",
+    "tags": [
+      "research",
+      "pubmed",
+      "Single-cell TME",
+      "single-cell",
+      "tumor microenvironment"
+    ],
+    "topicBuckets": [
+      "single-cell",
+      "oncology",
+      "immunology",
+      "ai"
+    ],
+    "isNewToday": false,
+    "importanceScore": 58,
+    "importanceSignals": [
+      "priority topic: oncology, ai",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
+    "isFeatured": true
+  },
+  {
+    "id": "5d433751ddbd14f5",
+    "title": "A dynamic single-cell digital twin of colorectal cancer linking transformer-based representations to mechanistic ecosystem dynamics.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43210756",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43210756",
+    "source": "pubmed",
+    "publicationName": "PloS one",
+    "journalName": "PloS one",
+    "publishedAt": "2026-01-01T00:00:00.000Z",
+    "fetchedAt": "2026-12-20T17:31:13.005Z",
+    "snippet": "Linking high-dimensional molecular data to interpretable tumour dynamics remains a central challenge in cancer modelling. Here, we present a framework for constructing dynamic, patient-specific digital twins of colorectal cancer from single-cell transcriptomic data by integrating pretrained transformer-based representations with a mechanistic dynamical syst...",
+    "tags": [
+      "research",
+      "pubmed",
+      "Single-cell TME",
+      "single-cell",
+      "tumor microenvironment"
+    ],
+    "topicBuckets": [
+      "single-cell",
+      "oncology",
+      "immunology",
+      "ai"
+    ],
+    "isNewToday": false,
+    "importanceScore": 58,
+    "importanceSignals": [
+      "priority topic: oncology, ai",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
+    "isFeatured": true
+  },
+  {
     "id": "f789d593d2925524",
     "title": "Integrated Bulk and Single-Cell RNA Sequencing Analysis Identifies an E2F-Related Two-Gene Prognostic Signature in Colorectal Cancer.",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43208449",
@@ -8,7 +111,7 @@
     "publicationName": "OncoTargets and therapy",
     "journalName": "OncoTargets and therapy",
     "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-19T17:22:28.349Z",
+    "fetchedAt": "2026-12-20T17:31:13.005Z",
     "snippet": "E2F transcription factors are involved in colorectal cancer (CRC) development and progression. The prognostic relevance of E2F target genes, particularly their cell-specific functions within the tumor microenvironment (TME), remains incompletely clarified. Differentially expressed genes overlapping with E2F transcription factor-related genes (E2F-TFRGs) wer...",
     "tags": [
       "research",
@@ -42,7 +145,7 @@
     "publicationName": "Journal of hepatocellular carcinoma",
     "journalName": "Journal of hepatocellular carcinoma",
     "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-19T17:22:28.349Z",
+    "fetchedAt": "2026-12-20T17:31:13.005Z",
     "snippet": "Hepatocellular carcinoma (HCC) is characterized by molecular heterogeneity and a complex immune microenvironment. Existing staging systems (BCLC, AJCC/TNM) and conventional serum biomarkers (AFP, AFP-L3, DCP/PIVKA-II) stratify patients mainly according to tumor burden and liver function and do not fully identify patients with high-risk biological features.....",
     "tags": [
       "research",
@@ -69,101 +172,32 @@
     "isFeatured": true
   },
   {
-    "id": "8bf2aacbb4c33e5f",
-    "title": "Proteome-Wide Causal Inference Links Serum Proteins to Prostate Cancer and Nominates Candidate Targets.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43207957",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43207957",
+    "id": "230af18aad1e9b3e",
+    "title": "Therapeutic potential ofpod-derived tannin- and saponin-rich fractions against cisplatin-induced nephro- and neurotoxicity: a combinedandapproach.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43213956",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43213956",
     "source": "pubmed",
-    "publicationName": "Cancer informatics",
-    "journalName": "Cancer informatics",
+    "publicationName": "Frontiers in pharmacology",
+    "journalName": "Frontiers in pharmacology",
     "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-19T17:22:28.349Z",
-    "snippet": "To systematically identify serum proteins with genetically supported causal effects on prostate cancer (PCa) risk and to prioritize genetically supported candidate targets.We conducted a proteome-wide causal inference analysis by integrating Bayesian colocalization, summary-data-based Mendelian randomization (SMR) with HEIDI filtering, and two-sample Mendel...",
+    "fetchedAt": "2026-12-20T17:31:13.005Z",
+    "snippet": "This study investigated the phytochemical profile, antioxidant activity, and comparative nephro- and neuroprotective effects of tannin-rich (TRF) and saponin-rich (SRF) fractions of Acaciapods using integratedand molecular docking approaches. Pods underwent nutritional, mineral, phytochemical, and antioxidant analyses. Fractions obtained by solvent fraction...",
     "tags": [
       "research",
       "pubmed",
-      "Single-cell TME",
-      "single-cell",
-      "tumor microenvironment"
+      "Gene therapy inflammation",
+      "gene therapy",
+      "mRNA delivery",
+      "inflammation"
     ],
     "topicBuckets": [
-      "single-cell",
-      "oncology",
-      "immunology"
-    ],
-    "isNewToday": false,
-    "importanceScore": 48,
-    "importanceSignals": [
-      "priority topic: oncology",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
-  },
-  {
-    "id": "9f119467d5beda3e",
-    "title": "Glycolytic reprogramming and immune ecosystem remodelling in the nasopharyngeal carcinoma tumour microenvironment at single-cell resolution, with a parallel preclinical radiation-induced cardiac injury context.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43207677",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43207677",
-    "source": "pubmed",
-    "publicationName": "Frontiers in cardiovascular medicine",
-    "journalName": "Frontiers in cardiovascular medicine",
-    "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-19T17:22:28.349Z",
-    "snippet": "Nasopharyngeal carcinoma (NPC) exhibits marked metabolic and immune heterogeneity. Tumour glycolytic reprogramming can reinforce hypoxia-associated and immunosuppressive states, whereas irradiation can induce inflammatory and fibrotic responses in cardiac tissue. We therefore examined glycolytic and immune-state remodelling in NPC and interpreted these find...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Single-cell TME",
-      "single-cell",
-      "tumor microenvironment"
-    ],
-    "topicBuckets": [
-      "single-cell",
-      "oncology",
+      "gene therapy",
       "immunology",
-      "translational medicine"
+      "ai"
     ],
     "isNewToday": false,
     "importanceScore": 58,
     "importanceSignals": [
-      "priority topic: oncology, translational medicine",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
-  },
-  {
-    "id": "aaecbb0c7b6bd4e7",
-    "title": "Nanotherapeutics for Diabetic Foot Ulcers: Nanocarrier Design, Biological Rationale, and Translational Challenges.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43208458",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43208458",
-    "source": "pubmed",
-    "publicationName": "International journal of nanomedicine",
-    "journalName": "International journal of nanomedicine",
-    "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-19T17:22:28.349Z",
-    "snippet": "Diabetic foot ulcers (DFUs) remain among the most difficult complications of diabetes because affected individuals may have overlapping ischemia, neuropathy, persistent inflammation, excessive protease activity, infection, and metabolic dysfunction. Comprehensive care, including offloading, debridement, infection control, vascular assessment and revasculari...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Gene therapy inflammation",
-      "gene therapy",
-      "mRNA delivery",
-      "inflammation"
-    ],
-    "topicBuckets": [
-      "gene therapy",
-      "immunology",
-      "ai",
-      "biotech",
-      "translational medicine"
-    ],
-    "isNewToday": false,
-    "importanceScore": 68,
-    "importanceSignals": [
       "priority topic: gene therapy, ai",
       "high-signal source",
       "rich summary",
@@ -172,67 +206,36 @@
     "isFeatured": true
   },
   {
-    "id": "cd52d67b782fa781",
-    "title": "Obacunone Alleviates-Induced Acute Pyelonephritis by Reprogramming Macrophage Polarization and Potentiating Antibiotic Therapy.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43208081",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43208081",
+    "id": "dbc767c36a85ea6e",
+    "title": "Continuous Androgen Receptor and Neuroendocrine Programs in Prostate Cancer: Integrative Analysis of Bulk, Single-Cell, and Spatial Transcriptomes.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43214018",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43214018",
     "source": "pubmed",
-    "publicationName": "Infection and drug resistance",
-    "journalName": "Infection and drug resistance",
+    "publicationName": "Cancer informatics",
+    "journalName": "Cancer informatics",
     "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-19T17:22:28.349Z",
-    "snippet": "Acute pyelonephritis (AP) is a severe upper urinary tract infection, predominantly caused by uropathogenic(), in which rising antibiotic resistance and dysregulated host immune responses complicate treatment. Bai-Feng Decoction (BFD), an empirical formula used clinically for AP, contains obacunone, a compound with reported antibacterial and immunomodulatory...",
+    "fetchedAt": "2026-12-20T17:31:13.005Z",
+    "snippet": "Joint androgen receptor (AR) and neuroendocrine (NE) scores can summarize different biological relationships. We assessed their distribution, model-dependent transcriptional associations, clinical outcomes, and cell-level and spatial co-detection in prostate cancer. Public datasets were analyzed from June to October 2026. Mixture models assessed joint score...",
     "tags": [
       "research",
       "pubmed",
-      "Gene therapy inflammation",
-      "gene therapy",
-      "mRNA delivery",
-      "inflammation"
+      "Spatial oncology",
+      "spatial transcriptomics",
+      "cancer",
+      "single-cell",
+      "spatial"
     ],
     "topicBuckets": [
-      "gene therapy",
-      "immunology",
-      "ai",
+      "spatial",
+      "oncology",
+      "computational biology",
+      "single-cell",
       "translational medicine"
     ],
     "isNewToday": false,
     "importanceScore": 68,
     "importanceSignals": [
-      "priority topic: gene therapy, ai",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
-  },
-  {
-    "id": "04a6c7f3e0808d06",
-    "title": "Genetic variants in the endocannabinoid system and their potential association with benign prostatic hyperplasia.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43207744",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43207744",
-    "source": "pubmed",
-    "publicationName": "Frontiers in urology",
-    "journalName": "Frontiers in urology",
-    "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-19T17:22:28.349Z",
-    "snippet": "Benign prostatic hyperplasia (BPH) is a highly prevalent age-related condition and represents a growing public health challenge. Recent studies indicate that components of the endocannabinoid system (ECS) are expressed in prostate tissue and may modulate inflammatory responses, cellular proliferation, metabolic homeostasis, and lower urinary tract function,...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Gene therapy inflammation",
-      "gene therapy",
-      "mRNA delivery",
-      "inflammation"
-    ],
-    "topicBuckets": [
-      "gene therapy",
-      "immunology"
-    ],
-    "isNewToday": false,
-    "importanceScore": 48,
-    "importanceSignals": [
-      "priority topic: gene therapy",
+      "priority topic: oncology, computational biology",
       "high-signal source",
       "rich summary",
       "rich metadata"
@@ -248,7 +251,7 @@
     "publicationName": "International journal of nanomedicine",
     "journalName": "International journal of nanomedicine",
     "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-19T17:22:28.349Z",
+    "fetchedAt": "2026-12-20T17:31:13.005Z",
     "snippet": "The high invasiveness and therapy resistance of clear cell renal cell carcinoma (ccRCC) necessitate novel precision strategies. This study aimed to elucidate the expression characteristics, prognostic value, and oncogenic mechanisms of cyclin-dependent kinase-like 3 (CDKL3) in ccRCC, and to develop a CA9-targeted nanoparticle delivery system for the precise...",
     "tags": [
       "research",
@@ -282,7 +285,7 @@
     "publicationName": "Frontiers in genetics",
     "journalName": "Frontiers in genetics",
     "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-19T17:22:28.349Z",
+    "fetchedAt": "2026-12-20T17:31:13.005Z",
     "snippet": "Lamin A/C has context-dependent functions in cancer, but whetherexpression is consistently linked to glutamine-associated programs in gastric cancer remains uncertain. We analyzed public single-cell, spatial and bulk transcriptomic data using donor-aware inference and independently defined glutamine-related gene sets. Four matched single-cell donors and nin...",
     "tags": [
       "research",
@@ -317,7 +320,7 @@
     "publicationName": "Frontiers in oncology",
     "journalName": "Frontiers in oncology",
     "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-19T17:22:28.349Z",
+    "fetchedAt": "2026-12-20T17:31:13.005Z",
     "snippet": "Tertiary lymphoid structures (TLSs) are ectopic, spatially organized immune niches that develop in chronically inflamed tissues and can support local adaptive antitumor responses. In head and neck cancer, their clinical meaning is not captured by presence or absence alone: density, maturation, anatomical location, cellular composition, viral etiology, and t...",
     "tags": [
       "research",
@@ -354,7 +357,7 @@
     "publicationName": "International journal of genomics",
     "journalName": "International journal of genomics",
     "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-19T17:22:28.349Z",
+    "fetchedAt": "2026-12-20T17:31:13.005Z",
     "snippet": "Immune checkpoint blockade produces variable benefit in ovarian cancer, making the interpretation of immune signals central to biomarker development. A bulk expression score can combine tumour-reactive lymphocytes, suppressive myeloid and stromal populations and antigen-presentation programmes in malignant cells. Single-cell RNA sequencing resolves these ce...",
     "tags": [
       "research",
@@ -385,34 +388,32 @@
     "isFeatured": true
   },
   {
-    "id": "1391db6f9c64da88",
-    "title": "Two-stage spatial transcriptomic profiling of parathyroid tumors: an exploratory pilot study.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43201040",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43201040",
+    "id": "3bcc2b1ecacbd51d",
+    "title": "Pelvic versus Prophylactic Pelvic Plus Para-Aortic Irradiation with Concurrent Chemoradiotherapy for High-Risk Cervical Cancer: A Retrospective Cohort Study.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43217498",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43217498",
     "source": "pubmed",
-    "publicationName": "Frontiers in endocrinology",
-    "journalName": "Frontiers in endocrinology",
+    "publicationName": "International journal of general medicine",
+    "journalName": "International journal of general medicine",
     "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-19T17:22:28.349Z",
-    "snippet": "Parathyroid neoplasms comprise benign adenomas, atypical parathyroid tumors (APT), and parathyroid carcinomas (PC). Spatial transcriptomics provides an opportunity to characterize the spatial organization and transcriptional heterogeneity of parathyroid tumors; however, its application to APT and PC remains largely unexplored. In this exploratory pilot stud...",
+    "fetchedAt": "2026-12-20T17:31:13.005Z",
+    "snippet": "To compare oncological outcomes and treatment-related toxicity between pelvic irradiation (PI) and prophylactic pelvic plus para-aortic radiotherapy (PPART), both combined with concurrent chemoradiotherapy (CCRT), in patients with high-risk cervical cancer without confirmed pretreatment para-aortic lymph-node metastasis. This single-center retrospective coh...",
     "tags": [
       "research",
       "pubmed",
-      "Spatial oncology",
-      "spatial transcriptomics",
-      "cancer",
-      "spatial"
+      "Biomarkers in oncology",
+      "biomarker",
+      "patient stratification",
+      "oncology"
     ],
     "topicBuckets": [
-      "spatial",
-      "oncology",
-      "computational biology",
-      "ai"
+      "translational medicine",
+      "oncology"
     ],
     "isNewToday": false,
-    "importanceScore": 68,
+    "importanceScore": 58,
     "importanceSignals": [
-      "priority topic: oncology, computational biology",
+      "priority topic: translational medicine, oncology",
       "high-signal source",
       "rich summary",
       "rich metadata"
@@ -420,36 +421,34 @@
     "isFeatured": true
   },
   {
-    "id": "d80f6fab1171e415",
-    "title": "Integrated single-nucleus and spatial transcriptomics associate LRRC15 with an activated POSTNfibroblast program in lung adenocarcinoma: functional evidence from TGF-&#x3b2;1-treated MRC-5 fibroblasts.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43200957",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43200957",
+    "id": "ca948db30ad4c6f1",
+    "title": "Gan Ai Kang Fu Formula Plus Hepatic Arterial Infusion Chemotherapy and Targeted Immunotherapy in Intermediate-to-Advanced Hepatocellular Carcinoma: Retrospective Evaluation of Clinical Outcomes and the Association of HSPA4 with Therapeutic Response.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43217302",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43217302",
     "source": "pubmed",
-    "publicationName": "Frontiers in immunology",
-    "journalName": "Frontiers in immunology",
+    "publicationName": "Journal of hepatocellular carcinoma",
+    "journalName": "Journal of hepatocellular carcinoma",
     "publishedAt": "2026-01-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-19T17:22:28.349Z",
-    "snippet": "Cancer-associated fibroblasts (CAFs) are heterogeneous stromal populations with important roles in lung adenocarcinoma (LUAD). However, clinically relevant activated CAF states and their functional determinants remain incompletely characterized. We integrated single-nucleus RNA sequencing, bulk transcriptomic cohorts, spatial transcriptomics, and clinical i...",
+    "fetchedAt": "2026-12-20T17:31:13.005Z",
+    "snippet": "Hepatocellular carcinoma (HCC) is a fatal malignancy. Effective therapies for intermediate-to-advanced HCC remain limited, posing challenges to clinical management. This retrospective study evaluated the efficacy of Gan Ai Kang Fu (GAKF) formula combined with hepatic arterial infusion chemotherapy plus targeted immunotherapy (HTI) in patients with intermedi...",
     "tags": [
       "research",
       "pubmed",
-      "Spatial oncology",
-      "spatial transcriptomics",
-      "cancer",
-      "spatial"
+      "Biomarkers in oncology",
+      "biomarker",
+      "patient stratification",
+      "oncology",
+      "immunotherapy"
     ],
     "topicBuckets": [
-      "spatial",
+      "translational medicine",
       "oncology",
-      "computational biology",
-      "ai",
-      "single-cell",
-      "translational medicine"
+      "ai"
     ],
     "isNewToday": false,
     "importanceScore": 68,
     "importanceSignals": [
-      "priority topic: oncology, computational biology",
+      "priority topic: translational medicine, oncology",
       "high-signal source",
       "rich summary",
       "rich metadata"
