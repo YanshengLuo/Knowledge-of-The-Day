@@ -8,7 +8,7 @@
     "publicationName": "Chemistry & biodiversity",
     "journalName": "Chemistry & biodiversity",
     "publishedAt": "2026-12-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-22T19:40:42.674Z",
+    "fetchedAt": "2026-12-23T19:22:04.589Z",
     "snippet": "Bee-derived products represent valuable matrices in bio-medicine due to their complex bioactive profiles. This study investigated the therapeutic potential of standardized, wax and oil free ethanolic extracts of propolis and bee bread (perga) from the high-altitude flora of Bing&#xf6;l (T&#xfc;rkiye). Phenolic fingerprints were characterized using LC-MS/MS....",
     "tags": [
       "research",
@@ -41,7 +41,7 @@
     "publicationName": "Cancer medicine",
     "journalName": "Cancer medicine",
     "publishedAt": "2026-12-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-22T19:40:42.674Z",
+    "fetchedAt": "2026-12-23T19:22:04.589Z",
     "snippet": "The MEK1/2 inhibitor trametinib (MEKi) has demonstrated a robust antitumor effect on KRAS-mutant lung cancer. However, it is imperative to explore more drug combination strategies to enhance MEKi efficacy and reduce adverse effects. Artesunate (ART) is a promising candidate that is clinically well-tolerated and can induce tumor cell apoptosis. Here, using a...",
     "tags": [
       "research",
@@ -49,18 +49,16 @@
       "Computational oncology",
       "computational biology",
       "oncology",
-      "single-cell",
-      "Single-cell TME",
-      "tumor microenvironment"
+      "single-cell"
     ],
     "topicBuckets": [
       "computational biology",
       "oncology",
       "single-cell",
-      "translational medicine",
-      "immunology"
+      "translational medicine"
     ],
     "isNewToday": false,
+    "importanceScore": 75,
     "importanceSignals": [
       "published this month",
       "priority topic: computational biology, oncology",
@@ -68,7 +66,77 @@
       "rich summary",
       "rich metadata"
     ],
+    "isFeatured": true
+  },
+  {
+    "id": "20532e8c64a93e0a",
+    "title": "BAP1 Mutation-Associated Risk Stratification Emphasizes the Pivotal Role of ACADSB in Clear Cell Renal Cell Carcinoma.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43228604",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43228604",
+    "source": "pubmed",
+    "publicationName": "Journal of cellular and molecular medicine",
+    "journalName": "Journal of cellular and molecular medicine",
+    "publishedAt": "2026-12-01T00:00:00.000Z",
+    "fetchedAt": "2026-12-23T19:22:04.589Z",
+    "snippet": "Clear cell renal cell carcinoma (ccRCC) is a biologically aggressive malignancy in which BAP1 mutations have been linked to poor prognosis. To address the lack of a validated stratification model centered on BAP1-related molecular features, we developed the BAP1 mutation-related risk stratification (BAP1MRRS) model by integrating multi-omics data from TCGA-...",
+    "tags": [
+      "research",
+      "pubmed",
+      "Single-cell TME",
+      "single-cell",
+      "tumor microenvironment"
+    ],
+    "topicBuckets": [
+      "single-cell",
+      "oncology",
+      "immunology",
+      "computational biology"
+    ],
+    "isNewToday": false,
+    "importanceScore": 65,
+    "importanceSignals": [
+      "published this month",
+      "priority topic: oncology, computational biology",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
+    "isFeatured": true
+  },
+  {
+    "id": "e0a036477842698d",
+    "title": "Integrated Single-Cell and Bulk Transcriptomics Defines the Disease-Specific Endothelial Cell Landscape and Immune Microenvironment Characteristics in Thyroiditis and Thyroid Cancer.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43228584",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43228584",
+    "source": "pubmed",
+    "publicationName": "Journal of cellular and molecular medicine",
+    "journalName": "Journal of cellular and molecular medicine",
+    "publishedAt": "2026-12-01T00:00:00.000Z",
+    "fetchedAt": "2026-12-23T19:22:04.589Z",
+    "snippet": "Hashimoto's thyroiditis (HT) is a prevalent autoimmune thyroid disorder associated with chronic inflammation and immune cell infiltration. Accumulating evidence suggests that HT may predispose individuals to papillary thyroid carcinoma (PTC), though the cellular and molecular mechanisms remain incompletely understood. In particular, the role of endothelial....",
+    "tags": [
+      "research",
+      "pubmed",
+      "Single-cell TME",
+      "single-cell",
+      "tumor microenvironment"
+    ],
+    "topicBuckets": [
+      "single-cell",
+      "oncology",
+      "immunology",
+      "ai",
+      "computational biology"
+    ],
+    "isNewToday": false,
     "importanceScore": 75,
+    "importanceSignals": [
+      "published this month",
+      "priority topic: oncology, ai",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
     "isFeatured": true
   },
   {
@@ -80,7 +148,7 @@
     "publicationName": "CNS neuroscience & therapeutics",
     "journalName": "CNS neuroscience & therapeutics",
     "publishedAt": "2026-12-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-22T19:40:42.674Z",
+    "fetchedAt": "2026-12-23T19:22:04.589Z",
     "snippet": "Ribonucleases regulate RNA metabolism and innate immunity. However, their role in gliomas remains unclear. Given the myeloid-dominant and suppressive microenvironment, we aimed to integrate multi-cohort analyses and experiments to define RNase-based stratification and clarify the role of RNASET2 in shaping immunity. Six independent glioma cohorts were analy...",
     "tags": [
       "research",
@@ -109,6 +177,75 @@
     "isFeatured": true
   },
   {
+    "id": "ad106c82b388d0b7",
+    "title": "Sodium Butyrate Protects Against Diabetic Ischemic Stroke Through Microglial Modulation of TLR4/NF-&#x3ba;B/NLRP3 Signaling.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43231023",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43231023",
+    "source": "pubmed",
+    "publicationName": "CNS neuroscience & therapeutics",
+    "journalName": "CNS neuroscience & therapeutics",
+    "publishedAt": "2026-12-01T00:00:00.000Z",
+    "fetchedAt": "2026-12-23T19:22:04.589Z",
+    "snippet": "Diabetes exacerbates neuroinflammation and ischemic brain injury after stroke. Sodium butyrate (NaB) has neuroprotective potential, but the contribution of microglia and TLR4-associated inflammatory mechanisms in diabetic ischemic stroke remains unclear. Published evidence on butyrate alterations in ischemic and hypoxic conditions was descriptively synthesi...",
+    "tags": [
+      "research",
+      "pubmed",
+      "Gene therapy inflammation",
+      "gene therapy",
+      "mRNA delivery",
+      "inflammation"
+    ],
+    "topicBuckets": [
+      "gene therapy",
+      "immunology",
+      "ai"
+    ],
+    "isNewToday": false,
+    "importanceScore": 65,
+    "importanceSignals": [
+      "published this month",
+      "priority topic: gene therapy, ai",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
+    "isFeatured": true
+  },
+  {
+    "id": "f647fe0ba0508c90",
+    "title": "A case of childhoodbacteremia combined withand review ofspecies infection.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43227307",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43227307",
+    "source": "pubmed",
+    "publicationName": "The Journal of international medical research",
+    "journalName": "The Journal of international medical research",
+    "publishedAt": "2026-12-01T00:00:00.000Z",
+    "fetchedAt": "2026-12-23T19:22:04.589Z",
+    "snippet": "is a Gram-negative, halophilic bacterium commonly found in saline environments, and human infections are rarely reported. Herein, we described a case ofbacteremia in a female infant coinfected with community-acquired. The patient presented with a 9-day history of recurrent fever, andimmunoglobulin M antibody was positive. Blood culture yielded gray, moist c...",
+    "tags": [
+      "research",
+      "pubmed",
+      "Gene therapy inflammation",
+      "gene therapy",
+      "mRNA delivery",
+      "inflammation"
+    ],
+    "topicBuckets": [
+      "gene therapy",
+      "immunology"
+    ],
+    "isNewToday": false,
+    "importanceScore": 55,
+    "importanceSignals": [
+      "published this month",
+      "priority topic: gene therapy",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
+    "isFeatured": true
+  },
+  {
     "id": "eebc39ed8ba9ec24",
     "title": "Clinical Characteristics and Outcomes of Patients With 16S Ribosomal RNA-Positive and Culture-Negative Infective Endocarditis.",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43225572",
@@ -117,7 +254,7 @@
     "publicationName": "Open forum infectious diseases",
     "journalName": "Open forum infectious diseases",
     "publishedAt": "2026-12-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-22T19:40:42.674Z",
+    "fetchedAt": "2026-12-23T19:22:04.589Z",
     "snippet": "16S ribosomal RNA (rRNA) gene polymerase chain reaction (PCR) is a reliable diagnostic tool for infective endocarditis (IE) when cultures are negative, especially after antibiotic exposure. The clinical impact of PCR-based diagnosis in intensive care units is unclear. This study compared clinical characteristics, management, and outcomes according to valve....",
     "tags": [
       "research",
@@ -138,6 +275,115 @@
     "importanceSignals": [
       "published this month",
       "priority topic: gene therapy, ai",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
+    "isFeatured": true
+  },
+  {
+    "id": "5dec9f4c15119543",
+    "title": "Association Between the Advanced Lung Cancer Inflammation Index and 28-Day Mortality in Critically Ill Sepsis Patients: A Retrospective Cohort Study.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43231025",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43231025",
+    "source": "pubmed",
+    "publicationName": "Immunity, inflammation and disease",
+    "journalName": "Immunity, inflammation and disease",
+    "publishedAt": "2026-12-01T00:00:00.000Z",
+    "fetchedAt": "2026-12-23T19:22:04.589Z",
+    "snippet": "Early risk stratification remains challenging in patients with sepsis admitted to the intensive care unit (ICU). The advanced lung cancer inflammation index (ALI) has been studied in several clinical populations, but its association with short-term mortality in critically ill patients with sepsis remains uncertain. Adult ICU encounters meeting sepsis criter...",
+    "tags": [
+      "research",
+      "pubmed",
+      "Biomarkers in oncology",
+      "biomarker",
+      "patient stratification",
+      "oncology"
+    ],
+    "topicBuckets": [
+      "translational medicine",
+      "oncology",
+      "ai",
+      "immunology"
+    ],
+    "isNewToday": false,
+    "importanceScore": 75,
+    "importanceSignals": [
+      "published this month",
+      "priority topic: translational medicine, oncology",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
+    "isFeatured": true
+  },
+  {
+    "id": "25f0c532477d7277",
+    "title": "Deep learning classification of oral mucosal tissues and cancers from raw OCT A-scan signals: a biomarker validation study.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43230420",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43230420",
+    "source": "pubmed",
+    "publicationName": "Journal of biomedical optics",
+    "journalName": "Journal of biomedical optics",
+    "publishedAt": "2026-12-01T00:00:00.000Z",
+    "fetchedAt": "2026-12-23T19:22:04.589Z",
+    "snippet": "A simple OCT A-scan signal captures critical information pertaining to the underlying tissues, and its intensity pattern varies distinctly between healthy and cancerous tissues. Prior studies have shown that key characteristics of OCT, such as peak amplitude, frequency, and scattering changes in amplitude and traditionally extracted OCT features such as slo...",
+    "tags": [
+      "research",
+      "pubmed",
+      "Biomarkers in oncology",
+      "biomarker",
+      "patient stratification",
+      "oncology"
+    ],
+    "topicBuckets": [
+      "translational medicine",
+      "oncology",
+      "ai"
+    ],
+    "isNewToday": false,
+    "importanceScore": 75,
+    "importanceSignals": [
+      "published this month",
+      "priority topic: translational medicine, oncology",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
+    "isFeatured": true
+  },
+  {
+    "id": "92cd556b3d065a13",
+    "title": "Integrated multi-omics and machine learning analyses to improve and explore molecular subtypes and immune profiles of primary hepatocellular carcinoma.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43229873",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43229873",
+    "source": "pubmed",
+    "publicationName": "Discover oncology",
+    "journalName": "Discover oncology",
+    "publishedAt": "2026-12-01T00:00:00.000Z",
+    "fetchedAt": "2026-12-23T19:22:04.589Z",
+    "snippet": "Hepatocellular carcinoma (HCC) is a highly heterogeneous malignancy with poor prognosis and limited treatment options. A comprehensive understanding of its molecular subtypes and immune context is urgently needed to guide precision therapy. We performed an integrative analysis of transcriptomic, epigenetic, and genomic data from TCGA-LIHC and 10 external HC...",
+    "tags": [
+      "research",
+      "pubmed",
+      "Biomarkers in oncology",
+      "biomarker",
+      "patient stratification",
+      "oncology",
+      "machine learning"
+    ],
+    "topicBuckets": [
+      "translational medicine",
+      "oncology",
+      "ai",
+      "computational biology",
+      "immunology"
+    ],
+    "isNewToday": false,
+    "importanceScore": 75,
+    "importanceSignals": [
+      "published this month",
+      "priority topic: translational medicine, oncology",
       "high-signal source",
       "rich summary",
       "rich metadata"
