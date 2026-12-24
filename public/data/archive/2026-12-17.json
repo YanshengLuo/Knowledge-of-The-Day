@@ -1,39 +1,115 @@
 [
   {
-    "id": "50355db7e9bbfb28",
-    "title": "Multiomic profiling maps IMPDH1 across epithelial states and spatial proliferative programs in colorectal cancer.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43222920",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43222920",
+    "id": "ba0f249c4352a964",
+    "title": "Tumor-Dependent Effects of Dietary Tryptophan on Circulating Hemostatic and Platelet-Associated Proteins.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43238194",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43238194",
     "source": "pubmed",
-    "publicationName": "Computational biology and chemistry",
-    "journalName": "Computational biology and chemistry",
+    "publicationName": "Cells",
+    "journalName": "Cells",
     "publishedAt": "2026-12-17T00:00:00.000Z",
-    "fetchedAt": "2026-12-23T19:22:04.589Z",
-    "snippet": "The MYC-IMPDH1/2 pathway is established in colorectal cancer (CRC), but its expression across human epithelial states and tissue environments remains incompletely resolved. We integrated public single-cell and spatial transcriptomes with a separately collected epithelial RNA cohort, paired tissue metabolomics and proteomics to map these contexts. The discov...",
+    "fetchedAt": "2026-12-24T19:16:59.146Z",
+    "snippet": "Cancer-associated thrombosis (CAT) remains a major contributor to morbidity and mortality in cancer patients. In a recent study, we showed that high dietary tryptophan enhances venous thrombosis in tumor-bearing mice; however, circulating proteins connecting diet, tumor presence, and thrombosis have remained poorly defined. In the current study, C57BL/6 J m...",
     "tags": [
       "research",
       "pubmed",
-      "Spatial oncology",
-      "spatial transcriptomics",
-      "cancer",
-      "spatial"
+      "Computational oncology",
+      "computational biology",
+      "oncology",
+      "Biomarkers in oncology",
+      "biomarker",
+      "patient stratification"
     ],
     "topicBuckets": [
-      "spatial",
-      "oncology",
       "computational biology",
+      "oncology",
       "ai",
-      "single-cell"
+      "translational medicine"
     ],
     "isNewToday": false,
-    "importanceScore": 82,
     "importanceSignals": [
-      "recent",
-      "priority topic: oncology, computational biology",
+      "published this month",
+      "priority topic: computational biology, oncology",
       "high-signal source",
       "rich summary",
       "rich metadata"
     ],
+    "importanceScore": 75,
     "isFeatured": true
+  },
+  {
+    "id": "582457e0eca77613",
+    "title": "Beyond the Tumor Cell: How Cancer-Associated Fibroblasts' Reprogramming Modulates Targeted Therapy Response Across HR+, HER2+, and Triple-Negative Breast Cancer.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43238195",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43238195",
+    "source": "pubmed",
+    "publicationName": "Cells",
+    "journalName": "Cells",
+    "publishedAt": "2026-12-17T00:00:00.000Z",
+    "fetchedAt": "2026-12-24T19:16:59.146Z",
+    "snippet": "Breast cancer (BC) therapeutic resistance is a dynamic process driven by both tumor-intrinsic and tumor microenvironment (TME)-related mechanisms. Accumulating evidence highlights the pivotal role of cancer-associated fibroblasts (CAFs), a major TME component, in modulating treatment outcomes, promoting immune evasion, and sustaining tumor progression. Base...",
+    "tags": [
+      "research",
+      "pubmed",
+      "Single-cell TME",
+      "single-cell",
+      "tumor microenvironment",
+      "Biomarkers in oncology",
+      "biomarker",
+      "patient stratification",
+      "oncology"
+    ],
+    "topicBuckets": [
+      "single-cell",
+      "oncology",
+      "immunology",
+      "ai",
+      "translational medicine"
+    ],
+    "isNewToday": false,
+    "importanceSignals": [
+      "published this month",
+      "priority topic: oncology, ai",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
+    "importanceScore": 75,
+    "isFeatured": true
+  },
+  {
+    "id": "e6d64e62d81561e9",
+    "title": "Rethinking Therapeutic Strategies for KRAS-Mutant Cancers: The Promise of Drug Repurposing.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43238198",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43238198",
+    "source": "pubmed",
+    "publicationName": "Cells",
+    "journalName": "Cells",
+    "publishedAt": "2026-12-17T00:00:00.000Z",
+    "fetchedAt": "2026-12-24T19:16:59.146Z",
+    "snippet": "KRAS is a major oncogenic driver in non-small cell lung, pancreatic, and colorectal cancers. Although KRAS G12C inhibitors represent a therapeutic advancement, responses remain modest and resistance commonly develops. Drug repurposing may offer a rapid strategy to expand treatment options. This review summarizes preclinical evidence for repurposed agents ta...",
+    "tags": [
+      "research",
+      "pubmed",
+      "Biomarkers in oncology",
+      "biomarker",
+      "patient stratification",
+      "oncology"
+    ],
+    "topicBuckets": [
+      "translational medicine",
+      "oncology",
+      "ai"
+    ],
+    "isNewToday": false,
+    "importanceScore": 75,
+    "importanceSignals": [
+      "published this month",
+      "priority topic: translational medicine, oncology",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
+    "isFeatured": false
   }
 ]
