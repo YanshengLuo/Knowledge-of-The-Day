@@ -1,33 +1,69 @@
 [
   {
-    "id": "41e88c7278fbda01",
-    "title": "Nanobodies as Enzyme Inhibitors in Cancer: Mechanistic Principles and Therapeutic Applications.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43238238",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43238238",
+    "id": "7c2ec92f671dfa0c",
+    "title": "Geraniin targets cGAS to disrupt DNA binding and inflammation.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43240143",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43240143",
     "source": "pubmed",
-    "publicationName": "Biotech (Basel (Switzerland))",
-    "journalName": "Biotech (Basel (Switzerland))",
+    "publicationName": "Phytomedicine : international journal of phytotherapy and phytopharmacology",
+    "journalName": "Phytomedicine : international journal of phytotherapy and phytopharmacology",
     "publishedAt": "2026-12-18T00:00:00.000Z",
-    "fetchedAt": "2026-12-24T19:16:59.146Z",
-    "snippet": "Selective inhibition of cancer-associated enzymes remains challenging because conserved catalytic sites can limit target discrimination and increase toxicity. Nanobodies, the approximately 12-15 kDa variable domains of camelid heavy-chain-only antibodies (VHH domains), offer a complementary strategy by accessing recessed functional epitopes while recognizin...",
+    "fetchedAt": "2026-12-25T19:05:15.948Z",
+    "snippet": "Aberrant activation of the cyclic GMP-AMP synthase (cGAS)-stimulator of interferon genes (STING) signaling pathway contributes to inflammatory and autoimmune diseases, making cGAS an attractive therapeutic target. This study aimed to determine whether geraniin directly inhibits cGAS and to define the structural and cellular basis of its inhibition. This stu...",
     "tags": [
       "research",
       "pubmed",
-      "Biomarkers in oncology",
-      "biomarker",
-      "patient stratification",
-      "oncology"
+      "Gene therapy inflammation",
+      "gene therapy",
+      "mRNA delivery",
+      "inflammation"
     ],
     "topicBuckets": [
-      "translational medicine",
-      "oncology",
+      "gene therapy",
+      "immunology",
       "ai"
     ],
     "isNewToday": false,
-    "importanceScore": 82,
+    "importanceScore": 65,
     "importanceSignals": [
-      "recent",
-      "priority topic: translational medicine, oncology",
+      "published this month",
+      "priority topic: gene therapy, ai",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
+    "isFeatured": true
+  },
+  {
+    "id": "966100185a1a858d",
+    "title": "A mitoxyperiosis mechanism-informed four-gene expression score is associated with higher grade in clear cell renal cell carcinoma.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43240540",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43240540",
+    "source": "pubmed",
+    "publicationName": "Cancer genetics",
+    "journalName": "Cancer genetics",
+    "publishedAt": "2026-12-18T00:00:00.000Z",
+    "fetchedAt": "2026-12-25T19:05:15.948Z",
+    "snippet": "Mitoxyperiosis links innate immune and metabolic stress to mitochondrial oxidative membrane injury. We evaluated a mechanism-informed expression score in clear cell renal cell carcinoma (ccRCC). Equal4 averages standardized BAK1, BAX, BID, and SLC7A11 expression. We examined its response in mouse macrophages and its clinical and molecular associations acros...",
+    "tags": [
+      "research",
+      "pubmed",
+      "Spatial oncology",
+      "spatial transcriptomics",
+      "cancer"
+    ],
+    "topicBuckets": [
+      "spatial",
+      "oncology",
+      "computational biology",
+      "translational medicine",
+      "immunology"
+    ],
+    "isNewToday": false,
+    "importanceScore": 75,
+    "importanceSignals": [
+      "published this month",
+      "priority topic: oncology, computational biology",
       "high-signal source",
       "rich summary",
       "rich metadata"
