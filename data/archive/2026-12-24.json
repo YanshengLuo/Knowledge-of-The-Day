@@ -8,7 +8,7 @@
     "publicationName": "Expert opinion on drug discovery",
     "journalName": "Expert opinion on drug discovery",
     "publishedAt": "2026-12-24T00:00:00.000Z",
-    "fetchedAt": "2026-12-27T18:15:51.182Z",
+    "fetchedAt": "2026-12-28T23:03:16.408Z",
     "snippet": "Integrating computational and experimental methods is widely expected to accelerate small-molecule discovery, but the evidence comes mostly from published successes in well-resourced industrial settings. Written from an industrial perspective, this article discusses twelve published and internal examples and three further failures to ask what integration co...",
     "tags": [
       "research",
@@ -43,7 +43,7 @@
     "publicationName": "Journal for immunotherapy of cancer",
     "journalName": "Journal for immunotherapy of cancer",
     "publishedAt": "2026-12-24T00:00:00.000Z",
-    "fetchedAt": "2026-12-27T18:15:51.182Z",
+    "fetchedAt": "2026-12-28T23:03:16.408Z",
     "snippet": "Fusion-derived neoantigens are ideal targets for precision immunotherapy because of their high immunogenicity and clonality. However, their reliable identification is limited by the scarcity of labeled data, and the gap between in silico predictions and biological reality. We developed FusNeoPred, a biologically calibrated deep learning framework that integ...",
     "tags": [
       "research",
@@ -66,331 +66,38 @@
       "rich summary",
       "rich metadata"
     ],
-    "isFeatured": false
-  },
-  {
-    "id": "051b90560689e96c",
-    "title": "Mapping multiregional image-localized biopsies to MRI habitats reveals biologically significant glioma tissue states and patterns of cellular subpopulations.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43237640",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43237640",
-    "source": "pubmed",
-    "publicationName": "Neuro-oncology",
-    "journalName": "Neuro-oncology",
-    "publishedAt": "2026-12-24T00:00:00.000Z",
-    "fetchedAt": "2026-12-27T18:15:51.182Z",
-    "snippet": "Magnetic Resonance Imaging (MRI) is the mainstay for neurosurgical oncology but not for informing us about glioma biology. An obstacle to developing MR-based glioma biomarkers is the absence of rigorous correlation between MRI features and glioma biology as assessed in multi-regional biopsies, within and across patients. We directly addressed this obstacle....",
-    "tags": [
-      "research",
-      "pubmed",
-      "Computational oncology",
-      "computational biology",
-      "oncology"
-    ],
-    "topicBuckets": [
-      "computational biology",
-      "oncology",
-      "ai",
-      "translational medicine"
-    ],
-    "isNewToday": false,
-    "importanceScore": 82,
-    "importanceSignals": [
-      "recent",
-      "priority topic: computational biology, oncology",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
     "isFeatured": true
   },
   {
-    "id": "29fa7efc8d14f0e9",
-    "title": "deficiency enhances immunotherapy sensitivity by regulating chemokines and inducing apCAFs differentiation to activate CD4/CD8T cells in bladder cancer.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43241115",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43241115",
+    "id": "e35bc2811ea1e213",
+    "title": "Intratumoral inflammation in cancer: molecular regulation, cellular ecosystems, spatial heterogeneity, and therapeutic reprogramming.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43243667",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43243667",
     "source": "pubmed",
-    "publicationName": "Journal for immunotherapy of cancer",
-    "journalName": "Journal for immunotherapy of cancer",
+    "publicationName": "Cancer genetics",
+    "journalName": "Cancer genetics",
     "publishedAt": "2026-12-24T00:00:00.000Z",
-    "fetchedAt": "2026-12-27T18:15:51.182Z",
-    "snippet": "Immune checkpoint inhibitor therapy improves the survival of patients with advanced bladder cancer (BLCA), yet many patients exhibit poor therapeutic efficacy due to the development of immunotherapy resistance. Identifying biomarkers to predict immunotherapy efficacy, exploring key mechanisms that modulate the tumor microenvironment (TME) and immunotherapy....",
+    "fetchedAt": "2026-12-28T23:03:16.408Z",
+    "snippet": "Intratumoral inflammation is increasingly recognized as a dynamic component of cancer evolution that emerges from reciprocal interactions among genetic alterations, oncogenic signaling, cellular stress, immune responses, stromal remodeling, and metabolic reprogramming. Rather than representing a uniform inflammatory state, tumor-associated inflammation is o...",
     "tags": [
       "research",
       "pubmed",
-      "Single-cell TME",
-      "single-cell",
-      "tumor microenvironment",
-      "immunotherapy",
       "Spatial oncology",
       "spatial transcriptomics",
-      "cancer"
+      "cancer",
+      "spatial"
     ],
     "topicBuckets": [
-      "single-cell",
-      "oncology",
-      "immunology",
-      "translational medicine",
       "spatial",
-      "computational biology"
-    ],
-    "isNewToday": false,
-    "importanceSignals": [
-      "recent",
-      "priority topic: oncology, translational medicine",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "importanceScore": 82,
-    "isFeatured": true
-  },
-  {
-    "id": "0a05ad79364775a5",
-    "title": "Neutrophils in cancer: From bystanders to targets.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43240559",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43240559",
-    "source": "pubmed",
-    "publicationName": "Cancer cell",
-    "journalName": "Cancer cell",
-    "publishedAt": "2026-12-24T00:00:00.000Z",
-    "fetchedAt": "2026-12-27T18:15:51.182Z",
-    "snippet": "Neutrophils are the most abundant leukocytes and, despite being short lived and post-mitotic, play important roles in tumor initiation and progression, immune evasion, and responses to cancer therapy. Technological advances have recently driven a surge of discoveries on neutrophil biology and its therapeutic potential in cancer. In this review, we summarize...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Single-cell TME",
-      "single-cell",
-      "tumor microenvironment"
-    ],
-    "topicBuckets": [
-      "single-cell",
       "oncology",
+      "computational biology",
       "immunology"
     ],
     "isNewToday": false,
-    "importanceScore": 62,
-    "importanceSignals": [
-      "recent",
-      "priority topic: oncology",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
-  },
-  {
-    "id": "660a089f1d30396a",
-    "title": "Integrated single-cell and bulk transcriptomic analysis of fibroblast heterogeneity, inflammatory programs, and metabolic transcription in endometrial cancer.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43240389",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43240389",
-    "source": "pubmed",
-    "publicationName": "Translational oncology",
-    "journalName": "Translational oncology",
-    "publishedAt": "2026-12-24T00:00:00.000Z",
-    "fetchedAt": "2026-12-27T18:15:51.182Z",
-    "snippet": "Cancer-associated fibroblasts (CAFs) shape the tumor microenvironment, but fibroblast heterogeneity and its relationship to inflammatory and metabolic programs in endometrial cancer (EC) remain unclear. We analyzed single-cell RNA-sequencing data from five primary endometrioid EC tumors (GSE173682). After quality control, 32,562 cells were retained, includi...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Single-cell TME",
-      "single-cell",
-      "tumor microenvironment"
-    ],
-    "topicBuckets": [
-      "single-cell",
-      "oncology",
-      "immunology",
-      "ai"
-    ],
-    "isNewToday": false,
     "importanceScore": 72,
     "importanceSignals": [
       "recent",
-      "priority topic: oncology, ai",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
-  },
-  {
-    "id": "b0e21ee5660656e8",
-    "title": "Distinct Genetic Architecture of Colorectal Cancer Across Anatomical Subsites.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43240075",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43240075",
-    "source": "pubmed",
-    "publicationName": "Genomics, proteomics & bioinformatics",
-    "journalName": "Genomics, proteomics & bioinformatics",
-    "publishedAt": "2026-12-24T00:00:00.000Z",
-    "fetchedAt": "2026-12-27T18:15:51.182Z",
-    "snippet": "Colorectal cancer is a heterogeneous disease with substantial differences across anatomical subsites; however, whether there is a distinct genetic architecture between sublocations still remains unclear, particularly in East Asian (EAS) populations. Here, we performed a Chinese multi-center genome-wide association study (GWAS) meta-analysis comprising 3089....",
-    "tags": [
-      "research",
-      "pubmed",
-      "Single-cell TME",
-      "single-cell",
-      "tumor microenvironment",
-      "Spatial oncology",
-      "spatial transcriptomics",
-      "cancer"
-    ],
-    "topicBuckets": [
-      "single-cell",
-      "oncology",
-      "immunology",
-      "ai",
-      "spatial",
-      "computational biology"
-    ],
-    "isNewToday": false,
-    "importanceSignals": [
-      "recent",
-      "priority topic: oncology, ai",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "importanceScore": 82,
-    "isFeatured": true
-  },
-  {
-    "id": "0b2008c5da1626b2",
-    "title": "Longitudinal Host Immune Transcriptomic Responses during Tuberculosis Treatment in a Randomized Clinical Trial.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43240875",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43240875",
-    "source": "pubmed",
-    "publicationName": "The Journal of infection",
-    "journalName": "The Journal of infection",
-    "publishedAt": "2026-12-24T00:00:00.000Z",
-    "fetchedAt": "2026-12-27T18:15:51.182Z",
-    "snippet": "Tuberculosis (TB) remains a major global health challenge, with treatment complicated by long regimens and the absence of biomarkers for personalized care. Host-directed therapies (HDTs), including NSAIDs like acetylsalicylic acid (ASA) and ibuprofen (Ibu), are being explored as adjuncts to standard of care (SoC) treatment to reduce inflammation and improve...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Gene therapy inflammation",
-      "gene therapy",
-      "mRNA delivery",
-      "inflammation"
-    ],
-    "topicBuckets": [
-      "gene therapy",
-      "immunology",
-      "ai",
-      "biotech",
-      "translational medicine"
-    ],
-    "isNewToday": false,
-    "importanceScore": 82,
-    "importanceSignals": [
-      "recent",
-      "priority topic: gene therapy, ai",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
-  },
-  {
-    "id": "9617603a45698b8e",
-    "title": "Hepatokine DPP4 flares gut inflammation during MASLD-comorbid-IBD.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43240761",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43240761",
-    "source": "pubmed",
-    "publicationName": "Gastroenterology",
-    "journalName": "Gastroenterology",
-    "publishedAt": "2026-12-24T00:00:00.000Z",
-    "fetchedAt": "2026-12-27T18:15:51.182Z",
-    "snippet": "Epidemiological and clinical studies highlight an increased incidence of inflammatory bowel disease (IBD) paralleling metabolic dysfunction syndrome. The hepatic endocrine system, a signalling network via hepatokines has been recognised as a driver of metabolic comorbidities. Nevertheless, the potential contribution of hepatokine signalling to IBD developme...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Gene therapy inflammation",
-      "gene therapy",
-      "mRNA delivery",
-      "inflammation"
-    ],
-    "topicBuckets": [
-      "gene therapy",
-      "immunology",
-      "translational medicine"
-    ],
-    "isNewToday": false,
-    "importanceScore": 72,
-    "importanceSignals": [
-      "recent",
-      "priority topic: gene therapy, translational medicine",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
-  },
-  {
-    "id": "fd6bb1b89b7ba4e7",
-    "title": "Pharmacogenetic determinants of montelukast response in asthma: pharmacokinetic and pharmacodynamic evidence.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43240700",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43240700",
-    "source": "pubmed",
-    "publicationName": "Biochemical pharmacology",
-    "journalName": "Biochemical pharmacology",
-    "publishedAt": "2026-12-24T00:00:00.000Z",
-    "fetchedAt": "2026-12-27T18:15:51.182Z",
-    "snippet": "Montelukast is a leukotriene receptor antagonist widely used as maintenance therapy for asthma due to its ability to inhibit leukotriene-mediated bronchoconstriction and airway inflammation. However, substantial interindividual variability in therapeutic response exists, with a considerable proportion of patients experiencing limited or no clinical benefit....",
-    "tags": [
-      "research",
-      "pubmed",
-      "Gene therapy inflammation",
-      "gene therapy",
-      "mRNA delivery",
-      "inflammation"
-    ],
-    "topicBuckets": [
-      "gene therapy",
-      "immunology",
-      "ai",
-      "translational medicine"
-    ],
-    "isNewToday": false,
-    "importanceScore": 82,
-    "importanceSignals": [
-      "recent",
-      "priority topic: gene therapy, ai",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
-  },
-  {
-    "id": "d68a957e08bdd80d",
-    "title": "Caloric restriction in primates identifies AHSG as an endogenous geroprotective mimetic.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43240566",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43240566",
-    "source": "pubmed",
-    "publicationName": "Cell metabolism",
-    "journalName": "Cell metabolism",
-    "publishedAt": "2026-12-24T00:00:00.000Z",
-    "fetchedAt": "2026-12-27T18:15:51.182Z",
-    "snippet": "Caloric restriction (CR) extends lifespan across species, yet its mechanisms in primates and primate-relevant CR mimetics remain elusive. Here, we subjected aged cynomolgus monkeys to 40 months of 30% CR and integrated physiological, histopathological, and multi-omics profiling across organs. CR slowed multi-dimensional biological aging clocks and reversed....",
-    "tags": [
-      "research",
-      "pubmed",
-      "Gene therapy inflammation",
-      "gene therapy",
-      "mRNA delivery",
-      "inflammation"
-    ],
-    "topicBuckets": [
-      "gene therapy",
-      "immunology",
-      "ai",
-      "computational biology"
-    ],
-    "isNewToday": false,
-    "importanceScore": 82,
-    "importanceSignals": [
-      "recent",
-      "priority topic: gene therapy, ai",
+      "priority topic: oncology, computational biology",
       "high-signal source",
       "rich summary",
       "rich metadata"
