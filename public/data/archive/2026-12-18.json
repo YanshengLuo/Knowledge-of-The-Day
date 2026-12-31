@@ -1,15 +1,52 @@
 [
   {
-    "id": "ef6b34f238e73e1f",
-    "title": "Machine-Learning Prioritization of Paeonol Anticancer Target-Response Relationships.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43252810",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43252810",
+    "id": "2a30f392a5644151",
+    "title": "Engineering CAR-MAIT cells for tissue-localized cancer immunotherapy.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43255377",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43255377",
     "source": "pubmed",
-    "publicationName": "Die Pharmazie",
-    "journalName": "Die Pharmazie",
+    "publicationName": "Research square",
+    "journalName": "Research square",
     "publishedAt": "2026-12-18T00:00:00.000Z",
-    "fetchedAt": "2026-12-29T20:30:34.884Z",
-    "snippet": "Paeonol, a phenolic constituent ofspecies, has shown anticancer activity in many preclinical models. However, the published results use different doses, exposure times, cancer models and biomarker readouts, which makes them hard to compare. We aimed to organize these data in one harmonized dataset, to test whether machine-learning models can predict biomark...",
+    "fetchedAt": "2026-12-30T23:57:45.275Z",
+    "snippet": "Chimeric antigen receptor (CAR)-T cell therapy has transformed hematologic cancer treatment, yet its application to diseases concentrated within peripheral tissues remains limited by inefficient CAR-T cell trafficking, retention and persistence. Mucosal-associated invariant T (MAIT) cells possess tissue-homing and residency-associated properties, making the...",
+    "tags": [
+      "research",
+      "pubmed",
+      "Single-cell TME",
+      "single-cell",
+      "tumor microenvironment",
+      "immunotherapy"
+    ],
+    "topicBuckets": [
+      "single-cell",
+      "oncology",
+      "immunology",
+      "ai",
+      "gene therapy"
+    ],
+    "isNewToday": false,
+    "importanceScore": 75,
+    "importanceSignals": [
+      "published this month",
+      "priority topic: oncology, ai",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
+    "isFeatured": true
+  },
+  {
+    "id": "59f76ff874542595",
+    "title": "Dynamic Methylated DNA Load Monitoring Predicts Early Adjuvant Chemotherapy Failure in Stage III Colorectal Cancer.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43257434",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43257434",
+    "source": "pubmed",
+    "publicationName": "Journal of visualized experiments : JoVE",
+    "journalName": "Journal of visualized experiments : JoVE",
+    "publishedAt": "2026-12-18T00:00:00.000Z",
+    "fetchedAt": "2026-12-30T23:57:45.275Z",
+    "snippet": "Early identification of patients at high risk of adjuvant chemotherapy (ACT) failure remains a major challenge in stage III colorectal cancer (CRC). In this retrospective single-center study, machine learning models were constructed and internally validated to predict ACT failure; independent predictors were identified, and their feature contributions were....",
     "tags": [
       "research",
       "pubmed",

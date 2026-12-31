@@ -1,90 +1,21 @@
 [
   {
-    "id": "c57ab1c49d8d1bc8",
-    "title": "Expanding the Chemically Addressable Repertoire of Underexplored E3 Ligases for Targeted Protein Degradation.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43251029",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43251029",
+    "id": "63fcb7397eadcce8",
+    "title": "Cytomegaloviral activity reprograms myeloid cells to promote brain metastasis progression.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43253241",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43253241",
     "source": "pubmed",
-    "publicationName": "Pharmacological research",
-    "journalName": "Pharmacological research",
+    "publicationName": "Cell reports",
+    "journalName": "Cell reports",
     "publishedAt": "2026-12-28T00:00:00.000Z",
-    "fetchedAt": "2026-12-29T20:30:34.884Z",
-    "snippet": "Targeted protein degradation (TPD) exploits E3 ubiquitin ligases to confer substrate selectivity, yet most degrader systems still rely on a small number of chemically tractable ligases, particularly CRBN and VHL. This limited repertoire constrains the biological and chemical space available for degradation and reduces opportunities to exploit endogenous E3-...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Computational oncology",
-      "computational biology",
-      "oncology"
-    ],
-    "topicBuckets": [
-      "computational biology",
-      "oncology",
-      "ai"
-    ],
-    "isNewToday": false,
-    "importanceScore": 92,
-    "importanceSignals": [
-      "very recent",
-      "priority topic: computational biology, oncology",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
-  },
-  {
-    "id": "bcf55be5a7a5a690",
-    "title": "Systematic drug testing in patient-derived models reveals ex vivo sensitivities associated with clinical outcome in rare solid tumors.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43250675",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43250675",
-    "source": "pubmed",
-    "publicationName": "Med (New York, N.Y.)",
-    "journalName": "Med (New York, N.Y.)",
-    "publishedAt": "2026-12-28T00:00:00.000Z",
-    "fetchedAt": "2026-12-29T20:30:34.884Z",
-    "snippet": "Rare cancers are individually uncommon but collectively represent a substantial cancer burden, with limited systemic treatment options for many entities. Molecular profiling identifies targetable alterations, but actionable findings are limited, and responses can vary despite a matched target. This motivates complementary approaches that directly assess tum...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Computational oncology",
-      "computational biology",
-      "oncology"
-    ],
-    "topicBuckets": [
-      "computational biology",
-      "oncology",
-      "translational medicine"
-    ],
-    "isNewToday": false,
-    "importanceScore": 92,
-    "importanceSignals": [
-      "very recent",
-      "priority topic: computational biology, oncology",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
-  },
-  {
-    "id": "5db5f92054886df0",
-    "title": "Cross-Cohort Stress Testing of an Anoikis-Associated Breast Cancer Score Finds Weak Spatial Co-Organization and No Evidence of Ligand-Receptor Pair Specificity.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43251520",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43251520",
-    "source": "pubmed",
-    "publicationName": "Omics : a journal of integrative biology",
-    "journalName": "Omics : a journal of integrative biology",
-    "publishedAt": "2026-12-28T00:00:00.000Z",
-    "fetchedAt": "2026-12-29T20:30:34.884Z",
-    "snippet": "Bulk-tumor anoikis signatures may conflate malignant programs with stromal and immune composition. We audited the historical workflow for a six-gene breast cancer score nominated from anoikis gene lists and refined through repeated selection by nested cross-validation in The Cancer Genome Atlas breast cohort (= 1072). We assessed the locked score in the Mol...",
+    "fetchedAt": "2026-12-30T23:57:45.275Z",
+    "snippet": "Brain metastases are lethal and characterized by an immunosuppressive microenvironment. We identified cytomegalovirus (CMV)-associated viral activity in human brain metastases, with human CMV (HCMV) antigens detected in 89% of lesions across multiple tumor types. To investigate its biological consequences, we established an active mouse CMV (MCMV) infection...",
     "tags": [
       "research",
       "pubmed",
       "Single-cell TME",
       "single-cell",
       "tumor microenvironment",
-      "spatial",
       "Spatial oncology",
       "spatial transcriptomics",
       "cancer"
@@ -99,222 +30,46 @@
     ],
     "isNewToday": false,
     "importanceSignals": [
-      "very recent",
+      "recent",
       "priority topic: oncology, ai",
       "high-signal source",
       "rich summary",
       "rich metadata"
     ],
-    "importanceScore": 92,
-    "isFeatured": true
-  },
-  {
-    "id": "438ec5f1cd9f80d8",
-    "title": "Macrophage IL-1R1 suppresses PPAR&#x3b3;/CD36-driven lipid metabolic reprogramming to restrain immune evasion in hepatocellular carcinoma.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43250834",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43250834",
-    "source": "pubmed",
-    "publicationName": "Cancer letters",
-    "journalName": "Cancer letters",
-    "publishedAt": "2026-12-28T00:00:00.000Z",
-    "fetchedAt": "2026-12-29T20:30:34.884Z",
-    "snippet": "Hepatocellular carcinoma (HCC) remains highly lethal, with immune checkpoint blockade resistance largely driven by immunometabolic reprogramming of tumor-associated macrophages (TAMs). Integrative analysis of single-cell RNA sequencing datasets and clinical HCC samples revealed that IL1Bmacrophages were enriched in HCC and associated with poor prognosis. In...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Single-cell TME",
-      "single-cell",
-      "tumor microenvironment"
-    ],
-    "topicBuckets": [
-      "single-cell",
-      "oncology",
-      "immunology",
-      "ai",
-      "translational medicine"
-    ],
-    "isNewToday": false,
-    "importanceScore": 92,
-    "importanceSignals": [
-      "very recent",
-      "priority topic: oncology, ai",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
-  },
-  {
-    "id": "cd4d63eb9df5e8e3",
-    "title": "Ferroptosis-Related Prognostic Signature Identifies CDKN1A as a Potential Regulator of Tumor Progression and Immune Microenvironment Remodeling in Non-Small Cell Lung Cancer.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43250782",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43250782",
-    "source": "pubmed",
-    "publicationName": "Molecular and cellular probes",
-    "journalName": "Molecular and cellular probes",
-    "publishedAt": "2026-12-28T00:00:00.000Z",
-    "fetchedAt": "2026-12-29T20:30:34.884Z",
-    "snippet": "Ferroptosis-related genes are involved in cancer development, but their prognostic significance and potential links to the tumor microenvironment (TME) in non-small cell lung cancer (NSCLC) remain incompletely understood. In this study, we used transcriptomic data from the TCGA cohort to establish a prognostic model based on ferroptosis-associated genes and...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Single-cell TME",
-      "single-cell",
-      "tumor microenvironment"
-    ],
-    "topicBuckets": [
-      "single-cell",
-      "oncology",
-      "immunology",
-      "ai",
-      "computational biology"
-    ],
-    "isNewToday": false,
-    "importanceScore": 92,
-    "importanceSignals": [
-      "very recent",
-      "priority topic: oncology, ai",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
-  },
-  {
-    "id": "dbcd3353b3f71a16",
-    "title": "Neoadjuvant cadonilimab combined with lenvatinib in challenging partial nephrectomy: A single-arm phase II clinical trial.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43250679",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43250679",
-    "source": "pubmed",
-    "publicationName": "Cell reports. Medicine",
-    "journalName": "Cell reports. Medicine",
-    "publishedAt": "2026-12-28T00:00:00.000Z",
-    "fetchedAt": "2026-12-29T20:30:34.884Z",
-    "snippet": "Partial nephrectomy (PN) is preferred for localized renal cell carcinoma (RCC), but anatomically complex tumors often necessitate radical nephrectomy. In this single-arm phase II trial, 39 patients with biopsy-confirmed clear cell RCC deemed challenging for PN receive neoadjuvant cadonilimab (an anti-PD-1/CTLA-4 bispecific antibody) plus lenvatinib. The obj...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Single-cell TME",
-      "single-cell",
-      "tumor microenvironment"
-    ],
-    "topicBuckets": [
-      "single-cell",
-      "oncology",
-      "immunology",
-      "biotech",
-      "translational medicine"
-    ],
-    "isNewToday": false,
     "importanceScore": 82,
-    "importanceSignals": [
-      "very recent",
-      "priority topic: oncology, translational medicine",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
     "isFeatured": true
   },
   {
-    "id": "451c08a58b9b318d",
-    "title": "Early modulation of tear inflammatory biomarkers following scleral lens therapy in dry eye disease: A prospective pilot study: Modulaci&#xf3;n temprana de biomarcadores inflamatorios lagrimales tras la terapia con lentes esclerales en pacientes con enfermedad de ojo seco: un estudio piloto prospectivo.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43250956",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43250956",
+    "id": "5db5f92054886df0",
+    "title": "Cross-Cohort Stress Testing of an Anoikis-Associated Breast Cancer Score Finds Weak Spatial Co-Organization and No Evidence of Ligand-Receptor Pair Specificity.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43251520",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43251520",
     "source": "pubmed",
-    "publicationName": "Archivos de la Sociedad Espanola de Oftalmologia",
-    "journalName": "Archivos de la Sociedad Espanola de Oftalmologia",
+    "publicationName": "Omics : a journal of integrative biology",
+    "journalName": "Omics : a journal of integrative biology",
     "publishedAt": "2026-12-28T00:00:00.000Z",
-    "fetchedAt": "2026-12-29T20:30:34.884Z",
-    "snippet": "Dry eye disease (DED) is characterized by chronic ocular surface inflammation, and scleral lenses have emerged as an effective therapeutic option for moderate-to-severe cases. However, the molecular mechanisms underlying their clinical benefits remain incompletely understood. This prospective pilot study evaluated early changes in tear inflammatory biomarke...",
+    "fetchedAt": "2026-12-30T23:57:45.275Z",
+    "snippet": "Bulk-tumor anoikis signatures may conflate malignant programs with stromal and immune composition. We audited the historical workflow for a six-gene breast cancer score nominated from anoikis gene lists and refined through repeated selection by nested cross-validation in The Cancer Genome Atlas breast cohort (= 1072). We assessed the locked score in the Mol...",
     "tags": [
       "research",
       "pubmed",
-      "Gene therapy inflammation",
-      "gene therapy",
-      "mRNA delivery",
-      "inflammation",
-      "biomarker"
+      "Spatial oncology",
+      "spatial transcriptomics",
+      "cancer",
+      "spatial"
     ],
     "topicBuckets": [
-      "gene therapy",
-      "immunology",
+      "spatial",
+      "oncology",
+      "computational biology",
       "ai",
-      "translational medicine"
-    ],
-    "isNewToday": false,
-    "importanceScore": 92,
-    "importanceSignals": [
-      "very recent",
-      "priority topic: gene therapy, ai",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
-  },
-  {
-    "id": "d81014bcd6c90ad0",
-    "title": "Natural polyamines in biomaterial engineering: From endogenous molecules to bioactive building blocks.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43250501",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43250501",
-    "source": "pubmed",
-    "publicationName": "Biomaterials advances",
-    "journalName": "Biomaterials advances",
-    "publishedAt": "2026-12-28T00:00:00.000Z",
-    "fetchedAt": "2026-12-29T20:30:34.884Z",
-    "snippet": "Natural polyamines, particularly spermidine and spermine, are ubiquitous endogenous aliphatic cations that orchestrate diverse physiological processes through tightly regulated biosynthetic, transport, and metabolic pathways. Beyond their indispensable biological roles-including the modulation of cellular proliferation, inflammation, oxidative stress, autop...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Gene therapy inflammation",
-      "gene therapy",
-      "mRNA delivery",
-      "inflammation"
-    ],
-    "topicBuckets": [
-      "gene therapy",
       "immunology"
     ],
     "isNewToday": false,
-    "importanceScore": 72,
-    "importanceSignals": [
-      "very recent",
-      "priority topic: gene therapy",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
-  },
-  {
-    "id": "68ba9d728293bf53",
-    "title": "Bronchopulmonary Dysplasia in Preterm Infants: Clinical Features, Risk Factors, Pathogenesis, and Therapeutic Strategies.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43252121",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43252121",
-    "source": "pubmed",
-    "publicationName": "Pediatric discovery",
-    "journalName": "Pediatric discovery",
-    "publishedAt": "2026-12-28T00:00:00.000Z",
-    "fetchedAt": "2026-12-29T20:30:34.884Z",
-    "snippet": "Bronchopulmonary dysplasia (BPD) is the most prevalent chronic lung disease of preterm infancy and a leading cause of long-term respiratory morbidity, disproportionately affecting infants born at extremely low gestational ages. The diagnostic model has shifted significantly, with the first oxygen-dependency criteria being replaced by the system, which group...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Biomarkers in oncology",
-      "biomarker",
-      "patient stratification",
-      "oncology"
-    ],
-    "topicBuckets": [
-      "translational medicine",
-      "oncology"
-    ],
-    "isNewToday": false,
     "importanceScore": 82,
     "importanceSignals": [
-      "very recent",
-      "priority topic: translational medicine, oncology",
+      "recent",
+      "priority topic: oncology, computational biology",
       "high-signal source",
       "rich summary",
       "rich metadata"
