@@ -1,107 +1,119 @@
 [
   {
-    "id": "5e2ce78d1cf0c95d",
-    "title": "Computational-experimental integration in small-molecule drug discovery: lessons, limitations, and promises from an industry perspective.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43241271",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43241271",
+    "id": "874071fb6030a0ca",
+    "title": "Single-cell Sequencing and Spatial Transcriptomics Identify Long-chain Acyl-CoA Synthetase 4 is a Prognostic Biomarker for Hepatocellular Carcinoma.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43261992",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43261992",
     "source": "pubmed",
-    "publicationName": "Expert opinion on drug discovery",
-    "journalName": "Expert opinion on drug discovery",
+    "publicationName": "Journal of visualized experiments : JoVE",
+    "journalName": "Journal of visualized experiments : JoVE",
     "publishedAt": "2026-12-24T00:00:00.000Z",
-    "fetchedAt": "2026-12-28T23:03:16.408Z",
-    "snippet": "Integrating computational and experimental methods is widely expected to accelerate small-molecule discovery, but the evidence comes mostly from published successes in well-resourced industrial settings. Written from an industrial perspective, this article discusses twelve published and internal examples and three further failures to ask what integration co...",
+    "fetchedAt": "2026-12-31T20:16:28.220Z",
+    "snippet": "Hepatocellular carcinoma (HCC) is characterized by pronounced molecular heterogeneity and poor clinical outcomes, underscoring the need for new prognostic biomarkers and therapeutic targets. Long-chain acyl-CoA synthetase 4 (ACSL4) is a key regulator of lipid metabolism and ferroptosis; however, its multi-omics profile, spatial localization, and functional....",
     "tags": [
       "research",
       "pubmed",
-      "Computational oncology",
-      "computational biology",
-      "oncology"
-    ],
-    "topicBuckets": [
-      "computational biology",
-      "oncology",
-      "ai",
-      "biotech"
-    ],
-    "isNewToday": false,
-    "importanceScore": 82,
-    "importanceSignals": [
-      "recent",
-      "priority topic: computational biology, oncology",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
-  },
-  {
-    "id": "9bb0b3af3068cbd8",
-    "title": "Integrating experimental feedback into deep learning for fusion-derived neoantigen prioritization.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43241117",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43241117",
-    "source": "pubmed",
-    "publicationName": "Journal for immunotherapy of cancer",
-    "journalName": "Journal for immunotherapy of cancer",
-    "publishedAt": "2026-12-24T00:00:00.000Z",
-    "fetchedAt": "2026-12-28T23:03:16.408Z",
-    "snippet": "Fusion-derived neoantigens are ideal targets for precision immunotherapy because of their high immunogenicity and clonality. However, their reliable identification is limited by the scarcity of labeled data, and the gap between in silico predictions and biological reality. We developed FusNeoPred, a biologically calibrated deep learning framework that integ...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Computational oncology",
-      "computational biology",
-      "oncology"
-    ],
-    "topicBuckets": [
-      "computational biology",
-      "oncology",
-      "ai"
-    ],
-    "isNewToday": false,
-    "importanceScore": 82,
-    "importanceSignals": [
-      "recent",
-      "priority topic: computational biology, oncology",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
-  },
-  {
-    "id": "e35bc2811ea1e213",
-    "title": "Intratumoral inflammation in cancer: molecular regulation, cellular ecosystems, spatial heterogeneity, and therapeutic reprogramming.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43243667",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43243667",
-    "source": "pubmed",
-    "publicationName": "Cancer genetics",
-    "journalName": "Cancer genetics",
-    "publishedAt": "2026-12-24T00:00:00.000Z",
-    "fetchedAt": "2026-12-28T23:03:16.408Z",
-    "snippet": "Intratumoral inflammation is increasingly recognized as a dynamic component of cancer evolution that emerges from reciprocal interactions among genetic alterations, oncogenic signaling, cellular stress, immune responses, stromal remodeling, and metabolic reprogramming. Rather than representing a uniform inflammatory state, tumor-associated inflammation is o...",
-    "tags": [
-      "research",
-      "pubmed",
+      "Single-cell TME",
+      "single-cell",
+      "tumor microenvironment",
+      "biomarker",
+      "spatial",
       "Spatial oncology",
       "spatial transcriptomics",
       "cancer",
-      "spatial"
+      "Biomarkers in oncology",
+      "patient stratification",
+      "oncology"
     ],
     "topicBuckets": [
-      "spatial",
+      "single-cell",
       "oncology",
+      "immunology",
+      "ai",
       "computational biology",
+      "spatial",
+      "translational medicine"
+    ],
+    "isNewToday": false,
+    "importanceSignals": [
+      "published this month",
+      "priority topic: oncology, ai",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
+    "importanceScore": 75,
+    "isFeatured": true
+  },
+  {
+    "id": "350862101050a031",
+    "title": "The Role of FKBP10 in Diffuse Large B-Cell Lymphoma Progression and Its Relationship with Immune Cell Infiltration.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43261993",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43261993",
+    "source": "pubmed",
+    "publicationName": "Journal of visualized experiments : JoVE",
+    "journalName": "Journal of visualized experiments : JoVE",
+    "publishedAt": "2026-12-24T00:00:00.000Z",
+    "fetchedAt": "2026-12-31T20:16:28.220Z",
+    "snippet": "Diffuse large B-cell lymphoma (DLBCL) is clinically heterogeneous and still lacks reliable stage-associated biomarkers. This study therefore combined machine learning-based feature selection with functional validation. The GSE11318 and GSE87371 datasets were analyzed to identify differentially expressed genes (absolute log&#8322; fold change [logFC] &#62; 1...",
+    "tags": [
+      "research",
+      "pubmed",
+      "Biomarkers in oncology",
+      "biomarker",
+      "patient stratification",
+      "oncology"
+    ],
+    "topicBuckets": [
+      "translational medicine",
+      "oncology",
+      "ai",
       "immunology"
     ],
     "isNewToday": false,
-    "importanceScore": 72,
+    "importanceScore": 75,
     "importanceSignals": [
-      "recent",
-      "priority topic: oncology, computational biology",
+      "published this month",
+      "priority topic: translational medicine, oncology",
       "high-signal source",
       "rich summary",
       "rich metadata"
     ],
     "isFeatured": true
+  },
+  {
+    "id": "afd52993618c3387",
+    "title": "Advances in Anti-Angiogenic Therapy, Immune-Related Biomarkers, and Emerging Antibody-Based Therapeutic Strategies for Hepatocellular Carcinoma.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43261966",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43261966",
+    "source": "pubmed",
+    "publicationName": "Journal of visualized experiments : JoVE",
+    "journalName": "Journal of visualized experiments : JoVE",
+    "publishedAt": "2026-12-24T00:00:00.000Z",
+    "fetchedAt": "2026-12-31T20:16:28.220Z",
+    "snippet": "Hepatocellular carcinoma (HCC) is a major cause of cancer-related morbidity and mortality worldwide. Many patients are diagnosed at intermediate or advanced stages, limiting curative treatment options and contributing to poor prognosis. Advances in understanding the interplay between angiogenesis and immunosuppression within the tumor microenvironment (TME)...",
+    "tags": [
+      "research",
+      "pubmed",
+      "Biomarkers in oncology",
+      "biomarker",
+      "patient stratification",
+      "oncology"
+    ],
+    "topicBuckets": [
+      "translational medicine",
+      "oncology",
+      "immunology"
+    ],
+    "isNewToday": false,
+    "importanceScore": 65,
+    "importanceSignals": [
+      "published this month",
+      "priority topic: translational medicine, oncology",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
+    "isFeatured": false
   }
 ]

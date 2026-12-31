@@ -9,7 +9,7 @@
     "source": "crunchbase",
     "publicationName": "Crunchbase News",
     "publishedAt": "2026-12-30T00:00:00.000Z",
-    "fetchedAt": "2026-12-31T00:01:57.321Z",
+    "fetchedAt": "2026-12-31T20:20:36.885Z",
     "snippet": "",
     "tags": [
       "funding",
@@ -30,32 +30,69 @@
     "isFeatured": false
   },
   {
-    "id": "de2a8ee998fd4298",
-    "title": "Body Mass Index, Fat Distribution, and Immunotherapy Outcomes in Intrahepatic Cholangiocarcinoma.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43257604",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43257604",
+    "id": "5832643f61152ca4",
+    "title": "Spread through air spaces in lung adenocarcinoma: biological insights and clinical translation toward precision thoracic oncology: a narrative review.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43261554",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43261554",
     "source": "pubmed",
-    "publicationName": "JAMA oncology",
-    "journalName": "JAMA oncology",
+    "publicationName": "Translational lung cancer research",
+    "journalName": "Translational lung cancer research",
     "publishedAt": "2026-12-30T00:00:00.000Z",
-    "fetchedAt": "2026-12-30T23:57:45.275Z",
-    "snippet": "High body mass index (BMI) is associated with improved outcomes with immune checkpoint inhibitors (ICIs) across solid tumors, but whether this extends to advanced intrahepatic cholangiocarcinoma (iCCA), and whether fat distribution adds information beyond BMI, are unknown. To evaluate the association of BMI and fat distribution with survival in patients wit...",
+    "fetchedAt": "2026-12-31T20:16:28.220Z",
+    "snippet": "Spread through air spaces (STAS) is an important pathological feature in early-stage lung adenocarcinoma. Evidence indicates that STAS reflects a dynamic biological phenotype rather than a simple histopathological observation, influencing surgical decision-making and preoperative risk assessment. Advances in artificial intelligence (AI) have accelerated the...",
+    "tags": [
+      "research",
+      "pubmed",
+      "Computational oncology",
+      "computational biology",
+      "oncology"
+    ],
+    "topicBuckets": [
+      "computational biology",
+      "oncology",
+      "ai",
+      "translational medicine"
+    ],
+    "isNewToday": false,
+    "importanceScore": 92,
+    "importanceSignals": [
+      "very recent",
+      "priority topic: computational biology, oncology",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
+    "isFeatured": false
+  },
+  {
+    "id": "0c2b5d3375fbb45a",
+    "title": "Systemic and Mechanistic Bottlenecks in miRNA Cancer Therapeutics: Transitioning from Observers to Players.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43258803",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43258803",
+    "source": "pubmed",
+    "publicationName": "Critical reviews in oncology/hematology",
+    "journalName": "Critical reviews in oncology/hematology",
+    "publishedAt": "2026-12-30T00:00:00.000Z",
+    "fetchedAt": "2026-12-31T20:16:28.220Z",
+    "snippet": "Despite three decades of research, no microRNA (miRNA)-based cancer drug or biomarker has been FDA- and EMA-approved. This review argues that the translational gap reflects intrinsic systems-level constraints in miRNA biology, rather than shortcomings in delivery technology or computational methods alone. We propose that multi-target regulation, competition...",
     "tags": [
       "research",
       "pubmed",
       "Computational oncology",
       "computational biology",
       "oncology",
-      "immunotherapy",
-      "Biomarkers in oncology",
-      "biomarker",
-      "patient stratification"
+      "Single-cell TME",
+      "single-cell",
+      "tumor microenvironment"
     ],
     "topicBuckets": [
       "computational biology",
       "oncology",
-      "immunology",
-      "translational medicine"
+      "ai",
+      "biotech",
+      "translational medicine",
+      "single-cell",
+      "immunology"
     ],
     "isNewToday": false,
     "importanceSignals": [
@@ -69,16 +106,16 @@
     "isFeatured": true
   },
   {
-    "id": "1b836f7b135687c1",
-    "title": "Metabolic Hallmarks of Cancer: Obesity-Driven Genomic Instability in Cancer Initiation.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43256741",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43256741",
+    "id": "41cdb232f2b24d67",
+    "title": "Immune-based classification of limited-stage Small Cell Lung Cancer identifies a patient subgroup with Tertiary Lymphoid Structures and better prognosis.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43258688",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43258688",
     "source": "pubmed",
-    "publicationName": "Endocrine reviews",
-    "journalName": "Endocrine reviews",
+    "publicationName": "Journal of thoracic oncology : official publication of the International Association for the Study of Lung Cancer",
+    "journalName": "Journal of thoracic oncology : official publication of the International Association for the Study of Lung Cancer",
     "publishedAt": "2026-12-30T00:00:00.000Z",
-    "fetchedAt": "2026-12-30T23:57:45.275Z",
-    "snippet": "Obesity is a well-established risk factor for at least thirteen malignancies, including breast and colorectal cancers, yet the molecular mechanisms linking excess adiposity to tumorigenesis remain poorly characterized. As a central focus of the Metabolic Dysregulation and Cancer Risk Program Consortium (MeDOC), obesity-related cancers provide a critical fra...",
+    "fetchedAt": "2026-12-31T20:16:28.220Z",
+    "snippet": "Small-cell lung cancer (SCLC) remains a highly lethal malignancy with limited therapeutic progress. Recent molecular classifications have yet to yield reproducible tumor subtypes with clinical relevance, particularly regarding immune responsiveness. We performed an integrative multiomic analysis-including transcriptomic profiling, immunophenotyping, and spa...",
     "tags": [
       "research",
       "pubmed",
@@ -90,13 +127,231 @@
       "computational biology",
       "oncology",
       "ai",
-      "funding"
+      "translational medicine",
+      "immunology"
     ],
     "isNewToday": false,
     "importanceScore": 92,
     "importanceSignals": [
       "very recent",
       "priority topic: computational biology, oncology",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
+    "isFeatured": true
+  },
+  {
+    "id": "de2a8ee998fd4298",
+    "title": "Body Mass Index, Fat Distribution, and Immunotherapy Outcomes in Intrahepatic Cholangiocarcinoma.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43257604",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43257604",
+    "source": "pubmed",
+    "publicationName": "JAMA oncology",
+    "journalName": "JAMA oncology",
+    "publishedAt": "2026-12-30T00:00:00.000Z",
+    "fetchedAt": "2026-12-31T20:16:28.220Z",
+    "snippet": "High body mass index (BMI) is associated with improved outcomes with immune checkpoint inhibitors (ICIs) across solid tumors, but whether this extends to advanced intrahepatic cholangiocarcinoma (iCCA), and whether fat distribution adds information beyond BMI, are unknown. To evaluate the association of BMI and fat distribution with survival in patients wit...",
+    "tags": [
+      "research",
+      "pubmed",
+      "Computational oncology",
+      "computational biology",
+      "oncology",
+      "immunotherapy"
+    ],
+    "topicBuckets": [
+      "computational biology",
+      "oncology",
+      "immunology"
+    ],
+    "isNewToday": false,
+    "importanceScore": 82,
+    "importanceSignals": [
+      "very recent",
+      "priority topic: computational biology, oncology",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
+    "isFeatured": true
+  },
+  {
+    "id": "8f38ba7c3c00dc73",
+    "title": "Single-cell and spatial transcriptomics reveal the pivotal roles of smooth muscle cells in the microenvironment and drug response across urological malignancies.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43260055",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43260055",
+    "source": "pubmed",
+    "publicationName": "Translational andrology and urology",
+    "journalName": "Translational andrology and urology",
+    "publishedAt": "2026-12-30T00:00:00.000Z",
+    "fetchedAt": "2026-12-31T20:16:28.220Z",
+    "snippet": "Urological malignancies including kidney cancer (KC), bladder cancer (BLC), and prostate cancer (PCa) exhibit marked heterogeneity in therapeutic response and clinical prognosis, hindering personalized treatment. To uncover a conserved key cell type shared by these tumors, we integrated public single-cell and spatial transcriptomic datasets with the Shennon...",
+    "tags": [
+      "research",
+      "pubmed",
+      "Single-cell TME",
+      "single-cell",
+      "tumor microenvironment",
+      "spatial",
+      "Spatial oncology",
+      "spatial transcriptomics",
+      "cancer"
+    ],
+    "topicBuckets": [
+      "single-cell",
+      "oncology",
+      "immunology",
+      "computational biology",
+      "spatial",
+      "translational medicine"
+    ],
+    "isNewToday": false,
+    "importanceSignals": [
+      "very recent",
+      "priority topic: oncology, computational biology",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
+    "importanceScore": 92,
+    "isFeatured": true
+  },
+  {
+    "id": "12c1452cb76ac8c4",
+    "title": "Integrative single-cell transcriptomic profiling decodes anatomic heterogeneity across primary tumors and metastatic lymph nodes in head and neck cancer.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43258523",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43258523",
+    "source": "pubmed",
+    "publicationName": "Oral oncology",
+    "journalName": "Oral oncology",
+    "publishedAt": "2026-12-30T00:00:00.000Z",
+    "fetchedAt": "2026-12-31T20:16:28.220Z",
+    "snippet": "Because the oral cavity, oropharynx, hypopharynx and larynx are anatomically close, tumors in these areas are frequently lumped together as head and neck squamous cell carcinoma (HNSCC), which tends to mask the differences in characteristics among cancers from distinct sites. The neglect of this heterogeneity may account for the stagnant survival of HNSCC p...",
+    "tags": [
+      "research",
+      "pubmed",
+      "Single-cell TME",
+      "single-cell",
+      "tumor microenvironment"
+    ],
+    "topicBuckets": [
+      "single-cell",
+      "oncology",
+      "immunology"
+    ],
+    "isNewToday": false,
+    "importanceScore": 72,
+    "importanceSignals": [
+      "very recent",
+      "priority topic: oncology",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
+    "isFeatured": true
+  },
+  {
+    "id": "4225cf604ee46b95",
+    "title": "Inflammatory metabolic reprogramming and immune microenvironment remodeling in colorectal cancer: integrated single-cell transcriptomics, neutrophil co-expression network analysis, and S100A8-driven glycolytic characterization.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43258495",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43258495",
+    "source": "pubmed",
+    "publicationName": "Translational oncology",
+    "journalName": "Translational oncology",
+    "publishedAt": "2026-12-30T00:00:00.000Z",
+    "fetchedAt": "2026-12-31T20:16:28.220Z",
+    "snippet": "Colorectal cancer (CRC) involves coordinated changes in immune-cell composition and cellular metabolism. Single-cell transcriptomic profiling delineated 11 annotated immune populations and 27 co-expression modules in the annotated neutrophil compartment. M16 contained an S100 alarmin-associated gene set, whereas M22 combined MTHFD2L with immune-regulatory t...",
+    "tags": [
+      "research",
+      "pubmed",
+      "Single-cell TME",
+      "single-cell",
+      "tumor microenvironment"
+    ],
+    "topicBuckets": [
+      "single-cell",
+      "oncology",
+      "immunology",
+      "ai",
+      "computational biology"
+    ],
+    "isNewToday": false,
+    "importanceScore": 92,
+    "importanceSignals": [
+      "very recent",
+      "priority topic: oncology, ai",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
+    "isFeatured": true
+  },
+  {
+    "id": "4a444ee3df3f136e",
+    "title": "Integrated transcriptomic and single-cell analysis of INHBA and EREG in cervical cancer radioresistance.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43258494",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43258494",
+    "source": "pubmed",
+    "publicationName": "Translational oncology",
+    "journalName": "Translational oncology",
+    "publishedAt": "2026-12-30T00:00:00.000Z",
+    "fetchedAt": "2026-12-31T20:16:28.220Z",
+    "snippet": "Cervical cancer radioresistance remains a major clinical challenge. In this study, bulk transcriptomic, clinical, survival, radiotherapy, and single-cell RNA-sequencing data were integrated to identify genes and cell populations associated with radiotherapy exposure. Neutrophils were identified as a key cell population associated with radiotherapy-exposure-...",
+    "tags": [
+      "research",
+      "pubmed",
+      "Single-cell TME",
+      "single-cell",
+      "tumor microenvironment"
+    ],
+    "topicBuckets": [
+      "single-cell",
+      "oncology",
+      "immunology",
+      "ai",
+      "translational medicine"
+    ],
+    "isNewToday": false,
+    "importanceScore": 92,
+    "importanceSignals": [
+      "very recent",
+      "priority topic: oncology, ai",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
+    "isFeatured": true
+  },
+  {
+    "id": "7653833925a43096",
+    "title": "Prostaglandin E2- and interleukin-6-releasing microspheres recapitulate mast cell-primed mesenchymal stem cell therapy to promote epithelial repair.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43258833",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43258833",
+    "source": "pubmed",
+    "publicationName": "Journal of controlled release : official journal of the Controlled Release Society",
+    "journalName": "Journal of controlled release : official journal of the Controlled Release Society",
+    "publishedAt": "2026-12-30T00:00:00.000Z",
+    "fetchedAt": "2026-12-31T20:16:28.220Z",
+    "snippet": "Inflammatory bowel disease (IBD) is characterized by chronic mucosal inflammation, epithelial barrier disruption, and impaired tissue repair. We investigated whether mast cell (MC)-derived inflammatory signals promote the therapeutic activity of mesenchymal stem cells (MSCs) and whether the regenerative process can be translated into a cell-free delivery sy...",
+    "tags": [
+      "research",
+      "pubmed",
+      "Gene therapy inflammation",
+      "gene therapy",
+      "mRNA delivery",
+      "inflammation"
+    ],
+    "topicBuckets": [
+      "gene therapy",
+      "immunology",
+      "ai"
+    ],
+    "isNewToday": false,
+    "importanceScore": 82,
+    "importanceSignals": [
+      "very recent",
+      "priority topic: gene therapy, ai",
       "high-signal source",
       "rich summary",
       "rich metadata"
@@ -112,7 +367,7 @@
     "publicationName": "JAMA dermatology",
     "journalName": "JAMA dermatology",
     "publishedAt": "2026-12-30T00:00:00.000Z",
-    "fetchedAt": "2026-12-30T23:57:45.275Z",
+    "fetchedAt": "2026-12-31T20:16:28.220Z",
     "snippet": "Epidermal differentiation disorders (EDDs) are monogenic disorders of epidermal barrier function. Past transcriptomic studies identified helper T cell 17 (TH17)-related immune programs across EDDs, prompting repurposing of psoriasis biologics; however, clinical responses have been inconsistent, even within the same genotype, highlighting a need for biomarke...",
     "tags": [
       "research",
@@ -139,35 +394,36 @@
     "isFeatured": true
   },
   {
-    "id": "757e53060c5f800e",
-    "title": "Global disparities and clinical implications of familial pattern in Hidradenitis suppurativa: a meta-analysis with Asian cohort comparison.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43256782",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43256782",
+    "id": "ad32d8c2cfdbf309",
+    "title": "Spatially resolved blood-brain barrier stability states across gliomas and brain metastases.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43258547",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43258547",
     "source": "pubmed",
-    "publicationName": "Journal of global health",
-    "journalName": "Journal of global health",
+    "publicationName": "Cancer cell",
+    "journalName": "Cancer cell",
     "publishedAt": "2026-12-30T00:00:00.000Z",
-    "fetchedAt": "2026-12-30T23:57:45.275Z",
-    "snippet": "Hidradenitis suppurativa (HS) has a genetic predisposition, but evidence linking family history to clinical phenotypes, comorbidities, and treatment outcomes remains fragmented, with marked regional heterogeneity and scarce Asian data. This study aimed to systematically pool the global prevalence of positive family history (PFH) in HS patients, evaluate its...",
+    "fetchedAt": "2026-12-31T20:16:28.220Z",
+    "snippet": "The neurovascular unit maintains blood-brain barrier integrity, but how tumors remodel it across space remains poorly defined. Here, we integrate single-cell and spatial transcriptomics across glioblastoma, low-grade diffuse gliomas, and brain metastases to define tumor-associated neurovascular states. Endothelial cells span a continuum from barrier-special...",
     "tags": [
       "research",
       "pubmed",
-      "Gene therapy inflammation",
-      "gene therapy",
-      "mRNA delivery",
-      "inflammation"
+      "Spatial oncology",
+      "spatial transcriptomics",
+      "cancer",
+      "spatial"
     ],
     "topicBuckets": [
-      "gene therapy",
-      "immunology",
+      "spatial",
+      "oncology",
+      "computational biology",
       "ai",
-      "translational medicine"
+      "single-cell"
     ],
     "isNewToday": false,
     "importanceScore": 92,
     "importanceSignals": [
       "very recent",
-      "priority topic: gene therapy, ai",
+      "priority topic: oncology, computational biology",
       "high-signal source",
       "rich summary",
       "rich metadata"
@@ -175,72 +431,151 @@
     "isFeatured": true
   },
   {
-    "id": "df5a48e5b3bca43a",
-    "title": "Advancing Mesenchymal Stem Cell-Based Interventions in Aging: Therapeutic Potential of Mesenchymal Stem Cells and Mesenchymal Stem Cell-Derived Extracellular Vesicles.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43255154",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43255154",
+    "id": "87c92c5c03867845",
+    "title": "Development and validation of an explainable machine learning model for major postoperative complications after lung cancer surgery in patients aged 60 years or older.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43261594",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43261594",
     "source": "pubmed",
-    "publicationName": "International journal of stem cells",
-    "journalName": "International journal of stem cells",
+    "publicationName": "Translational lung cancer research",
+    "journalName": "Translational lung cancer research",
     "publishedAt": "2026-12-30T00:00:00.000Z",
-    "fetchedAt": "2026-12-30T23:57:45.275Z",
-    "snippet": "Mesenchymal stem cells (MSCs) and MSC-derived extracellular vesicles (MSC-EVs) hold great potential for treating aging and age-related diseases. MSCs have been recognized for their multi-target effects, counteracting systemic decline by recalibrating immune responses, restoring metabolic homeostasis, and enhancing regenerative signaling across various tissu...",
+    "fetchedAt": "2026-12-31T20:16:28.220Z",
+    "snippet": "Geriatric patients undergoing lung cancer surgery are at increased risk of major postoperative complications, highlighting the need for accurate individualized risk stratification. We aimed to develop and internally evaluate an explainable machine-learning model integrating multidimensional perioperative characteristics and to explore the additional predict...",
     "tags": [
       "research",
       "pubmed",
-      "Gene therapy inflammation",
-      "gene therapy",
-      "mRNA delivery",
-      "inflammation"
+      "Biomarkers in oncology",
+      "biomarker",
+      "patient stratification",
+      "oncology",
+      "machine learning"
     ],
     "topicBuckets": [
-      "gene therapy",
+      "translational medicine",
+      "oncology",
+      "ai"
+    ],
+    "isNewToday": false,
+    "importanceScore": 92,
+    "importanceSignals": [
+      "very recent",
+      "priority topic: translational medicine, oncology",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
+    "isFeatured": false
+  },
+  {
+    "id": "15d9e872eb5754e1",
+    "title": "Integrated contrast-enhanced CT habitat radiomics, circulating tumor DNA, and clinical features for predicting early postoperative recurrence in non-small cell lung cancer.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43261582",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43261582",
+    "source": "pubmed",
+    "publicationName": "Translational lung cancer research",
+    "journalName": "Translational lung cancer research",
+    "publishedAt": "2026-12-30T00:00:00.000Z",
+    "fetchedAt": "2026-12-31T20:16:28.220Z",
+    "snippet": "Accurate postoperative recurrence risk stratification remains challenging in patients with resected non-small cell lung cancer (NSCLC), because conventional clinicopathological factors incompletely capture residual disease burden and spatial intratumoral heterogeneity. This study aimed to develop and internally validate multimodal prognostic models integrat...",
+    "tags": [
+      "research",
+      "pubmed",
+      "Biomarkers in oncology",
+      "biomarker",
+      "patient stratification",
+      "oncology"
+    ],
+    "topicBuckets": [
+      "translational medicine",
+      "oncology",
+      "ai",
+      "computational biology"
+    ],
+    "isNewToday": false,
+    "importanceScore": 92,
+    "importanceSignals": [
+      "very recent",
+      "priority topic: translational medicine, oncology",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
+    "isFeatured": true
+  },
+  {
+    "id": "0fd37c5b715851bd",
+    "title": "Habitat radiomics based on multiphase contrast-enhanced CT for predicting immunotherapy response in non-small cell lung cancer.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43261571",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43261571",
+    "source": "pubmed",
+    "publicationName": "Translational lung cancer research",
+    "journalName": "Translational lung cancer research",
+    "publishedAt": "2026-12-30T00:00:00.000Z",
+    "fetchedAt": "2026-12-31T20:16:28.220Z",
+    "snippet": "Although immunotherapy has become an effective treatment for non-small cell lung cancer (NSCLC), accurate prediction of treatment response remains challenging. This study aimed to develop a predictive model that integrates habitat, intratumoral, and peritumoral features for analyzing tumor heterogeneity, in order to predict the immunotherapy response of NSC...",
+    "tags": [
+      "research",
+      "pubmed",
+      "Biomarkers in oncology",
+      "biomarker",
+      "patient stratification",
+      "oncology",
+      "immunotherapy"
+    ],
+    "topicBuckets": [
+      "translational medicine",
+      "oncology",
+      "ai",
+      "computational biology"
+    ],
+    "isNewToday": false,
+    "importanceScore": 92,
+    "importanceSignals": [
+      "very recent",
+      "priority topic: translational medicine, oncology",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
+    "isFeatured": true
+  },
+  {
+    "id": "b5dbb3fcc2af0ebb",
+    "title": "Integrative single-cell and spatial transcriptomic analysis identifies shared metabolic biomarkers between breast cancer and non-small cell lung cancer.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43261559",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43261559",
+    "source": "pubmed",
+    "publicationName": "Translational lung cancer research",
+    "journalName": "Translational lung cancer research",
+    "publishedAt": "2026-12-30T00:00:00.000Z",
+    "fetchedAt": "2026-12-31T20:16:28.220Z",
+    "snippet": "Breast cancer (BC) and non-small cell lung cancer (NSCLC) may share the reprogramming program of malignant cell metabolism. This study aimed to identify co-expressed biomarkers related to the metabolic processes of malignant cells in the two cancer types. Public single-cell RNA sequencing (scRNA-seq), bulk transcriptomic, and spatial transcriptomic (ST) dat...",
+    "tags": [
+      "research",
+      "pubmed",
+      "Biomarkers in oncology",
+      "biomarker",
+      "patient stratification",
+      "oncology",
+      "single-cell",
+      "spatial"
+    ],
+    "topicBuckets": [
+      "translational medicine",
+      "oncology",
+      "ai",
+      "single-cell",
       "immunology"
     ],
     "isNewToday": false,
-    "importanceScore": 72,
+    "importanceScore": 92,
     "importanceSignals": [
       "very recent",
-      "priority topic: gene therapy",
+      "priority topic: translational medicine, oncology",
       "high-signal source",
       "rich summary",
       "rich metadata"
     ],
-    "isFeatured": true
-  },
-  {
-    "id": "13953cb0d34961a8",
-    "title": "In vivo CAR-T therapy for pulmonary fibrosis: Advances in non-viral mRNA delivery and translational challenges.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43254828",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43254828",
-    "source": "pubmed",
-    "publicationName": "Chinese medical journal",
-    "journalName": "Chinese medical journal",
-    "publishedAt": "2026-12-30T00:00:00.000Z",
-    "fetchedAt": "2026-12-30T23:57:45.275Z",
-    "snippet": "Idiopathic pulmonary fibrosis (IPF) is a progressive interstitial lung disease with high morbidity and mortality. Current treatment options are limited, highlighting the need for new antifibrotic strategies. During disease progression, activated fibroblasts upregulate fibroblast activation protein (FAP), thereby promoting extracellular matrix (ECM) depositi...",
-    "tags": [
-      "research",
-      "pubmed",
-      "Gene therapy inflammation",
-      "gene therapy",
-      "mRNA delivery",
-      "inflammation"
-    ],
-    "topicBuckets": [
-      "gene therapy",
-      "immunology",
-      "translational medicine"
-    ],
-    "isNewToday": false,
-    "importanceScore": 82,
-    "importanceSignals": [
-      "very recent",
-      "priority topic: gene therapy, translational medicine",
-      "high-signal source",
-      "rich summary",
-      "rich metadata"
-    ],
-    "isFeatured": true
+    "isFeatured": false
   }
 ]
