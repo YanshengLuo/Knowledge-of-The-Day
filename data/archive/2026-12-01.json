@@ -1,15 +1,15 @@
 [
   {
-    "id": "324171ced2dac9d8",
-    "title": "Integrated transcriptomic, proteomic, and metabolomic profiling reveals molecular and metabolic responses to Wendan decoction treatment in rats with dehydroepiandrosterone-induced polycystic ovary syndrome.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43257085",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43257085",
+    "id": "aed433f215ac694b",
+    "title": "CancerText: A hypergraph enhanced framework for cancer subtyping prediction via semantic representation learning.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43262545",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43262545",
     "source": "pubmed",
-    "publicationName": "Journal of traditional Chinese medicine = Chung i tsa chih ying wen pan",
-    "journalName": "Journal of traditional Chinese medicine = Chung i tsa chih ying wen pan",
+    "publicationName": "PLoS computational biology",
+    "journalName": "PLoS computational biology",
     "publishedAt": "2026-12-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-31T20:16:28.220Z",
-    "snippet": "To evaluate the efficacy of Wendan decoction (, WDD) in rats with dehydroepiandrosterone (DHEA)-induced polycystic ovary syndrome (PCOS) and explore its potential mechanisms through integrated multi-omics analyses. PCOS was induced using DHEA and a high-fat diet. WDD (9.3 or 18.6 g/kg, crude-drug equivalents) was administered by gavage for 28 d. Estrous cyc...",
+    "fetchedAt": "2027-01-01T20:35:04.590Z",
+    "snippet": "Accurate cancer subtyping is critical for precision oncology, yet existing deep learning methods often struggle to capture higher-order interactions within heterogeneous multi-omics data. To address this, we propose CancerText, a multimodal hypergraph-enhanced framework for cancer subtype prediction via semantic representation learning, which integrates mRN...",
     "tags": [
       "research",
       "pubmed",
@@ -19,10 +19,11 @@
     ],
     "topicBuckets": [
       "computational biology",
-      "oncology"
+      "oncology",
+      "ai"
     ],
     "isNewToday": false,
-    "importanceScore": 58,
+    "importanceScore": 68,
     "importanceSignals": [
       "priority topic: computational biology, oncology",
       "high-signal source",
@@ -32,38 +33,69 @@
     "isFeatured": true
   },
   {
-    "id": "3500d562301bcc21",
-    "title": "Single-cell RNA sequencing and spatial transcriptomics reveal a distinct SPP1MMP12myeloid subpopulation associated with immune-mediated tissue remodeling and tumor invasiveness in bladder cancer.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43253200",
-    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43253200",
+    "id": "733bc040865e6001",
+    "title": "From the Neuroblastoma Tumor Microenvironment to Next-Generation CAR-Based Therapies.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43265012",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43265012",
     "source": "pubmed",
-    "publicationName": "Oncoimmunology",
-    "journalName": "Oncoimmunology",
+    "publicationName": "Advanced genetics (Hoboken, N.J.)",
+    "journalName": "Advanced genetics (Hoboken, N.J.)",
     "publishedAt": "2026-12-01T00:00:00.000Z",
-    "fetchedAt": "2026-12-31T20:16:28.220Z",
-    "snippet": "Urothelial bladder cancer may progress from non-muscle-invasive (NMIBC) to muscle-invasive disease (MIBC), a transition associated with poor clinical outcomes. The tumor microenvironment (TME) is increasingly recognized as a driver of progression, but cellular interactions underlying tumor invasiveness remain poorly defined. Themouse model recapitulates the...",
+    "fetchedAt": "2027-01-01T20:35:04.590Z",
+    "snippet": "Neuroblastoma remains among the most challenging pediatric solid tumors, particularly in high-risk and relapsed disease, despite major advances in anti-GD2 immunotherapy. Although GD2 CAR-T cells provide MHC-independent tumor recognition, their therapeutic efficacy is limited by tumor heterogeneity, dynamic antigen loss, lineage plasticity, T-cell dysfuncti...",
     "tags": [
       "research",
       "pubmed",
-      "Spatial oncology",
-      "spatial transcriptomics",
-      "cancer",
+      "Single-cell TME",
       "single-cell",
-      "spatial"
+      "tumor microenvironment"
     ],
     "topicBuckets": [
-      "spatial",
-      "oncology",
-      "computational biology",
-      "ai",
       "single-cell",
-      "translational medicine",
-      "immunology"
+      "oncology",
+      "immunology",
+      "ai",
+      "gene therapy"
     ],
     "isNewToday": false,
     "importanceScore": 68,
     "importanceSignals": [
-      "priority topic: oncology, computational biology",
+      "priority topic: oncology, ai",
+      "high-signal source",
+      "rich summary",
+      "rich metadata"
+    ],
+    "isFeatured": true
+  },
+  {
+    "id": "3823f3908f8dbf99",
+    "title": "Multi-omics analysis of the tumor-host interface in cryoablation-treated advanced non-small cell lung cancer: Integrating radiomics and transcriptomics.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43265077",
+    "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43265077",
+    "source": "pubmed",
+    "publicationName": "Journal of translational internal medicine",
+    "journalName": "Journal of translational internal medicine",
+    "publishedAt": "2026-12-01T00:00:00.000Z",
+    "fetchedAt": "2027-01-01T20:35:04.590Z",
+    "snippet": "The ablation margin for cryoablation in advanced non-small cell lung cancer (NSCLC) lacks an objective reference. This study aimed to define a prognostically informative peritumoral range for radiomics evaluation and elucidate its biological phenotypes. A machine learning pipeline was developed using a retrospective training cohort (= 156). A prospective mu...",
+    "tags": [
+      "research",
+      "pubmed",
+      "Biomarkers in oncology",
+      "biomarker",
+      "patient stratification",
+      "oncology"
+    ],
+    "topicBuckets": [
+      "translational medicine",
+      "oncology",
+      "ai",
+      "computational biology"
+    ],
+    "isNewToday": false,
+    "importanceScore": 68,
+    "importanceSignals": [
+      "priority topic: translational medicine, oncology",
       "high-signal source",
       "rich summary",
       "rich metadata"
